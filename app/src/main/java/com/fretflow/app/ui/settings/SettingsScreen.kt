@@ -248,7 +248,7 @@ private suspend fun exportAll(container: AppContainer): JSONObject {
     root.put("sessions", sArr)
     val custom = container.database.libraryDao().customProgressions().first()
     val cArr = org.json.JSONArray()
-    custom.forEach { cArr.put(JSONObject().put("title", c.title).put("bars", c.barsJson)) }
+    custom.forEach { c -> cArr.put(JSONObject().put("title", c.title).put("bars", c.barsJson)) }
     root.put("customProgressions", cArr)
     return root
 }
