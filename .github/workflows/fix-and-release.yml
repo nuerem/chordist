@@ -145,30 +145,50 @@ jobs:
           ls -la /dev/kvm || echo "::warning::/dev/kvm not present - emulator will use software accel (slow boot)"
           id
 
-      - name: Emulator cold-launch smoke test
-        uses: reactivecircus/android-emulator-runner@v2
-        with:
-          api-level: 34
-          target: google_apis
-          arch: x86_64
-          profile: pixel_6
-          force-avd-creation: false
-          emulator-boot-timeout: 1200
-          disable-animations: true
-          emulator-options: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back none -netdelay none -netspeed full
-          script: |
-            ./gradlew connectedDebugAndroidTest
-            adb install -r app/build/outputs/apk/release/app-release.apk
-            adb shell am start -W -n com.fretflow.app/.MainActivity
-            sleep 6
-            PID=$(adb shell pidof com.fretflow.app || true)
-            echo "MainActivity pid: $PID"
-            if [ -z "$PID" ]; then echo "::error::App process died after cold start"; exit 1; fi
-            FATAL=$(adb logcat -d | grep -A 25 "FATAL EXCEPTION" || true)
-            if [ -n "$FATAL" ]; then echo "$FATAL"; exit 1; fi
-            adb shell screencap -p /sdcard/smoke.png || true
-            adb pull /sdcard/smoke.png ./smoke.png || true
-            echo "Emulator launch smoke test passed."
+      - name: Emulator cold-launch smoke test (manual boot)
+        run: |
+          SDK_ROOT="${ANDROID_SDK_ROOT:-${ANDROID_HOME:-/usr/local/lib/android/sdk}}"
+          SDKMANAGER="$SDK_ROOT/cmdline-tools/latest/bin/sdkmanager"
+          AVDMANAGER="$SDK_ROOT/cmdline-tools/latest/bin/avdmanager"
+          ADB="$SDK_ROOT/platform-tools/adb"
+          EMU="$SDK_ROOT/emulator/emulator"
+          yes | "$SDKMANAGER" --licenses > /dev/null 2>&1 || true
+          "$SDKMANAGER" "emulator" "platform-tools" "system-images;android-34;google_apis;x86_64" > /tmp/sdk-install.log 2>&1 || { echo "::error::sdkmanager install failed: $(tail -c 700 /tmp/sdk-install.log | tr '\n' '|')"; exit 1; }
+          if [ -c /dev/kvm ]; then echo "::warning::/dev/kvm present (hardware accel available)"; else echo "::warning::/dev/kvm ABSENT (software accel, slow boot expected)"; fi
+          if [ ! -f "$HOME/.android/avd/test.avd/config.ini" ]; then
+            echo no | "$AVDMANAGER" create avd -n test -k "system-images;android-34;google_apis;x86_64" -d pixel_6 > /tmp/avd.log 2>&1 || { echo "::error::avdmanager create failed: $(tail -c 700 /tmp/avd.log | tr '\n' '|')"; exit 1; }
+          fi
+          nohup "$EMU" -avd test -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back none -netdelay none -netspeed full > /tmp/emulator.log 2>&1 &
+          sleep 5
+          "$ADB" wait-for-device || true
+          BOOTED=""
+          for i in $(seq 1 120); do
+            BC=$("$ADB" shell getprop sys.boot_completed 2>/dev/null | tr -d '\r' || true)
+            if [ "$BC" = "1" ]; then BOOTED=yes; echo "Emulator booted after ~$((i*10))s"; break; fi
+            sleep 10
+          done
+          if [ -z "$BOOTED" ]; then
+            echo "::error::Emulator boot timeout (1200s). Devices: $("$ADB" devices 2>&1 | tr '\n' '|'). Emulator log tail: $(tail -c 1200 /tmp/emulator.log | tr '\n' '|')"
+            exit 1
+          fi
+          "$ADB" devices
+          ./gradlew connectedDebugAndroidTest 2>&1 | tee /tmp/androidtest.log
+          TEST_STATUS=${PIPESTATUS[0]}
+          if [ "$TEST_STATUS" -ne 0 ]; then
+            echo "::error::connectedDebugAndroidTest FAILED. Summary: $(grep -E 'FAILED|error:|e: ' /tmp/androidtest.log | head -8 | tr '\n' '|')"
+            exit 1
+          fi
+          "$ADB" install -r app/build/outputs/apk/release/app-release.apk || { echo "::error::adb install of release APK failed"; exit 1; }
+          "$ADB" shell am start -W -n com.fretflow.app/.MainActivity
+          sleep 6
+          PID=$("$ADB" shell pidof com.fretflow.app || true)
+          echo "MainActivity pid: $PID"
+          if [ -z "$PID" ]; then echo "::error::App process died after cold start"; exit 1; fi
+          FATAL=$("$ADB" logcat -d | grep -A 25 "FATAL EXCEPTION" || true)
+          if [ -n "$FATAL" ]; then echo "::error::FATAL EXCEPTION in logcat: $(echo "$FATAL" | head -20 | tr '\n' '|')"; exit 1; fi
+          "$ADB" shell screencap -p /sdcard/smoke.png || true
+          "$ADB" pull /sdcard/smoke.png ./smoke.png || true
+          echo "Emulator launch smoke test passed."
 
       - name: Upload launch screenshot (diagnostic)
         if: always()
