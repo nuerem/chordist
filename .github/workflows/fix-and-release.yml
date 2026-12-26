@@ -84,7 +84,7 @@ jobs:
             python3 tools/lint_digest.py || true
             PR_NUM=$(gh pr list --head "$GITHUB_REF_NAME" --json number --jq '.[0].number' 2>/dev/null || true)
             if [ -n "$PR_NUM" ] && [ -f /tmp/lint-errors.md ]; then gh pr comment "$PR_NUM" --body-file /tmp/lint-errors.md || true; fi
-            grep -E -A3 "^e: |FAILED|Lint found" /tmp/lint-tests.log | head -60 | while IFS= read -r line; do echo "::error::$line"; done
+            grep -E -A4 "Could not|Failed to|FAILURE: |What went wrong|^e: |Lint found|error:|Could not resolve|No cached version" /tmp/lint-tests.log | head -80 | while IFS= read -r line; do echo "::error::$line"; done
             echo "--- tail ---"; tail -50 /tmp/lint-tests.log
           fi
           exit $STATUS
