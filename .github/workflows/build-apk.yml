@@ -97,7 +97,7 @@ jobs:
           ./gradlew assembleDebug --stacktrace 2>&1 | tee /tmp/assemble.log
           STATUS=${PIPESTATUS[0]}
           if [ "$STATUS" -ne 0 ]; then
-            grep -E -A6 "^e: |error:|FAILED|What went wrong|Could not|Execution failed|Caused by|Searched in" /tmp/assemble.log | head -160 | while IFS= read -r line; do echo "::error::$line"; done
+            grep -E -A6 "^e: |error:|FAILED|What went wrong|Could not|Execution failed|Caused by|Searched in|Duplicate" /tmp/assemble.log | head -160 | while IFS= read -r line; do echo "::error::$line"; done
             echo "--- tail ---"
             tail -100 /tmp/assemble.log
           fi

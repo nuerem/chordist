@@ -42,7 +42,7 @@ android {
 
 // Exclude only the app runtime/compile classpaths: KSP keeps its own
 // coroutines copy for processing, the APK ships the vendored SDK jar once.
-configurations.matching { it.name.contains("runtimeClasspath") || it.name.contains("compileClasspath") }
+configurations.matching { val n = it.name.lowercase(); n.contains("runtimeclasspath") || n.contains("compileclasspath") }
     .configureEach {
         exclude(group = "org.jetbrains.kotlinx", module = "kotlinx-coroutines-android")
         exclude(group = "org.jetbrains.kotlinx", module = "kotlinx-coroutines-core")
