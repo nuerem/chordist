@@ -236,8 +236,8 @@ fun TunerArc(cents: Double, locked: Boolean, modifier: Modifier = Modifier) {
     )
     Box(modifier.fillMaxWidth().height(150.dp), contentAlignment = Alignment.Center) {
         Canvas(Modifier.fillMaxSize()) {
-            val cx = size.width / 2; val cy = size.height * 0.92
-            val radius = size.height * 0.78
+            val cx = size.width / 2f; val cy = size.height * 0.92f
+            val radius = size.height * 0.78f
             val startDeg = 210f; val sweepDeg = 120f
             // track
             drawArc(StudioColors.SurfaceElevated, startDeg, sweepDeg, false,

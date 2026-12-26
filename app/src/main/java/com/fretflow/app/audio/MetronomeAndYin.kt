@@ -8,7 +8,7 @@ import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.isActive
 import kotlinx.coroutines.launch
 import kotlin.math.abs
-import kotlin.math.log
+import kotlin.math.ln
 import kotlin.math.sqrt
 
 /** Pro metronome: subdivisions, time signatures, tap tempo, beat callbacks. */
@@ -165,5 +165,5 @@ object PitchDetectorYin {
     }
 
     fun centsOffset(freq: Double, targetFreq: Double): Double =
-        1200.0 * log(freq / targetFreq) / log(2.0)
+        1200.0 * ln(freq / targetFreq) / ln(2.0)
 }
