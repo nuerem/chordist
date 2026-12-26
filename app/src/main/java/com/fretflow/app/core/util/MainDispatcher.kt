@@ -9,7 +9,6 @@ import android.os.Handler
 import android.os.Looper
 import kotlinx.coroutines.CancellableContinuation
 import kotlinx.coroutines.Delay
-import kotlinx.coroutines.DisposableHandle
 import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.InternalCoroutinesApi
 import kotlinx.coroutines.MainCoroutineDispatcher
@@ -73,7 +72,9 @@ internal class HandlerMainDispatcher(
                 if (continuation.isActive) continuation.resume(Unit)
             }
         }
-        continuation.invokeOnCancellation(onCancellation = { handler.removeCallbacks(task) })
+        // Note: no invokeOnCancellation cleanup here - the isActive guard in
+        // the task makes a late fire after cancellation a harmless no-op, and
+        // this avoids signature differences across coroutines versions.
         if (timeMillis <= 0) {
             handler.post(task)
         } else {
