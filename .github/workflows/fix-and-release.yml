@@ -74,6 +74,8 @@ jobs:
           ls -lh app/libs
 
       - name: Lint + unit tests
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           set +e
           ./gradlew lintDebug testDebugUnitTest --stacktrace 2>&1 | tee /tmp/lint-tests.log

@@ -135,7 +135,7 @@ fun TabPlayerScreen(
         }
     }
 
-    val bridge = remember {
+    val bridge: TabEventBridge = remember {
         TabEventBridge { obj ->
             when (obj.optString("type")) {
                 "tabReady" -> {
