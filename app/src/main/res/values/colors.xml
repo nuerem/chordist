@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="studio_canvas">#0A0C10</color>
+    <color name="studio_surface">#12161E</color>
+    <color name="sapphire">#2E8BFF</color>
+    <color name="spruce_amber">#F5A623</color>
+    <color name="launcher_bg">#0A0C10</color>
+</resources>
