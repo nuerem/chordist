@@ -123,7 +123,8 @@ jobs:
           echo "$BADGE" | grep -q "versionCode='3'" || { echo "::error::badging: versionCode != 3"; exit 1; }
           echo "$BADGE" | grep -q "versionName='2.0.1'" || { echo "::error::badging: versionName != 2.0.1"; exit 1; }
           # aapt2 35 badging omits the sdkVersion line; read minSdk from the manifest tree (0x1a = 26)
-          XMLTREE=$("$AAPT2" dump xmltree "$REL" AndroidManifest.xml) || { echo "::error::aapt2 xmltree FAILED"; exit 1; }
+          XMLTREE=$("$AAPT2" dump xmltree --file AndroidManifest.xml "$REL" 2>&1)
+          echo "$XMLTREE" | grep -q "uses-sdk" || { echo "::error::aapt2 xmltree FAILED or empty: $(echo "$XMLTREE" | head -3)"; exit 1; }
           MINSDK=$(echo "$XMLTREE" | grep -oE "minSdkVersion\(0x[0-9a-f]+\)=\(type 0x10\)0x[0-9a-f]+" | grep -oE "0x[0-9a-f]+$" | head -1)
           echo "manifest minSdkVersion raw: $MINSDK"
           [ "$MINSDK" = "0x1a" ] || { echo "::error::badging: manifest minSdkVersion != 0x1a (26), raw=[$MINSDK]"; exit 1; }
