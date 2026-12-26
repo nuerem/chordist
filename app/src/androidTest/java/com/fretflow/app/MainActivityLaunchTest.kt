@@ -2,7 +2,6 @@ package com.fretflow.app
 
 import androidx.compose.ui.test.assertIsDisplayed
 import androidx.compose.ui.test.junit4.createAndroidComposeRule
-import androidx.compose.ui.test.onAllNodesWithText
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
 import androidx.compose.ui.test.performScrollTo
@@ -61,8 +60,11 @@ class MainActivityLaunchTest {
         composeRule.waitForIdle()
         // Song data loads asynchronously from assets: wait for it to land.
         composeRule.waitUntil(timeoutMillis = 20_000) {
-            composeRule.onAllNodesWithText("Chasing Cars", substring = true, ignoreCase = true)
-                .fetchCollection().isNotEmpty()
+            runCatching {
+                composeRule.onNodeWithText("Chasing Cars", substring = true, ignoreCase = true)
+                    .assertExists()
+                true
+            }.getOrDefault(false)
         }
         composeRule.onNodeWithText("Chasing Cars", substring = true, ignoreCase = true)
             .assertExists()
@@ -79,8 +81,11 @@ class MainActivityLaunchTest {
         composeRule.waitForIdle()
         // Tab samples also stream in from assets.
         composeRule.waitUntil(timeoutMillis = 20_000) {
-            composeRule.onAllNodesWithText("Bundled exercises", substring = true, ignoreCase = true)
-                .fetchCollection().isNotEmpty()
+            runCatching {
+                composeRule.onNodeWithText("Bundled exercises", substring = true, ignoreCase = true)
+                    .assertExists()
+                true
+            }.getOrDefault(false)
         }
         composeRule.onNodeWithText("Bundled exercises", substring = true, ignoreCase = true)
             .assertExists()
