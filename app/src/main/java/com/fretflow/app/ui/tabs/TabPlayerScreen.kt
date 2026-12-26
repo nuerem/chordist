@@ -56,7 +56,7 @@ import java.io.File
 
 private data class TabNote(val stringNo: Int, val fret: Int, val tick: Int)
 
-private class TabEventBridge(private val onEvent: (JSONObject) -> Unit) {
+class TabEventBridge(private val onEvent: (JSONObject) -> Unit) {
     private val handler = Handler(Looper.getMainLooper())
 
     @JavascriptInterface
