@@ -156,9 +156,13 @@ jobs:
           timeout 900 "$SDKMANAGER" "emulator" "platform-tools" "system-images;android-34;google_apis;x86_64" > /tmp/sdk-install.log 2>&1 || { echo "::error::sdkmanager install failed/timeout: $(tail -c 700 /tmp/sdk-install.log | tr '\n' '|')"; exit 1; }
           echo "::warning::stage=sdkmanager done"
           if [ -c /dev/kvm ]; then echo "::warning::/dev/kvm present (hardware accel available)"; else echo "::warning::/dev/kvm ABSENT (software accel, slow boot expected)"; fi
-          if [ ! -f "$HOME/.android/avd/test.avd/config.ini" ]; then
+          export ANDROID_AVD_HOME="$HOME/.android/avd"
+          mkdir -p "$ANDROID_AVD_HOME"
+          if [ ! -f "$ANDROID_AVD_HOME/test.avd/config.ini" ]; then
             echo no | "$AVDMANAGER" create avd -n test -k "system-images;android-34;google_apis;x86_64" -d pixel_6 > /tmp/avd.log 2>&1 || { echo "::error::avdmanager create failed: $(tail -c 700 /tmp/avd.log | tr '\n' '|')"; exit 1; }
           fi
+          echo "::warning::AVD dir listing: $(ls "$ANDROID_AVD_HOME" 2>&1 | tr '\n' ' ')"
+          [ -f "$ANDROID_AVD_HOME/test.ini" ] || { echo "::error::AVD test.ini missing after create. avd.log: $(tail -c 700 /tmp/avd.log 2>/dev/null | tr '\n' '|'). list-avds: $("$EMU" -list-avds 2>&1 | tr '\n' '|')"; exit 1; }
           nohup "$EMU" -avd test -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back none -netdelay none -netspeed full > /tmp/emulator.log 2>&1 &
           sleep 5
           timeout 60 "$ADB" wait-for-device || true
@@ -170,7 +174,7 @@ jobs:
             sleep 10
           done
           if [ -z "$BOOTED" ]; then
-            echo "::error::Emulator boot timeout (1200s). Devices: $("$ADB" devices 2>&1 | tr '\n' '|'). Emulator log tail: $(tail -c 1200 /tmp/emulator.log | tr '\n' '|')"
+            echo "::error::Emulator boot timeout (1200s). Devices: $("$ADB" devices 2>&1 | tr '\n' '|'). list-avds: $("$EMU" -list-avds 2>&1 | tr '\n' '|'). Emulator log tail: $(tail -c 1000 /tmp/emulator.log | tr '\n' '|')"
             exit 1
           fi
           "$ADB" devices
