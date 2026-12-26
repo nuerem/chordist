@@ -191,23 +191,33 @@ jobs:
             exit 1
           fi
           fi
-          "$ADB" install -r app/build/outputs/apk/release/app-release.apk || { echo "::error::adb install of release APK failed"; exit 1; }
+          echo "::warning::stage=post-tests: checking device before install: $(timeout 30 "$ADB" devices 2>&1 | tr '\n' '|')"
+          IRC=0
+          timeout 180 "$ADB" install -r app/build/outputs/apk/release/app-release.apk > /tmp/install.log 2>&1 || IRC=$?
+          echo "::warning::stage=adb install rc=$IRC out: $(tail -c 300 /tmp/install.log | tr '\n' '|')"
+          if [ "$IRC" != "0" ]; then
+            echo "::error::adb install of release APK FAILED rc=$IRC. Emulator log tail: $(tail -c 700 /tmp/emulator.log | tr '\n' '|')"
+            exit 1
+          fi
           echo "::warning::stage=install ok, am-starting release APK"
           AMRC=0
-          "$ADB" shell am start -W -n com.fretflow.app/.MainActivity || AMRC=$?
-          echo "::warning::stage=am start rc=$AMRC"
+          timeout 60 "$ADB" shell am start -W -n com.fretflow.app/.MainActivity > /tmp/amstart.log 2>&1 || AMRC=$?
+          echo "::warning::stage=am start rc=$AMRC out: $(tail -c 300 /tmp/amstart.log | tr '\n' '|')"
           if [ "$AMRC" != "0" ]; then
-            echo "::error::am start FAILED rc=$AMRC. logcat: $("$ADB" logcat -d 2>/dev/null | grep -A 20 'FATAL EXCEPTION' | head -30 | tr '\n' '|')"
+            echo "::error::am start FAILED rc=$AMRC. logcat: $(timeout 30 "$ADB" logcat -d 2>/dev/null | grep -A 20 'FATAL EXCEPTION' | head -30 | tr '\n' '|')"
             exit 1
           fi
           sleep 6
-          PID=$("$ADB" shell pidof com.fretflow.app || true)
-          echo "MainActivity pid: $PID"
-          if [ -z "$PID" ]; then echo "::error::App process died after cold start"; exit 1; fi
-          FATAL=$("$ADB" logcat -d | grep -A 25 "FATAL EXCEPTION" || true)
+          PID=$(timeout 30 "$ADB" shell pidof com.fretflow.app 2>/dev/null || true)
+          echo "::warning::stage=pidof=[$PID]"
+          if [ -z "$PID" ]; then
+            echo "::error::App process died after cold start. logcat: $(timeout 30 "$ADB" logcat -d 2>/dev/null | grep -A 25 'FATAL EXCEPTION' | head -40 | tr '\n' '|')"
+            exit 1
+          fi
+          FATAL=$(timeout 30 "$ADB" logcat -d 2>/dev/null | grep -A 25 "FATAL EXCEPTION" || true)
           if [ -n "$FATAL" ]; then echo "::error::FATAL EXCEPTION in logcat: $(echo "$FATAL" | head -20 | tr '\n' '|')"; exit 1; fi
-          "$ADB" shell screencap -p /sdcard/smoke.png || true
-          "$ADB" pull /sdcard/smoke.png ./smoke.png || true
+          timeout 30 "$ADB" shell screencap -p /sdcard/smoke.png || true
+          timeout 30 "$ADB" pull /sdcard/smoke.png ./smoke.png || true
           echo "Emulator launch smoke test passed."
 
       - name: Upload launch screenshot (diagnostic)
