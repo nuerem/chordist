@@ -210,7 +210,7 @@ object ImportAnalyzer {
             extractor.selectTrack(audioTrack)
             val format = extractor.getTrackFormat(audioTrack)
             inputSr = format.getInteger(MediaFormat.KEY_SAMPLE_RATE)
-            inputChannels = format.getInteger(MediaFormat.KEY_CHANNEL_COUNT, 1).coerceIn(1, 2)
+            inputChannels = runCatching { format.getInteger(MediaFormat.KEY_CHANNEL_COUNT) }.getOrDefault(1).coerceIn(1, 2)
             val codec = MediaCodec.createDecoderByType(mime!!)
             codec.configure(format, null, null, 0)
             codec.start()

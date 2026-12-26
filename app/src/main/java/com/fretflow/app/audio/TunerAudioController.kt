@@ -1,6 +1,7 @@
 package com.fretflow.app.audio
 
 import android.Manifest
+import android.annotation.SuppressLint
 import android.content.Context
 import android.content.pm.PackageManager
 import android.media.AudioFormat
@@ -60,6 +61,7 @@ class TunerAudioController(
         audio.synthPluck(MusicTheory.midiToFreq(midi), 0.85f)
     }
 
+    @SuppressLint("MissingPermission") // hasPermission() is checked first; revocation mid-session is caught below
     fun start() {
         if (_listening.value || !hasPermission()) return
         _listening.value = true
@@ -75,7 +77,11 @@ class TunerAudioController(
                     AudioFormat.CHANNEL_IN_MONO, AudioFormat.ENCODING_PCM_16BIT, bufferSize,
                 )
             } catch (_: Exception) { null }
-            if (recorder == null) { _listening.value = false; return@launch }
+            if (recorder == null || recorder.state != AudioRecord.STATE_INITIALIZED) {
+                runCatching { recorder?.release() }
+                _listening.value = false
+                return@launch
+            }
             val shorts = ShortArray(2048)
             val floats = FloatArray(2048)
             try {
@@ -109,8 +115,10 @@ class TunerAudioController(
                         _reading.value = TunerReading(samples = window.copyOf())
                     }
                 }
+            } catch (_: SecurityException) {
+                // Permission revoked between check and start: stop cleanly.
             } catch (_: Exception) {
-                // Mic interrupted (call, permission revoked): surface silently.
+                // Mic interrupted (call, device busy): surface silently.
             } finally {
                 try { recorder.stop() } catch (_: Exception) {}
                 recorder.release()
