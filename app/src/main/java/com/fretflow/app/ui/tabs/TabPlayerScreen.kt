@@ -56,13 +56,13 @@ import java.io.File
 
 private data class TabNote(val stringNo: Int, val fret: Int, val tick: Int)
 
-class TabEventBridge(private val onEvent: (JSONObject) -> Unit) {
+class TabEventBridge(private val callback: (JSONObject) -> Unit) {
     private val handler = Handler(Looper.getMainLooper())
 
     @JavascriptInterface
-    fun onEvent(json: String) {
+    fun postEvent(json: String) {
         val obj = runCatching { JSONObject(json) }.getOrNull() ?: return
-        handler.post { onEvent(obj) }
+        handler.post { callback(obj) }
     }
 }
 
@@ -135,8 +135,8 @@ fun TabPlayerScreen(
         }
     }
 
-    val bridge: TabEventBridge = remember {
-        TabEventBridge { obj ->
+    val tabCallback: (JSONObject) -> Unit = remember {
+        { obj: JSONObject ->
             when (obj.optString("type")) {
                 "tabReady" -> {
                     engineReady = true
@@ -201,7 +201,7 @@ fun TabPlayerScreen(
     }
 
     DisposableEffect(webView) {
-        webView.addJavascriptInterface(bridge, "FretFlowTabBridge")
+        webView.addJavascriptInterface(TabEventBridge(tabCallback), "FretFlowTabBridge")
         webViewRef = webView
         webView.loadUrl("file:///android_asset/tabengine/index.html")
         onDispose {

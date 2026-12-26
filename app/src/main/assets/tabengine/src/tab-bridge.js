@@ -1,7 +1,7 @@
 // FretFlow Tab Bridge.
 // Kotlin -> JS: window.FretFlowTab.* commands (loadAlphaTex, playPause,
 // seekFraction, setLoop, setTranspose, setCapo, setSpeed).
-// JS -> Kotlin: window.FretFlowTabBridge.onEvent(json) with typed events:
+// JS -> Kotlin: window.FretFlowTabBridge.postEvent(json) with typed events:
 //   {type:'tabReady', engine:'alphaTab'|'fallback'}
 //   {type:'tabPosition', tick, timeMs, endMs, fraction}
 //   {type:'tabNotes', notes:[{string,fret,tick}]}     (string: 1=high E .. 6=low E)
@@ -39,8 +39,8 @@
   function emit(type, payload) {
     const msg = JSON.stringify(Object.assign({ type: type }, payload || {}));
     const b = window.FretFlowTabBridge;
-    if (b && typeof b.onEvent === 'function') {
-      try { b.onEvent(msg); return; } catch (e) { /* fall through */ }
+    if (b && typeof b.postEvent === 'function') {
+      try { b.postEvent(msg); return; } catch (e) { /* fall through */ }
     }
     window.dispatchEvent(new CustomEvent('ff-tab-event', { detail: JSON.parse(msg) }));
   }
