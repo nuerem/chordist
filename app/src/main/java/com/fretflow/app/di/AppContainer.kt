@@ -16,13 +16,12 @@ import com.fretflow.app.data.repository.PracticeRepository
 import com.fretflow.app.data.repository.ScaleRepository
 import com.fretflow.app.data.repository.SongRepository
 import kotlinx.coroutines.CoroutineScope
-import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
 
 /** Manual DI container (no codegen): one graph for the whole app lifetime. */
 class AppContainer(context: Context) {
     val appContext: Context = context.applicationContext
-    val scope: CoroutineScope = CoroutineScope(SupervisorJob() + Dispatchers.Main.immediate)
+    val scope: CoroutineScope = CoroutineScope(SupervisorJob() + com.fretflow.app.core.util.MainHandlerDispatcher())
 
     val database: FretFlowDatabase = Room.databaseBuilder(
         appContext, FretFlowDatabase::class.java, "fretflow.db"

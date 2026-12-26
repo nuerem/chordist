@@ -87,3 +87,13 @@ object PitchMath {
 object MusicTheoryFreq {
     fun freqForMidi(midi: Int): Double = 440.0 * Math.pow(2.0, (midi - 69) / 12.0)
 }
+
+/** Main-thread dispatcher without coroutines-android: posts to the UI looper. */
+class MainHandlerDispatcher : kotlinx.coroutines.CoroutineDispatcher() {
+    private val handler = android.os.Handler(android.os.Looper.getMainLooper())
+    override fun dispatch(context: kotlin.coroutines.CoroutineContext, block: Runnable) {
+        if (android.os.Looper.myLooper() == android.os.Looper.getMainLooper()) block.run()
+        else handler.post(block)
+    }
+    override fun toString(): String = "FretFlowMainDispatcher"
+}

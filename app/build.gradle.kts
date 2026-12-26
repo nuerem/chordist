@@ -40,6 +40,13 @@ android {
     }
 }
 
+configurations.configureEach {
+    exclude(group = "org.jetbrains.kotlinx", module = "coroutines-android")
+    exclude(group = "org.jetbrains.kotlinx", module = "coroutines-core")
+    exclude(group = "org.jetbrains.kotlinx", module = "coroutines-core-jvm")
+    exclude(group = "org.jetbrains.kotlinx", module = "coroutines-core-js")
+}
+
 room {
     schemaDirectory("$projectDir/schemas")
 }
@@ -59,6 +66,8 @@ dependencies {
     implementation(libs.androidx.room.ktx)
     ksp(libs.androidx.room.compiler)
     implementation(libs.androidx.datastore.preferences)
-    implementation(libs.kotlinx.coroutines.android)
+    // Coroutines core is vendored from the Android SDK in CI (see workflow);
+    // coroutines-android transitive from Maven Central is excluded below.
+    implementation(fileTree("libs") { include("*.jar") })
     debugImplementation(libs.androidx.compose.ui.tooling)
 }

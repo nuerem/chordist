@@ -62,12 +62,22 @@ jobs:
           chmod +x gradlew
           ./gradlew --version
 
-      - name: Diagnose Maven availability
+      - name: Vendor coroutines-core-jvm from Android SDK
         run: |
-          find "$ANDROID_HOME" -iname "*coroutines*" 2>/dev/null | head -20 | while IFS= read -r f; do echo "::error::SDKJAR $f"; done
-          find ~/.gradle -iname "*coroutines*" 2>/dev/null | head -20 | while IFS= read -r f; do echo "::error::GRADLEJAR $f"; done
-          find /usr/local/lib/android -iname "*coroutines*" 2>/dev/null | head -20 | while IFS= read -r f; do echo "::error::LOCALJAR $f"; done
-          ls "$ANDROID_HOME/cmdline-tools/latest/lib" 2>/dev/null | head -30 | while IFS= read -r f; do echo "::error::CMDLINE $f"; done
+          SDK_ROOT="${ANDROID_SDK_ROOT:-${ANDROID_HOME:-/usr/local/lib/android/sdk}}"
+          mkdir -p app/libs
+          found=0
+          for jar in $(find "$SDK_ROOT/cmdline-tools" -name "kotlinx-coroutines-core-jvm-*.jar" 2>/dev/null | head -1); do
+            cp "$jar" app/libs/
+            found=1
+            echo "vendored $jar"
+          done
+          if [ "$found" -eq 0 ]; then
+            echo "::error::coroutines-core-jvm jar not found under $SDK_ROOT/cmdline-tools"
+            find "$SDK_ROOT/cmdline-tools" -iname "*coroutines*" 2>/dev/null | head -20
+            exit 1
+          fi
+          ls -lh app/libs
 
       - name: Run unit tests
         run: |
