@@ -58,6 +58,11 @@ class MainActivityLaunchTest {
             .assertIsDisplayed()
             .performClick()
         composeRule.waitForIdle()
+        // Song data loads asynchronously from assets: wait for it to land.
+        composeRule.waitUntil(timeoutMillis = 20_000) {
+            composeRule.onAllNodesWithText("Chasing Cars", substring = true, ignoreCase = true)
+                .fetchCollection().isNotEmpty()
+        }
         composeRule.onNodeWithText("Chasing Cars", substring = true, ignoreCase = true)
             .assertExists()
         // Back returns to Home without crashing.
@@ -71,6 +76,11 @@ class MainActivityLaunchTest {
             .assertIsDisplayed()
             .performClick()
         composeRule.waitForIdle()
+        // Tab samples also stream in from assets.
+        composeRule.waitUntil(timeoutMillis = 20_000) {
+            composeRule.onAllNodesWithText("Bundled exercises", substring = true, ignoreCase = true)
+                .fetchCollection().isNotEmpty()
+        }
         composeRule.onNodeWithText("Bundled exercises", substring = true, ignoreCase = true)
             .assertExists()
     }

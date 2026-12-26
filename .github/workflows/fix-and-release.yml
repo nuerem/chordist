@@ -182,7 +182,8 @@ jobs:
           timeout 1200 ./gradlew connectedDebugAndroidTest 2>&1 | tee /tmp/androidtest.log
           TEST_STATUS=${PIPESTATUS[0]}
           if [ "$TEST_STATUS" -ne 0 ]; then
-            echo "::error::connectedDebugAndroidTest FAILED. Summary: $(grep -E 'FAILED|error:|e: ' /tmp/androidtest.log | head -8 | tr '\n' '|')"
+            XMLMSG=$(grep -h -oE 'message="[^"]{0,400}"' app/build/outputs/androidTest-results/connected/*/*.xml 2>/dev/null | head -3 | tr '\n' '|')
+            echo "::error::connectedDebugAndroidTest FAILED. Summary: $(grep -E 'FAILED|error:|e: ' /tmp/androidtest.log | head -8 | tr '\n' '|') XML: $XMLMSG"
             exit 1
           fi
           "$ADB" install -r app/build/outputs/apk/release/app-release.apk || { echo "::error::adb install of release APK failed"; exit 1; }
