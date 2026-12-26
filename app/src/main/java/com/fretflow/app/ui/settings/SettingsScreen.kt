@@ -131,7 +131,7 @@ fun SettingsScreen(container: AppContainer, onBack: () -> Unit) {
                     }
                     VolumeRow("Master volume", settings.masterVolume) { v ->
                         update { it.copy(masterVolume = v) }
-                        container.guitarAudio.setMasterVolume(v)
+                        container.guitarAudio.applyMasterVolume(v)
                     }
                     VolumeRow("Metronome volume", settings.metronomeVolume) { v ->
                         update { it.copy(metronomeVolume = v) }

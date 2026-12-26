@@ -199,7 +199,7 @@ class GuitarAudioEngine(private val context: Context, private val scope: Corouti
         }
     }
 
-    fun setMasterVolume(v: Float) {
+    fun applyMasterVolume(v: Float) {
         masterVolume = v.coerceIn(0f, 1f)
         val am = context.getSystemService(Context.AUDIO_SERVICE) as AudioManager
         am.setStreamVolume(AudioManager.STREAM_MUSIC, (v * am.getStreamMaxVolume(AudioManager.STREAM_MUSIC)).toInt(), 0)
