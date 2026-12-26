@@ -153,14 +153,16 @@ jobs:
           ADB="$SDK_ROOT/platform-tools/adb"
           EMU="$SDK_ROOT/emulator/emulator"
           yes | "$SDKMANAGER" --licenses > /dev/null 2>&1 || true
-          "$SDKMANAGER" "emulator" "platform-tools" "system-images;android-34;google_apis;x86_64" > /tmp/sdk-install.log 2>&1 || { echo "::error::sdkmanager install failed: $(tail -c 700 /tmp/sdk-install.log | tr '\n' '|')"; exit 1; }
+          timeout 900 "$SDKMANAGER" "emulator" "platform-tools" "system-images;android-34;google_apis;x86_64" > /tmp/sdk-install.log 2>&1 || { echo "::error::sdkmanager install failed/timeout: $(tail -c 700 /tmp/sdk-install.log | tr '\n' '|')"; exit 1; }
+          echo "::warning::stage=sdkmanager done"
           if [ -c /dev/kvm ]; then echo "::warning::/dev/kvm present (hardware accel available)"; else echo "::warning::/dev/kvm ABSENT (software accel, slow boot expected)"; fi
           if [ ! -f "$HOME/.android/avd/test.avd/config.ini" ]; then
             echo no | "$AVDMANAGER" create avd -n test -k "system-images;android-34;google_apis;x86_64" -d pixel_6 > /tmp/avd.log 2>&1 || { echo "::error::avdmanager create failed: $(tail -c 700 /tmp/avd.log | tr '\n' '|')"; exit 1; }
           fi
           nohup "$EMU" -avd test -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back none -netdelay none -netspeed full > /tmp/emulator.log 2>&1 &
           sleep 5
-          "$ADB" wait-for-device || true
+          timeout 60 "$ADB" wait-for-device || true
+          echo "::warning::stage=emulator launched, waiting for boot"
           BOOTED=""
           for i in $(seq 1 120); do
             BC=$("$ADB" shell getprop sys.boot_completed 2>/dev/null | tr -d '\r' || true)
@@ -172,7 +174,8 @@ jobs:
             exit 1
           fi
           "$ADB" devices
-          ./gradlew connectedDebugAndroidTest 2>&1 | tee /tmp/androidtest.log
+          echo "::warning::stage=boot complete, running instrumented tests"
+          timeout 1200 ./gradlew connectedDebugAndroidTest 2>&1 | tee /tmp/androidtest.log
           TEST_STATUS=${PIPESTATUS[0]}
           if [ "$TEST_STATUS" -ne 0 ]; then
             echo "::error::connectedDebugAndroidTest FAILED. Summary: $(grep -E 'FAILED|error:|e: ' /tmp/androidtest.log | head -8 | tr '\n' '|')"
