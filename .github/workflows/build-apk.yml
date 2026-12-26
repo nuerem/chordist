@@ -64,13 +64,10 @@ jobs:
 
       - name: Diagnose Maven availability
         run: |
-          probe() { code=$(curl -s -o /dev/null -w "%{http_code}" --max-time 15 "$1" || echo "curl-failed"); echo "::error::PROBE $2 HTTP $code"; }
-          probe "https://plugins.gradle.org/m2/org/jetbrains/kotlinx/coroutines-android/1.8.1/coroutines-android-1.8.1.module" "portal coroutines-android 1.8.1 module"
-          probe "https://plugins.gradle.org/m2/org/jetbrains/kotlinx/coroutines-android/1.7.3/coroutines-android-1.7.3.module" "portal coroutines-android 1.7.3 module"
-          probe "https://plugins.gradle.org/m2/org/jetbrains/kotlinx/coroutines-core-jvm/1.8.1/coroutines-core-jvm-1.8.1.jar" "portal coroutines-core-jvm 1.8.1 jar"
-          probe "https://maven-central.storage-download.googleapis.com/maven2/org/jetbrains/kotlinx/coroutines-android/1.8.1/coroutines-android-1.8.1.module" "gcs-central coroutines-android 1.8.1 module"
-          probe "https://maven-central.storage-download.googleapis.com/maven2/org/jetbrains/kotlinx/coroutines-core-jvm/1.8.1/coroutines-core-jvm-1.8.1.jar" "gcs-central coroutines-core-jvm 1.8.1 jar"
-          probe "https://repo.maven.apache.org/maven2/org/jetbrains/kotlinx/coroutines-android/1.8.1/coroutines-android-1.8.1.module" "central control"
+          find "$ANDROID_HOME" -iname "*coroutines*" 2>/dev/null | head -20 | while IFS= read -r f; do echo "::error::SDKJAR $f"; done
+          find ~/.gradle -iname "*coroutines*" 2>/dev/null | head -20 | while IFS= read -r f; do echo "::error::GRADLEJAR $f"; done
+          find /usr/local/lib/android -iname "*coroutines*" 2>/dev/null | head -20 | while IFS= read -r f; do echo "::error::LOCALJAR $f"; done
+          ls "$ANDROID_HOME/cmdline-tools/latest/lib" 2>/dev/null | head -30 | while IFS= read -r f; do echo "::error::CMDLINE $f"; done
 
       - name: Run unit tests
         run: |
