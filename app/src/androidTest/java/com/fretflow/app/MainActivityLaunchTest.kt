@@ -5,6 +5,8 @@ import androidx.compose.ui.test.junit4.createAndroidComposeRule
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
 import androidx.compose.ui.test.performScrollTo
+import androidx.compose.ui.test.performTouchInput
+import androidx.compose.ui.test.swipeUp
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import org.junit.Rule
 import org.junit.Test
@@ -23,11 +25,36 @@ class MainActivityLaunchTest {
     val composeRule = createAndroidComposeRule<MainActivity>()
 
     private fun skipOnboardingIfPresent() {
-        runCatching {
-            composeRule.onNodeWithText("Skip", substring = true, ignoreCase = true)
-                .assertExists()
-                .performClick()
-            composeRule.waitForIdle()
+        val clickedExact = runCatching {
+            composeRule.onNodeWithText("Skip").assertExists().performClick()
+            true
+        }.getOrDefault(false)
+        if (!clickedExact) {
+            runCatching {
+                composeRule.onNodeWithText("Skip", substring = true, ignoreCase = true)
+                    .assertExists().performClick()
+            }
+        }
+        composeRule.waitForIdle()
+    }
+
+    /** Waits for a text node to enter the semantics tree; if it never appears
+     * (below the fold), swipes the page up and waits again. */
+    private fun waitForTextOrScroll(text: String) {
+        fun exists(): Boolean = runCatching {
+            composeRule.onNodeWithText(text, substring = true, ignoreCase = true).assertExists()
+            true
+        }.getOrDefault(false)
+        val foundQuickly = runCatching {
+            composeRule.waitUntil(timeoutMillis = 8_000) { exists() }
+            true
+        }.isSuccess
+        if (!foundQuickly) {
+            repeat(3) {
+                composeRule.onRoot().performTouchInput { swipeUp() }
+                composeRule.waitForIdle()
+            }
+            composeRule.waitUntil(timeoutMillis = 15_000) { exists() }
         }
     }
 
@@ -53,6 +80,7 @@ class MainActivityLaunchTest {
         skipOnboardingIfPresent()
         composeRule.waitForIdle()
         // Song Library quick action -> first song title visible.
+        waitForTextOrScroll("Song Library")
         composeRule.onNodeWithText("Song Library", substring = true, ignoreCase = true)
             .performScrollTo()
             .assertIsDisplayed()
@@ -74,6 +102,7 @@ class MainActivityLaunchTest {
         }
         composeRule.waitForIdle()
         // Tab Library quick action -> bundled exercises header visible.
+        waitForTextOrScroll("Tab Player")
         composeRule.onNodeWithText("Tab Player", substring = true, ignoreCase = true)
             .performScrollTo()
             .assertIsDisplayed()
