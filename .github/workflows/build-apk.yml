@@ -64,16 +64,13 @@ jobs:
 
       - name: Diagnose Maven availability
         run: |
-          for v in 1.6.4 1.7.3 1.8.1 1.9.0 1.10.2; do
-            gcode=$(curl -s -o /dev/null -w "%{http_code}" --max-time 15 "https://dl.google.com/dl/android/maven2/org/jetbrains/kotlinx/coroutines-android/$v/coroutines-android-$v.module" || echo "curl-failed")
-            echo "::error::GOOGLE coroutines-android $v module HTTP $gcode"
-          done
-          for v in 1.7.3 1.8.1 1.9.0; do
-            gcode=$(curl -s -o /dev/null -w "%{http_code}" --max-time 15 "https://dl.google.com/dl/android/maven2/org/jetbrains/kotlinx/coroutines-core/$v/coroutines-core-$v.module" || echo "curl-failed")
-            echo "::error::GOOGLE coroutines-core $v module HTTP $gcode"
-            gcode=$(curl -s -o /dev/null -w "%{http_code}" --max-time 15 "https://dl.google.com/dl/android/maven2/org/jetbrains/kotlinx/coroutines-core-jvm/$v/coroutines-core-jvm-$v.module" || echo "curl-failed")
-            echo "::error::GOOGLE coroutines-core-jvm $v module HTTP $gcode"
-          done
+          probe() { code=$(curl -s -o /dev/null -w "%{http_code}" --max-time 15 "$1" || echo "curl-failed"); echo "::error::PROBE $2 HTTP $code"; }
+          probe "https://plugins.gradle.org/m2/org/jetbrains/kotlinx/coroutines-android/1.8.1/coroutines-android-1.8.1.module" "portal coroutines-android 1.8.1 module"
+          probe "https://plugins.gradle.org/m2/org/jetbrains/kotlinx/coroutines-android/1.7.3/coroutines-android-1.7.3.module" "portal coroutines-android 1.7.3 module"
+          probe "https://plugins.gradle.org/m2/org/jetbrains/kotlinx/coroutines-core-jvm/1.8.1/coroutines-core-jvm-1.8.1.jar" "portal coroutines-core-jvm 1.8.1 jar"
+          probe "https://maven-central.storage-download.googleapis.com/maven2/org/jetbrains/kotlinx/coroutines-android/1.8.1/coroutines-android-1.8.1.module" "gcs-central coroutines-android 1.8.1 module"
+          probe "https://maven-central.storage-download.googleapis.com/maven2/org/jetbrains/kotlinx/coroutines-core-jvm/1.8.1/coroutines-core-jvm-1.8.1.jar" "gcs-central coroutines-core-jvm 1.8.1 jar"
+          probe "https://repo.maven.apache.org/maven2/org/jetbrains/kotlinx/coroutines-android/1.8.1/coroutines-android-1.8.1.module" "central control"
 
       - name: Run unit tests
         run: |
