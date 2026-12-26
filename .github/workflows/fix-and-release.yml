@@ -79,8 +79,11 @@ jobs:
           ./gradlew lintDebug testDebugUnitTest --stacktrace 2>&1 | tee /tmp/lint-tests.log
           STATUS=${PIPESTATUS[0]}
           if [ "$STATUS" -ne 0 ]; then
-            grep -E -A6 "^e: |error:|Error:|FAILED|What went wrong|Lint found|Execution failed" /tmp/lint-tests.log | head -160 | while IFS= read -r line; do echo "::error::$line"; done
-            echo "--- tail ---"; tail -100 /tmp/lint-tests.log
+            echo "::group::Lint errors (XML report)"
+            grep -B1 -A6 'severity="Error"' app/build/reports/lint-results-debug.xml 2>/dev/null | head -120 || true
+            echo "::endgroup::"
+            grep -E -A6 "^e: |error:|FAILED|What went wrong|Lint found|Execution failed" /tmp/lint-tests.log | head -120 | while IFS= read -r line; do echo "::error::$line"; done
+            echo "--- tail ---"; tail -60 /tmp/lint-tests.log
           fi
           exit $STATUS
 
