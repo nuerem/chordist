@@ -144,7 +144,7 @@ jobs:
           ls -la /dev/kvm || true
 
       - name: Emulator cold-launch smoke test
-        uses: reactivecircus/android-emulator-runner@v1
+        uses: reactivecircus/android-emulator-runner@v2
         with:
           api-level: 34
           target: google_apis
