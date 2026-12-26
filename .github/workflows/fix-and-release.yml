@@ -182,9 +182,12 @@ jobs:
           timeout 1200 ./gradlew connectedDebugAndroidTest 2>&1 | tee /tmp/androidtest.log
           TEST_STATUS=${PIPESTATUS[0]}
           if [ "$TEST_STATUS" -ne 0 ]; then
-            XMLMSG=$(grep -h -oE 'message="[^"]{0,400}"' app/build/outputs/androidTest-results/connected/*/*.xml 2>/dev/null | head -3 | tr '\n' '|')
-            echo "::error::connectedDebugAndroidTest FAILED. Summary: $(grep -E 'FAILED|error:|e: ' /tmp/androidtest.log | head -8 | tr '\n' '|') XML: $XMLMSG"
+            python3 tools/androidtest_digest.py || true
+            FATAL=$("$ADB" logcat -d 2>/dev/null | grep -A 30 "FATAL EXCEPTION" | head -60 || true)
+            if [ -n "$FATAL" ]; then echo "::error::App process FATAL during tests: $(echo "$FATAL" | head -25 | tr '\n' '|')"; fi
+            echo "::error::connectedDebugAndroidTest FAILED. Summary: $(grep -E 'FAILED|error:|e: ' /tmp/androidtest.log | head -8 | tr '\n' '|')"
             exit 1
+          fi
           fi
           "$ADB" install -r app/build/outputs/apk/release/app-release.apk || { echo "::error::adb install of release APK failed"; exit 1; }
           "$ADB" shell am start -W -n com.fretflow.app/.MainActivity
