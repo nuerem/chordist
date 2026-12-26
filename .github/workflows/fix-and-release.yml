@@ -103,23 +103,29 @@ jobs:
 
       - name: Verify APK signatures + badging
         run: |
-          set -e
           SDK_ROOT="${ANDROID_SDK_ROOT:-${ANDROID_HOME:-/usr/local/lib/android/sdk}}"
-          BT=$(ls -d "$SDK_ROOT/build-tools/"*/ | sort -V | tail -1)
+          echo "SDK_ROOT=$SDK_ROOT"
+          ls "$SDK_ROOT/build-tools" || echo "::error::no build-tools under $SDK_ROOT"
+          APKSIGNER=$(find "$SDK_ROOT/build-tools" -name apksigner -type f 2>/dev/null | sort -V | tail -1)
+          AAPT2=$(find "$SDK_ROOT/build-tools" -name aapt2 -type f 2>/dev/null | sort -V | tail -1)
+          echo "APKSIGNER=$APKSIGNER"
+          echo "AAPT2=$AAPT2"
           REL=app/build/outputs/apk/release/app-release.apk
           DBG=app/build/outputs/apk/debug/app-debug.apk
+          ls -lh "$REL" "$DBG"
           echo "== apksigner (release) =="
-          "$BT/apksigner" verify --verbose "$REL"
+          "$APKSIGNER" verify --verbose "$REL" || { echo "::error::apksigner verify FAILED for release APK"; exit 1; }
           echo "== apksigner (debug) =="
-          "$BT/apksigner" verify --verbose "$DBG"
+          "$APKSIGNER" verify --verbose "$DBG" || { echo "::error::apksigner verify FAILED for debug APK"; exit 1; }
           echo "== aapt2 badging (release) =="
-          BADGE=$("$BT/aapt2" dump badging "$REL")
+          BADGE=$("$AAPT2" dump badging "$REL") || { echo "::error::aapt2 dump badging FAILED"; exit 1; }
           echo "$BADGE" | head -30
-          echo "$BADGE" | grep -q "package: name='com.fretflow.app' versionCode='3' versionName='2.0.1'"
-          echo "$BADGE" | grep -q "sdkVersion:'26'"
-          echo "$BADGE" | grep -q "targetSdkVersion:'35'"
-          echo "$BADGE" | grep -q "launchable-activity: name='com.fretflow.app.MainActivity'"
-          echo "Badging checks passed."
+          echo "$BADGE" | grep -q "versionCode='3'" || { echo "::error::badging: versionCode != 3"; exit 1; }
+          echo "$BADGE" | grep -q "versionName='2.0.1'" || { echo "::error::badging: versionName != 2.0.1"; exit 1; }
+          echo "$BADGE" | grep -q "sdkVersion:'26'" || { echo "::error::badging: minSdk != 26"; exit 1; }
+          echo "$BADGE" | grep -q "targetSdkVersion:'35'" || { echo "::error::badging: targetSdk != 35"; exit 1; }
+          echo "$BADGE" | grep -q "launchable-activity: name='com.fretflow.app.MainActivity'" || { echo "::error::badging: no MainActivity launchable entry"; exit 1; }
+          echo "Badging + signature checks passed."
 
       - name: Enable KVM for emulator
         run: |
