@@ -117,7 +117,7 @@ object ImportAnalyzer {
                 continue
             }
             closeRun(i)
-            runStart = i; runName = n; scoreSum = scores[i]; scoreCount = 1
+            runStart = i; runName = n; scoreSum = scores[i].toDouble(); scoreCount = 1
         }
         closeRun(names.size)
 

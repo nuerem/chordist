@@ -138,7 +138,10 @@ class OnboardingRepository(private val loader: AssetJsonLoader) {
             }
         } ?: emptyList()
         val scoring = root.optJSONObject("scoring")?.let { sc ->
-            sc.keys().toList().map { key ->
+            val keyList = ArrayList<String>()
+            val kit = sc.keys()
+            while (kit.hasNext()) keyList.add(kit.next())
+            keyList.map { key ->
                 val v = sc.getJSONObject(key)
                 OnboardingScoring(key, v.optString("firstSongId"), v.optInt("dailyTargetMinutes", 15))
             }
