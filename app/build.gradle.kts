@@ -41,10 +41,10 @@ android {
 }
 
 configurations.configureEach {
-    exclude(group = "org.jetbrains.kotlinx", module = "coroutines-android")
-    exclude(group = "org.jetbrains.kotlinx", module = "coroutines-core")
-    exclude(group = "org.jetbrains.kotlinx", module = "coroutines-core-jvm")
-    exclude(group = "org.jetbrains.kotlinx", module = "coroutines-core-js")
+    exclude(group = "org.jetbrains.kotlinx", module = "kotlinx-coroutines-android")
+    exclude(group = "org.jetbrains.kotlinx", module = "kotlinx-coroutines-core")
+    exclude(group = "org.jetbrains.kotlinx", module = "kotlinx-coroutines-core-jvm")
+    exclude(group = "org.jetbrains.kotlinx", module = "kotlinx-coroutines-core-js")
 }
 
 room {
