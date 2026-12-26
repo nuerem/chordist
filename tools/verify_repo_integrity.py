@@ -221,6 +221,8 @@ keep_rules = os.path.exists(p("app/proguard-rules.pro")) and "JavascriptInterfac
 check(minify_off or keep_rules, "release minify disabled OR keep rules present")
 check('versionName = project.findProperty("appVersionName")?.toString() ?: "2.0.1"' in gradle or '"2.0.1"' in gradle, "versionName 2.0.1")
 check("versionCode = 3" in gradle, "versionCode 3")
+check("kotlinx.coroutines.android" in gradle, "coroutines-android declared (Main dispatcher)")
+check('exclude(group = "org.jetbrains.kotlinx", module = "kotlinx-coroutines-android")' not in gradle, "coroutines-android NOT excluded (instant-crash regression guard)")
 
 print(f"\n{PASS_N[0]} integrity checks passed, {len(FAIL)} failed")
 if FAIL:

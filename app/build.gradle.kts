@@ -85,7 +85,6 @@ android {
 // coroutines copy for processing, the APK ships the vendored SDK jar once.
 configurations.matching { val n = it.name.lowercase(); n.contains("runtimeclasspath") || n.contains("compileclasspath") }
     .configureEach {
-        exclude(group = "org.jetbrains.kotlinx", module = "kotlinx-coroutines-android")
         exclude(group = "org.jetbrains.kotlinx", module = "kotlinx-coroutines-core")
         exclude(group = "org.jetbrains.kotlinx", module = "kotlinx-coroutines-core-jvm")
         exclude(group = "org.jetbrains.kotlinx", module = "kotlinx-coroutines-core-js")
@@ -110,8 +109,11 @@ dependencies {
     implementation(libs.androidx.room.ktx)
     ksp(libs.androidx.room.compiler)
     implementation(libs.androidx.datastore.preferences)
-    // Coroutines core is vendored from the Android SDK in CI (see workflow);
-    // coroutines-android transitive from Maven Central is excluded below.
+    // Coroutines CORE is vendored from the Android SDK in CI (see workflow),
+    // but coroutines-ANDROID must ship too: it provides the MainDispatcherFactory
+    // service that Dispatchers.Main resolves through. Excluding it caused an
+    // instant NoClassDefFoundError (HandlerDispatcherKt) at first composition.
+    implementation(libs.kotlinx.coroutines.android)
     implementation(fileTree("libs") { include("*.jar"); exclude("junit*.jar"); exclude("hamcrest*.jar") })
     debugImplementation(libs.androidx.compose.ui.tooling)
     // Instrumented launch smoke test (emulator): Compose UI test on the real activity.
