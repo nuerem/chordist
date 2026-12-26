@@ -69,7 +69,10 @@ internal class HandlerMainDispatcher(
     ) {
         val task = object : Runnable {
             override fun run() {
-                if (continuation.isActive) continuation.resume(Unit)
+                if (continuation.isActive) {
+                    // resumeWith avoids the 1.9 resume(value, onCancellation) overload ambiguity
+                    continuation.resumeWith(Result.success(Unit))
+                }
             }
         }
         // Note: no invokeOnCancellation cleanup here - the isActive guard in
