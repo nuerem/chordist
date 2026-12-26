@@ -68,7 +68,7 @@ jobs:
           ./gradlew testDebugUnitTest --stacktrace 2>&1 | tee /tmp/tests.log
           STATUS=${PIPESTATUS[0]}
           if [ "$STATUS" -ne 0 ]; then
-            grep -E "^e: |error:|FAILED" /tmp/tests.log | head -50 | while IFS= read -r line; do echo "::error::$line"; done
+            grep -E "^e: |error|FAILED|requires|What went wrong|Execution failed|Caused by|Namespace|compileSdk|aar|Dependency" /tmp/tests.log | head -60 | while IFS= read -r line; do echo "::error::$line"; done
             echo "--- tail ---"
             tail -80 /tmp/tests.log
           fi
@@ -80,7 +80,7 @@ jobs:
           ./gradlew assembleDebug --stacktrace 2>&1 | tee /tmp/assemble.log
           STATUS=${PIPESTATUS[0]}
           if [ "$STATUS" -ne 0 ]; then
-            grep -E "^e: |error:|FAILED" /tmp/assemble.log | head -80 | while IFS= read -r line; do echo "::error::$line"; done
+            grep -E "^e: |error|FAILED|requires|What went wrong|Execution failed|Caused by|Namespace|compileSdk|aar|Dependency" /tmp/assemble.log | head -80 | while IFS= read -r line; do echo "::error::$line"; done
             echo "--- tail ---"
             tail -100 /tmp/assemble.log
           fi
