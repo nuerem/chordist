@@ -122,7 +122,9 @@ jobs:
           echo "$BADGE" | head -30
           echo "$BADGE" | grep -q "versionCode='3'" || { echo "::error::badging: versionCode != 3"; exit 1; }
           echo "$BADGE" | grep -q "versionName='2.0.1'" || { echo "::error::badging: versionName != 2.0.1"; exit 1; }
-          echo "$BADGE" | grep -q "sdkVersion:'26'" || { echo "::error::badging: minSdk != 26"; exit 1; }
+          SDKLINE=$(echo "$BADGE" | grep -E "^sdkVersion" || true)
+          TGTLINE=$(echo "$BADGE" | grep -E "^targetSdkVersion" || true)
+          echo "$BADGE" | grep -q "sdkVersion:'26'" || { echo "::error::badging: expected sdkVersion 26, actual lines: [$SDKLINE] [$TGTLINE]"; exit 1; }
           echo "$BADGE" | grep -q "targetSdkVersion:'35'" || { echo "::error::badging: targetSdk != 35"; exit 1; }
           echo "$BADGE" | grep -q "launchable-activity: name='com.fretflow.app.MainActivity'" || { echo "::error::badging: no MainActivity launchable entry"; exit 1; }
           echo "Badging + signature checks passed."
