@@ -190,7 +190,7 @@ fun FollowAlongScreen(container: AppContainer, source: String, onBack: () -> Uni
             if (frozen || awaitingStrum) { delay(80); continue }
             val chords = loopChords
             if (chords.isEmpty()) { delay(120); continue }
-            val beatMs = (60000.0 / bpmNow.coerceAtLeast(1) / speed.coerceAtLeast(0.05)).toLong().coerceAtLeast(60)
+            val beatMs = (60000.0 / bpmNow.coerceAtLeast(1) / speed.coerceAtLeast(0.05f)).toLong().coerceAtLeast(60)
             val slot = beatInBar * 4
             val hit = pattern?.hitAt(slot) ?: "D"
             val shape = shapeFor(chords[barIndex % chords.size])
