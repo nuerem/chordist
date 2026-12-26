@@ -1,0 +1,258 @@
+name: Fix, verify & release FretFlow 3D
+
+# Emergency hardening pipeline: integrity gates -> lint + unit tests ->
+# debug+release builds -> APK signature/badging verification -> emulator
+# cold-launch smoke test -> publish v2.0.1 (release + debug APKs).
+
+on:
+  push:
+    branches: [main, master, "arena/ba15dc8a-chordist"]
+  workflow_dispatch:
+    inputs:
+      publish:
+        description: "Publish the GitHub Release after all checks pass"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+jobs:
+  verify-build-launch:
+    name: Verify, build, launch-test, publish
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Verify repository (v1 gate)
+        run: python3 tools/verify_repo.py
+
+      - name: Verify v2.0 assets
+        run: python3 tools/verify_v2_assets.py
+
+      - name: Verify repository integrity (crash-hardening gate)
+        run: python3 tools/verify_repo_integrity.py
+
+      - name: Set up JDK 17 (Temurin)
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+          cache: gradle
+
+      - name: Set up Android SDK (platform 35)
+        run: |
+          SDK_ROOT="${ANDROID_SDK_ROOT:-${ANDROID_HOME:-/usr/local/lib/android/sdk}}"
+          echo "SDK_ROOT=$SDK_ROOT"
+          echo "sdk.dir=$SDK_ROOT" > local.properties
+          SDKMANAGER="$SDK_ROOT/cmdline-tools/latest/bin/sdkmanager"
+          yes | "$SDKMANAGER" --licenses > /dev/null 2>&1 || true
+          "$SDKMANAGER" "platforms;android-35" "build-tools;35.0.0" "platform-tools"
+
+      - name: Set up Gradle cache
+        uses: gradle/actions/setup-gradle@v4
+
+      - name: Ensure gradlew is executable
+        run: |
+          chmod +x gradlew
+          ./gradlew --version
+
+      - name: Vendor coroutines + JUnit jars (offline test deps)
+        run: |
+          SDK_ROOT="${ANDROID_SDK_ROOT:-${ANDROID_HOME:-/usr/local/lib/android/sdk}}"
+          mkdir -p app/libs
+          found=0
+          for jar in $(find "$SDK_ROOT/cmdline-tools" -name "kotlinx-coroutines-core-jvm-*.jar" 2>/dev/null | head -1); do
+            cp "$jar" app/libs/; found=1; echo "vendored $jar"
+          done
+          if [ "$found" -eq 0 ]; then echo "::error::coroutines jar not found"; exit 1; fi
+          find "$HOME/.gradle/wrapper" -name "junit-4*.jar" 2>/dev/null | head -1 | while read -r jar; do cp "$jar" app/libs/; echo "vendored $jar"; done
+          find "$HOME/.gradle/wrapper" -name "hamcrest-core-*.jar" 2>/dev/null | head -1 | while read -r jar; do cp "$jar" app/libs/; echo "vendored $jar"; done
+          ls -lh app/libs
+
+      - name: Lint + unit tests
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set +e
+          ./gradlew lintDebug testDebugUnitTest --stacktrace 2>&1 | tee /tmp/lint-tests.log
+          STATUS=${PIPESTATUS[0]}
+          if [ "$STATUS" -ne 0 ]; then
+            python3 tools/lint_digest.py || true
+            PR_NUM=$(gh pr list --head "$GITHUB_REF_NAME" --json number --jq '.[0].number' 2>/dev/null || true)
+            if [ -n "$PR_NUM" ] && [ -f /tmp/lint-errors.md ]; then gh pr comment "$PR_NUM" --body-file /tmp/lint-errors.md || true; fi
+            grep -E -A4 "Could not|Failed to|FAILURE: |What went wrong|^e: |Lint found|error:|Could not resolve|No cached version" /tmp/lint-tests.log | head -80 | while IFS= read -r line; do echo "::error::$line"; done
+            echo "--- tail ---"; tail -50 /tmp/lint-tests.log
+          fi
+          exit $STATUS
+
+
+      - name: Assemble debug + release APKs (2.0.1)
+        run: |
+          set +e
+          ./gradlew assembleDebug assembleRelease -PappVersionName=2.0.1 --stacktrace 2>&1 | tee /tmp/assemble.log
+          STATUS=${PIPESTATUS[0]}
+          if [ "$STATUS" -ne 0 ]; then
+            grep -E -A6 "^e: |error:|FAILED|What went wrong|Could not|Execution failed|Caused by|Searched in|Duplicate" /tmp/assemble.log | head -160 | while IFS= read -r line; do echo "::error::$line"; done
+            echo "--- tail ---"; tail -100 /tmp/assemble.log
+          fi
+          exit $STATUS
+
+      - name: Verify APK signatures + badging
+        run: |
+          SDK_ROOT="${ANDROID_SDK_ROOT:-${ANDROID_HOME:-/usr/local/lib/android/sdk}}"
+          echo "SDK_ROOT=$SDK_ROOT"
+          ls "$SDK_ROOT/build-tools" || echo "::error::no build-tools under $SDK_ROOT"
+          APKSIGNER=$(find "$SDK_ROOT/build-tools" -name apksigner -type f 2>/dev/null | sort -V | tail -1)
+          AAPT2=$(find "$SDK_ROOT/build-tools" -name aapt2 -type f 2>/dev/null | sort -V | tail -1)
+          echo "APKSIGNER=$APKSIGNER"
+          echo "AAPT2=$AAPT2"
+          REL=app/build/outputs/apk/release/app-release.apk
+          DBG=app/build/outputs/apk/debug/app-debug.apk
+          ls -lh "$REL" "$DBG"
+          echo "== apksigner (release) =="
+          "$APKSIGNER" verify --verbose "$REL" || { echo "::error::apksigner verify FAILED for release APK"; exit 1; }
+          echo "== apksigner (debug) =="
+          "$APKSIGNER" verify --verbose "$DBG" || { echo "::error::apksigner verify FAILED for debug APK"; exit 1; }
+          echo "== aapt2 badging (release) =="
+          BADGE=$("$AAPT2" dump badging "$REL") || { echo "::error::aapt2 dump badging FAILED"; exit 1; }
+          echo "$BADGE" | head -30
+          echo "$BADGE" | grep -q "versionCode='3'" || { echo "::error::badging: versionCode != 3"; exit 1; }
+          echo "$BADGE" | grep -q "versionName='2.0.1'" || { echo "::error::badging: versionName != 2.0.1"; exit 1; }
+          # aapt2 35 badging omits the sdkVersion line; read minSdk from the manifest tree (0x1a = 26)
+          XMLTREE=$("$AAPT2" dump xmltree --file AndroidManifest.xml "$REL" 2>&1)
+          echo "$XMLTREE" | grep -q "uses-sdk" || { echo "::error::aapt2 xmltree FAILED or empty: $(echo "$XMLTREE" | head -3)"; exit 1; }
+          MINLINE=$(echo "$XMLTREE" | grep -m1 "minSdkVersion" || true)
+          echo "manifest minSdkVersion line: $MINLINE"
+          MINSDK=$(echo "$MINLINE" | sed -E 's/\([0-9xXa-fA-F]+\)//g' | grep -oE "0x[0-9a-fA-F]+|[0-9]+" | tail -1)
+          case "$MINSDK" in
+            0x1a|0x1A|26) echo "minSdk OK: $MINSDK" ;;
+            *) echo "::error::badging: minSdkVersion != 26 (raw=[$MINSDK], line=[$MINLINE])"; exit 1 ;;
+          esac
+          echo "$BADGE" | grep -q "targetSdkVersion:'35'" || { echo "::error::badging: targetSdk != 35"; exit 1; }
+          echo "$BADGE" | grep -q "launchable-activity: name='com.fretflow.app.MainActivity'" || { echo "::error::badging: no MainActivity launchable entry"; exit 1; }
+          echo "Badging + signature checks passed."
+
+      - name: Enable KVM for emulator
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --action change
+          sudo /lib/systemd/systemd-udev-settle || true
+          ls -la /dev/kvm || echo "::warning::/dev/kvm not present - emulator will use software accel (slow boot)"
+          id
+
+      - name: Emulator cold-launch smoke test (manual boot)
+        run: |
+          set +e
+          SDK_ROOT="${ANDROID_SDK_ROOT:-${ANDROID_HOME:-/usr/local/lib/android/sdk}}"
+          SDKMANAGER="$SDK_ROOT/cmdline-tools/latest/bin/sdkmanager"
+          AVDMANAGER="$SDK_ROOT/cmdline-tools/latest/bin/avdmanager"
+          ADB="$SDK_ROOT/platform-tools/adb"
+          EMU="$SDK_ROOT/emulator/emulator"
+          yes | "$SDKMANAGER" --licenses > /dev/null 2>&1 || true
+          timeout 900 "$SDKMANAGER" "emulator" "platform-tools" "system-images;android-34;google_apis;x86_64" > /tmp/sdk-install.log 2>&1 || { echo "::error::sdkmanager install failed/timeout: $(tail -c 700 /tmp/sdk-install.log | tr '\n' '|')"; exit 1; }
+          echo "::warning::stage=sdkmanager done"
+          if [ -c /dev/kvm ]; then echo "::warning::/dev/kvm present (hardware accel available)"; else echo "::warning::/dev/kvm ABSENT (software accel, slow boot expected)"; fi
+          export ANDROID_AVD_HOME="$HOME/.android/avd"
+          mkdir -p "$ANDROID_AVD_HOME"
+          if [ ! -f "$ANDROID_AVD_HOME/test.avd/config.ini" ]; then
+            echo no | "$AVDMANAGER" create avd -n test -k "system-images;android-34;google_apis;x86_64" -d pixel_6 > /tmp/avd.log 2>&1 || { echo "::error::avdmanager create failed: $(tail -c 700 /tmp/avd.log | tr '\n' '|')"; exit 1; }
+          fi
+          echo "::warning::AVD dir listing: $(ls "$ANDROID_AVD_HOME" 2>&1 | tr '\n' ' ')"
+          [ -f "$ANDROID_AVD_HOME/test.ini" ] || { echo "::error::AVD test.ini missing after create. avd.log: $(tail -c 700 /tmp/avd.log 2>/dev/null | tr '\n' '|'). list-avds: $("$EMU" -list-avds 2>&1 | tr '\n' '|')"; exit 1; }
+          nohup "$EMU" -avd test -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back none -netdelay none -netspeed full > /tmp/emulator.log 2>&1 &
+          sleep 5
+          timeout 60 "$ADB" wait-for-device || true
+          echo "::warning::stage=emulator launched, waiting for boot"
+          BOOTED=""
+          for i in $(seq 1 120); do
+            BC=$("$ADB" shell getprop sys.boot_completed 2>/dev/null | tr -d '\r' || true)
+            if [ "$BC" = "1" ]; then BOOTED=yes; echo "Emulator booted after ~$((i*10))s"; break; fi
+            sleep 10
+          done
+          if [ -z "$BOOTED" ]; then
+            echo "::error::Emulator boot timeout (1200s). Devices: $("$ADB" devices 2>&1 | tr '\n' '|'). list-avds: $("$EMU" -list-avds 2>&1 | tr '\n' '|'). Emulator log tail: $(tail -c 1000 /tmp/emulator.log | tr '\n' '|')"
+            exit 1
+          fi
+          "$ADB" devices
+          echo "::warning::stage=boot complete, running instrumented tests"
+          timeout 1200 ./gradlew connectedDebugAndroidTest 2>&1 | tee /tmp/androidtest.log
+          TEST_STATUS=${PIPESTATUS[0]}
+          echo "::warning::stage=connectedDebugAndroidTest finished rc=$TEST_STATUS"
+          if [ "$TEST_STATUS" -ne 0 ]; then
+            python3 tools/androidtest_digest.py || true
+            FATAL=$("$ADB" logcat -d 2>/dev/null | grep -A 30 "FATAL EXCEPTION" | head -60 || true)
+            if [ -n "$FATAL" ]; then echo "::error::App process FATAL during tests: $(echo "$FATAL" | head -25 | tr '\n' '|')"; fi
+            echo "::error::connectedDebugAndroidTest FAILED. Summary: $(grep -E 'FAILED|error:|e: ' /tmp/androidtest.log | head -8 | tr '\n' '|')"
+            exit 1
+          fi
+          echo "::warning::stage=post-tests: checking device before install: $(timeout 30 "$ADB" devices 2>&1 | tr '\n' '|')"
+          IRC=0
+          timeout 180 "$ADB" install -r app/build/outputs/apk/release/app-release.apk > /tmp/install.log 2>&1 || IRC=$?
+          echo "::warning::stage=adb install rc=$IRC out: $(tail -c 300 /tmp/install.log | tr '\n' '|')"
+          if [ "$IRC" != "0" ]; then
+            echo "::error::adb install of release APK FAILED rc=$IRC. Emulator log tail: $(tail -c 700 /tmp/emulator.log | tr '\n' '|')"
+            exit 1
+          fi
+          echo "::warning::stage=install ok, am-starting release APK"
+          AMRC=0
+          timeout 60 "$ADB" shell am start -W -n com.fretflow.app/.MainActivity > /tmp/amstart.log 2>&1 || AMRC=$?
+          echo "::warning::stage=am start rc=$AMRC out: $(tail -c 300 /tmp/amstart.log | tr '\n' '|')"
+          if [ "$AMRC" != "0" ]; then
+            echo "::error::am start FAILED rc=$AMRC. logcat: $(timeout 30 "$ADB" logcat -d 2>/dev/null | grep -A 20 'FATAL EXCEPTION' | head -30 | tr '\n' '|')"
+            exit 1
+          fi
+          sleep 6
+          PID=$(timeout 30 "$ADB" shell pidof com.fretflow.app 2>/dev/null || true)
+          echo "::warning::stage=pidof=[$PID]"
+          if [ -z "$PID" ]; then
+            echo "::error::App process died after cold start. logcat: $(timeout 30 "$ADB" logcat -d 2>/dev/null | grep -A 25 'FATAL EXCEPTION' | head -40 | tr '\n' '|')"
+            exit 1
+          fi
+          FATAL=$(timeout 30 "$ADB" logcat -d 2>/dev/null | grep -A 25 "FATAL EXCEPTION" || true)
+          if [ -n "$FATAL" ]; then echo "::error::FATAL EXCEPTION in logcat: $(echo "$FATAL" | head -20 | tr '\n' '|')"; exit 1; fi
+          timeout 30 "$ADB" shell screencap -p /sdcard/smoke.png || true
+          timeout 30 "$ADB" pull /sdcard/smoke.png ./smoke.png || true
+          echo "Emulator launch smoke test passed."
+
+      - name: Upload launch screenshot (diagnostic)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: launch-smoke-screenshot
+          path: smoke.png
+          if-no-files-found: warn
+          retention-days: 14
+
+      - name: Package APKs + SHA-256 checksums
+        run: |
+          mkdir -p dist
+          cp app/build/outputs/apk/release/app-release.apk dist/FretFlow3D-v2.0.1-release.apk
+          cp app/build/outputs/apk/debug/app-debug.apk dist/FretFlow3D-v2.0.1-debug.apk
+          cd dist
+          sha256sum *.apk > checksums.txt
+          cat checksums.txt
+          ls -lh
+
+      - name: Build release notes (2.0.1 fixes)
+        run: |
+          python3 tools/release_notes.py 2.0.1 > dist/RELEASE_NOTES.md
+          cat dist/RELEASE_NOTES.md
+
+      - name: Publish GitHub Release v2.0.1
+        if: github.event_name == 'push' || inputs.publish == true
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: v2.0.1
+          target_commitish: ${{ github.sha }}
+          name: FretFlow 3D v2.0.1 - Launch Guard
+          body_path: dist/RELEASE_NOTES.md
+          files: |
+            dist/FretFlow3D-v2.0.1-release.apk
+            dist/FretFlow3D-v2.0.1-debug.apk
+            dist/checksums.txt
+          fail_on_unmatched_files: true

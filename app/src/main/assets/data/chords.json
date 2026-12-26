@@ -1,0 +1,10931 @@
+[
+ {
+  "id": "c",
+  "name": "C",
+  "root": "C",
+  "quality": "maj",
+  "suffix": "",
+  "category": "Major",
+  "difficulty": 1,
+  "tip": "Ring the full chord. Lift each finger only enough to clear the string, and keep fingertips arched so nothing buzzes.",
+  "voicings": [
+   {
+    "label": "Open position",
+    "frets": [
+     -1,
+     3,
+     2,
+     0,
+     1,
+     0
+    ],
+    "fingers": [
+     0,
+     3,
+     2,
+     0,
+     1,
+     0
+    ],
+    "barreFret": 0,
+    "barreFromString": -1,
+    "barreToString": -1,
+    "notes": [
+     null,
+     "C",
+     "E",
+     "G",
+     "C",
+     "E"
+    ],
+    "intervals": [
+     "1",
+     "3",
+     "5"
+    ]
+   },
+   {
+    "label": "E-shape barre fret 8",
+    "frets": [
+     8,
+     10,
+     10,
+     9,
+     8,
+     8
+    ],
+    "fingers": [
+     1,
+     3,
+     4,
+     2,
+     1,
+     1
+    ],
+    "barreFret": 8,
+    "barreFromString": 0,
+    "barreToString": 5,
+    "notes": [
+     "C",
+     "G",
+     "C",
+     "E",
+     "G",
+     "C"
+    ],
+    "intervals": [
+     "1",
+     "3",
+     "5"
+    ]
+   },
+   {
+    "label": "A-shape fret 3",
+    "frets": [
+     -1,
+     3,
+     5,
+     5,
+     5,
+     3
+    ],
+    "fingers": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     1
+    ],
+    "barreFret": 3,
+    "barreFromString": 1,
+    "barreToString": 5,
+    "notes": [
+     null,
+     "C",
+     "G",
+     "C",
+     "E",
+     "G"
+    ],
+    "intervals": [
+     "1",
+     "3",
+     "5"
+    ]
+   }
+  ],
+  "notes": [
+   "C",
+   "E",
+   "G"
+  ]
+ },
+ {
+  "id": "cm",
+  "name": "Cm",
+  "root": "C",
+  "quality": "min",
+  "suffix": "m",
+  "category": "Minor",
+  "difficulty": 3,
+  "tip": "Minor chords want a soft, round fingertip curve. Check the middle string last - it mutes first when fingers slouch.",
+  "voicings": [
+   {
+    "label": "E-shape barre fret 8",
+    "frets": [
+     8,
+     10,
+     10,
+     8,
+     8,
+     8
+    ],
+    "fingers": [
+     1,
+     2,
+     3,
+     1,
+     1,
+     1
+    ],
+    "barreFret": 8,
+    "barreFromString": 0,
+    "barreToString": 5,
+    "notes": [
+     "C",
+     "G",
+     "C",
+     "Db",
+     "G",
+     "C"
+    ],
+    "intervals": [
+     "1",
+     "b3",
+     "5"
+    ]
+   },
+   {
+    "label": "A-shape fret 3",
+    "frets": [
+     -1,
+     3,
+     5,
+     5,
+     4,
+     3
+    ],
+    "fingers": [
+     0,
+     1,
+     3,
+     4,
+     2,
+     1
+    ],
+    "barreFret": 3,
+    "barreFromString": 1,
+    "barreToString": 5,
+    "notes": [
+     null,
+     "C",
+     "G",
+     "C",
+     "Db",
+     "G"
+    ],
+    "intervals": [
+     "1",
+     "b3",
+     "5"
+    ]
+   }
+  ],
+  "notes": [
+   "C",
+   "Db",
+   "G"
+  ]
+ },
+ {
+  "id": "c7",
+  "name": "C7",
+  "root": "C",
+  "quality": "7",
+  "suffix": "7",
+  "category": "Dominant 7th",
+  "difficulty": 2,
+  "tip": "The flat 7 gives the bluesy pull. Keep the 3rd finger light so the high strings keep ringing.",
+  "voicings": [
+   {
+    "label": "Open position",
+    "frets": [
+     -1,
+     3,
+     2,
+     3,
+     1,
+     0
+    ],
+    "fingers": [
+     0,
+     3,
+     2,
+     4,
+     1,
+     0
+    ],
+    "barreFret": 0,
+    "barreFromString": -1,
+    "barreToString": -1,
+    "notes": [
+     null,
+     "C",
+     "E",
+     "A#",
+     "C",
+     "E"
+    ],
+    "intervals": [
+     "1",
+     "3",
+     "b7"
+    ]
+   },
+   {
+    "label": "E-shape barre fret 8",
+    "frets": [
+     8,
+     10,
+     8,
+     9,
+     8,
+     8
+    ],
+    "fingers": [
+     1,
+     3,
+     1,
+     2,
+     1,
+     1
+    ],
+    "barreFret": 8,
+    "barreFromString": 0,
+    "barreToString": 5,
+    "notes": [
+     "C",
+     "G",
+     "A#",
+     "E",
+     "G",
+     "C"
+    ],
+    "intervals": [
+     "1",
+     "3",
+     "5",
+     "b7"
+    ]
+   },
+   {
+    "label": "A-shape fret 3",
+    "frets": [
+     -1,
+     3,
+     5,
+     3,
+     5,
+     3
+    ],
+    "fingers": [
+     0,
+     1,
+     2,
+     1,
+     3,
+     1
+    ],
+    "barreFret": 3,
+    "barreFromString": 1,
+    "barreToString": 5,
+    "notes": [
+     null,
+     "C",
+     "G",
+     "A#",
+     "E",
+     "G"
+    ],
+    "intervals": [
+     "1",
+     "3",
+     "5",
+     "b7"
+    ]
+   }
+  ],
+  "notes": [
+   "A#",
+   "C",
+   "E"
+  ]
+ },
+ {
+  "id": "cmaj7",
+  "name": "Cmaj7",
+  "root": "C",
+  "quality": "maj7",
+  "suffix": "maj7",
+  "category": "Major 7th",
+  "difficulty": 3,
+  "tip": "Maj7 is a colour chord: let the top strings ring and keep pressure feather-light.",
+  "voicings": [
+   {
+    "label": "Open position",
+    "frets": [
+     -1,
+     3,
+     2,
+     0,
+     0,
+     0
+    ],
+    "fingers": [
+     0,
+     3,
+     2,
+     0,
+     0,
+     0
+    ],
+    "barreFret": 0,
+    "barreFromString": -1,
+    "barreToString": -1,
+    "notes": [
+     null,
+     "C",
+     "E",
+     "G",
+     "B",
+     "E"
+    ],
+    "intervals": [
+     "1",
+     "3",
+     "5",
+     "7"
+    ]
+   },
+   {
+    "label": "E-shape barre fret 8",
+    "frets": [
+     8,
+     10,
+     9,
+     9,
+     8,
+     8
+    ],
+    "fingers": [
+     1,
+     4,
+     2,
+     3,
+     1,
+     1
+    ],
+    "barreFret": 8,
+    "barreFromString": 0,
+    "barreToString": 5,
+    "notes": [
+     "C",
+     "G",
+     "B",
+     "E",
+     "G",
+     "C"
+    ],
+    "intervals": [
+     "1",
+     "3",
+     "5",
+     "7"
+    ]
+   },
+   {
+    "label": "A-shape fret 3",
+    "frets": [
+     -1,
+     3,
+     5,
+     4,
+     5,
+     3
+    ],
+    "fingers": [
+     0,
+     1,
+     3,
+     2,
+     4,
+     1
+    ],
+    "barreFret": 3,
+    "barreFromString": 1,
+    "barreToString": 5,
+    "notes": [
+     null,
+     "C",
+     "G",
+     "B",
+     "E",
+     "G"
+    ],
+    "intervals": [
+     "1",
+     "3",
+     "5",
+     "7"
+    ]
+   }
+  ],
+  "notes": [
+   "B",
+   "C",
+   "E",
+   "G"
+  ]
+ },
+ {
+  "id": "cm7",
+  "name": "Cm7",
+  "root": "C",
+  "quality": "m7",
+  "suffix": "m7",
+  "category": "Minor 7th",
+  "difficulty": 3,
+  "tip": "Two-finger m7 shapes reward a relaxed wrist. Anchor the root finger and only add the colour finger.",
+  "voicings": [
+   {
+    "label": "E-shape barre fret 8",
+    "frets": [
+     8,
+     10,
+     8,
+     8,
+     8,
+     8
+    ],
+    "fingers": [
+     1,
+     2,
+     1,
+     1,
+     1,
+     1
+    ],
+    "barreFret": 8,
+    "barreFromString": 0,
+    "barreToString": 5,
+    "notes": [
+     "C",
+     "G",
+     "A#",
+     "Db",
+     "G",
+     "C"
+    ],
+    "intervals": [
+     "1",
+     "b3",
+     "5",
+     "b7"
+    ]
+   },
+   {
+    "label": "A-shape fret 3",
+    "frets": [
+     -1,
+     3,
+     5,
+     3,
+     4,
+     3
+    ],
+    "fingers": [
+     0,
+     1,
+     3,
+     1,
+     2,
+     1
+    ],
+    "barreFret": 3,
+    "barreFromString": 1,
+    "barreToString": 5,
+    "notes": [
+     null,
+     "C",
+     "G",
+     "A#",
+     "Db",
+     "G"
+    ],
+    "intervals": [
+     "1",
+     "b3",
+     "5",
+     "b7"
+    ]
+   }
+  ],
+  "notes": [
+   "A#",
+   "C",
+   "Db",
+   "G"
+  ]
+ },
+ {
+  "id": "csus2",
+  "name": "Csus2",
+  "root": "C",
+  "quality": "sus2",
+  "suffix": "sus2",
+  "category": "Sus2",
+  "difficulty": 3,
+  "tip": "Sus2 opens the 3rd up. Roll the finger slightly toward the nut for a cleaner 9th.",
+  "voicings": [
+   {
+    "label": "A-shape fret 3",
+    "frets": [
+     -1,
+     3,
+     5,
+     5,
+     3,
+     3
+    ],
+    "fingers": [
+     0,
+     1,
+     2,
+     3,
+     1,
+     1
+    ],
+    "barreFret": 3,
+    "barreFromString": 1,
+    "barreToString": 5,
+    "notes": [
+     null,
+     "C",
+     "G",
+     "C",
+     "D",
+     "G"
+    ],
+    "intervals": [
+     "1",
+     "9",
+     "5"
+    ]
+   }
+  ],
+  "notes": [
+   "C",
+   "D",
+   "G"
+  ]
+ },
+ {
+  "id": "csus4",
+  "name": "Csus4",
+  "root": "C",
+  "quality": "sus4",
+  "suffix": "sus4",
+  "category": "Sus4",
+  "difficulty": 3,
+  "tip": "Sus4 leans on the 4th; resolve it by dropping to the 3rd without lifting the other fingers.",
+  "voicings": [
+   {
+    "label": "E-shape barre fret 8",
+    "frets": [
+     8,
+     10,
+     10,
+     10,
+     8,
+     8
+    ],
+    "fingers": [
+     1,
+     2,
+     3,
+     4,
+     1,
+     1
+    ],
+    "barreFret": 8,
+    "barreFromString": 0,
+    "barreToString": 5,
+    "notes": [
+     "C",
+     "G",
+     "C",
+     "F",
+     "G",
+     "C"
+    ],
+    "intervals": [
+     "1",
+     "4",
+     "5"
+    ]
+   },
+   {
+    "label": "A-shape fret 3",
+    "frets": [
+     -1,
+     3,
+     5,
+     5,
+     6,
+     3
+    ],
+    "fingers": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     1
+    ],
+    "barreFret": 3,
+    "barreFromString": 1,
+    "barreToString": 5,
+    "notes": [
+     null,
+     "C",
+     "G",
+     "C",
+     "F",
+     "G"
+    ],
+    "intervals": [
+     "1",
+     "4",
+     "5"
+    ]
+   }
+  ],
+  "notes": [
+   "C",
+   "F",
+   "G"
+  ]
+ },
+ {
+  "id": "cadd9",
+  "name": "Cadd9",
+  "root": "C",
+  "quality": "add9",
+  "suffix": "add9",
+  "category": "Add9",
+  "difficulty": 4,
+  "tip": "Add9 needs three ringing voices. Pluck each string once slowly, then strum.",
+  "voicings": [
+   {
+    "label": "E-shape barre fret 8",
+    "frets": [
+     8,
+     10,
+     12,
+     9,
+     8,
+     8
+    ],
+    "fingers": [
+     1,
+     3,
+     4,
+     2,
+     1,
+     1
+    ],
+    "barreFret": 8,
+    "barreFromString": 0,
+    "barreToString": 5,
+    "notes": [
+     "C",
+     "G",
+     "D",
+     "E",
+     "G",
+     "C"
+    ],
+    "intervals": [
+     "1",
+     "9",
+     "3",
+     "5"
+    ]
+   },
+   {
+    "label": "A-shape fret 3",
+    "frets": [
+     -1,
+     3,
+     5,
+     7,
+     5,
+     3
+    ],
+    "fingers": [
+     0,
+     1,
+     2,
+     4,
+     3,
+     1
+    ],
+    "barreFret": 3,
+    "barreFromString": 1,
+    "barreToString": 5,
+    "notes": [
+     null,
+     "C",
+     "G",
+     "D",
+     "E",
+     "G"
+    ],
+    "intervals": [
+     "1",
+     "9",
+     "3",
+     "5"
+    ]
+   }
+  ],
+  "notes": [
+   "C",
+   "D",
+   "E",
+   "G"
+  ]
+ },
+ {
+  "id": "cdim",
+  "name": "Cdim",
+  "root": "C",
+  "quality": "dim",
+  "suffix": "dim",
+  "category": "Diminished",
+  "difficulty": 5,
+  "tip": "Diminished shapes are symmetrical - the same grip works everywhere. Clamp evenly, all fingers share pressure.",
+  "voicings": [
+   {
+    "label": "Position voicing",
+    "frets": [
+     -1,
+     9,
+     -1,
+     8,
+     -1,
+     8
+    ],
+    "fingers": [
+     0,
+     2,
+     0,
+     1,
+     0,
+     1
+    ],
+    "barreFret": 8,
+    "barreFromString": 3,
+    "barreToString": 5,
+    "notes": [
+     null,
+     "F#",
+     null,
+     "Db",
+     null,
+     "C"
+    ],
+    "intervals": [
+     "1",
+     "b3",
+     "b5"
+    ]
+   }
+  ],
+  "notes": [
+   "C",
+   "Db",
+   "F#"
+  ]
+ },
+ {
+  "id": "caug",
+  "name": "Caug",
+  "root": "C",
+  "quality": "aug",
+  "suffix": "aug",
+  "category": "Augmented",
+  "difficulty": 5,
+  "tip": "Augmented triads divide the octave in thirds. Keep the hand tall and the thumb centred.",
+  "voicings": [
+   {
+    "label": "Position voicing",
+    "frets": [
+     -1,
+     11,
+     -1,
+     9,
+     -1,
+     8
+    ],
+    "fingers": [
+     0,
+     3,
+     0,
+     2,
+     0,
+     1
+    ],
+    "barreFret": 8,
+    "barreFromString": 5,
+    "barreToString": 5,
+    "notes": [
+     null,
+     "G#",
+     null,
+     "E",
+     null,
+     "C"
+    ],
+    "intervals": [
+     "1",
+     "3",
+     "#5"
+    ]
+   }
+  ],
+  "notes": [
+   "C",
+   "E",
+   "G#"
+  ]
+ },
+ {
+  "id": "cm7flat5",
+  "name": "Cm7b5",
+  "root": "C",
+  "quality": "m7b5",
+  "suffix": "m7b5",
+  "category": "Half-Diminished",
+  "difficulty": 5,
+  "tip": "m7b5 is the ii chord of minor keys. Roll the index slightly so the flat fifth speaks clearly.",
+  "voicings": [
+   {
+    "label": "Position voicing",
+    "frets": [
+     -1,
+     9,
+     -1,
+     8,
+     11,
+     8
+    ],
+    "fingers": [
+     0,
+     2,
+     0,
+     1,
+     3,
+     1
+    ],
+    "barreFret": 8,
+    "barreFromString": 3,
+    "barreToString": 5,
+    "notes": [
+     null,
+     "F#",
+     null,
+     "Db",
+     "A#",
+     "C"
+    ],
+    "intervals": [
+     "1",
+     "b3",
+     "b5",
+     "b7"
+    ]
+   }
+  ],
+  "notes": [
+   "A#",
+   "C",
+   "Db",
+   "F#"
+  ]
+ },
+ {
+  "id": "csharp",
+  "name": "C#",
+  "root": "C#",
+  "quality": "maj",
+  "suffix": "",
+  "category": "Major",
+  "difficulty": 2,
+  "tip": "Ring the full chord. Lift each finger only enough to clear the string, and keep fingertips arched so nothing buzzes.",
+  "voicings": [
+   {
+    "label": "E-shape barre fret 9",
+    "frets": [
+     9,
+     11,
+     11,
+     10,
+     9,
+     9
+    ],
+    "fingers": [
+     1,
+     3,
+     4,
+     2,
+     1,
+     1
+    ],
+    "barreFret": 9,
+    "barreFromString": 0,
+    "barreToString": 5,
+    "notes": [
+     "C#",
+     "G#",
+     "C#",
+     "F",
+     "G#",
+     "C#"
+    ],
+    "intervals": [
+     "1",
+     "3",
+     "5"
+    ]
+   },
+   {
+    "label": "A-shape fret 4",
+    "frets": [
+     -1,
+     4,
+     6,
+     6,
+     6,
+     4
+    ],
+    "fingers": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     1
+    ],
+    "barreFret": 4,
+    "barreFromString": 1,
+    "barreToString": 5,
+    "notes": [
+     null,
+     "C#",
+     "G#",
+     "C#",
+     "F",
+     "G#"
+    ],
+    "intervals": [
+     "1",
+     "3",
+     "5"
+    ]
+   }
+  ],
+  "notes": [
+   "C#",
+   "F",
+   "G#"
+  ]
+ },
+ {
+  "id": "csharpm",
+  "name": "C#m",
+  "root": "C#",
+  "quality": "min",
+  "suffix": "m",
+  "category": "Minor",
+  "difficulty": 3,
+  "tip": "Minor chords want a soft, round fingertip curve. Check the middle string last - it mutes first when fingers slouch.",
+  "voicings": [
+   {
+    "label": "E-shape barre fret 9",
+    "frets": [
+     9,
+     11,
+     11,
+     9,
+     9,
+     9
+    ],
+    "fingers": [
+     1,
+     2,
+     3,
+     1,
+     1,
+     1
+    ],
+    "barreFret": 9,
+    "barreFromString": 0,
+    "barreToString": 5,
+    "notes": [
+     "C#",
+     "G#",
+     "C#",
+     "E",
+     "G#",
+     "C#"
+    ],
+    "intervals": [
+     "1",
+     "b3",
+     "5"
+    ]
+   },
+   {
+    "label": "A-shape fret 4",
+    "frets": [
+     -1,
+     4,
+     6,
+     6,
+     5,
+     4
+    ],
+    "fingers": [
+     0,
+     1,
+     3,
+     4,
+     2,
+     1
+    ],
+    "barreFret": 4,
+    "barreFromString": 1,
+    "barreToString": 5,
+    "notes": [
+     null,
+     "C#",
+     "G#",
+     "C#",
+     "E",
+     "G#"
+    ],
+    "intervals": [
+     "1",
+     "b3",
+     "5"
+    ]
+   }
+  ],
+  "notes": [
+   "C#",
+   "E",
+   "G#"
+  ]
+ },
+ {
+  "id": "csharp7",
+  "name": "C#7",
+  "root": "C#",
+  "quality": "7",
+  "suffix": "7",
+  "category": "Dominant 7th",
+  "difficulty": 3,
+  "tip": "The flat 7 gives the bluesy pull. Keep the 3rd finger light so the high strings keep ringing.",
+  "voicings": [
+   {
+    "label": "E-shape barre fret 9",
+    "frets": [
+     9,
+     11,
+     9,
+     10,
+     9,
+     9
+    ],
+    "fingers": [
+     1,
+     3,
+     1,
+     2,
+     1,
+     1
+    ],
+    "barreFret": 9,
+    "barreFromString": 0,
+    "barreToString": 5,
+    "notes": [
+     "C#",
+     "G#",
+     "B",
+     "F",
+     "G#",
+     "C#"
+    ],
+    "intervals": [
+     "1",
+     "3",
+     "5",
+     "b7"
+    ]
+   },
+   {
+    "label": "A-shape fret 4",
+    "frets": [
+     -1,
+     4,
+     6,
+     4,
+     6,
+     4
+    ],
+    "fingers": [
+     0,
+     1,
+     2,
+     1,
+     3,
+     1
+    ],
+    "barreFret": 4,
+    "barreFromString": 1,
+    "barreToString": 5,
+    "notes": [
+     null,
+     "C#",
+     "G#",
+     "B",
+     "F",
+     "G#"
+    ],
+    "intervals": [
+     "1",
+     "3",
+     "5",
+     "b7"
+    ]
+   }
+  ],
+  "notes": [
+   "B",
+   "C#",
+   "F",
+   "G#"
+  ]
+ },
+ {
+  "id": "csharpmaj7",
+  "name": "C#maj7",
+  "root": "C#",
+  "quality": "maj7",
+  "suffix": "maj7",
+  "category": "Major 7th",
+  "difficulty": 4,
+  "tip": "Maj7 is a colour chord: let the top strings ring and keep pressure feather-light.",
+  "voicings": [
+   {
+    "label": "E-shape barre fret 9",
+    "frets": [
+     9,
+     11,
+     10,
+     10,
+     9,
+     9
+    ],
+    "fingers": [
+     1,
+     4,
+     2,
+     3,
+     1,
+     1
+    ],
+    "barreFret": 9,
+    "barreFromString": 0,
+    "barreToString": 5,
+    "notes": [
+     "C#",
+     "G#",
+     "C",
+     "F",
+     "G#",
+     "C#"
+    ],
+    "intervals": [
+     "7",
+     "1",
+     "3",
+     "5"
+    ]
+   },
+   {
+    "label": "A-shape fret 4",
+    "frets": [
+     -1,
+     4,
+     6,
+     5,
+     6,
+     4
+    ],
+    "fingers": [
+     0,
+     1,
+     3,
+     2,
+     4,
+     1
+    ],
+    "barreFret": 4,
+    "barreFromString": 1,
+    "barreToString": 5,
+    "notes": [
+     null,
+     "C#",
+     "G#",
+     "C",
+     "F",
+     "G#"
+    ],
+    "intervals": [
+     "7",
+     "1",
+     "3",
+     "5"
+    ]
+   }
+  ],
+  "notes": [
+   "C",
+   "C#",
+   "F",
+   "G#"
+  ]
+ },
+ {
+  "id": "csharpm7",
+  "name": "C#m7",
+  "root": "C#",
+  "quality": "m7",
+  "suffix": "m7",
+  "category": "Minor 7th",
+  "difficulty": 3,
+  "tip": "Two-finger m7 shapes reward a relaxed wrist. Anchor the root finger and only add the colour finger.",
+  "voicings": [
+   {
+    "label": "E-shape barre fret 9",
+    "frets": [
+     9,
+     11,
+     9,
+     9,
+     9,
+     9
+    ],
+    "fingers": [
+     1,
+     2,
+     1,
+     1,
+     1,
+     1
+    ],
+    "barreFret": 9,
+    "barreFromString": 0,
+    "barreToString": 5,
+    "notes": [
+     "C#",
+     "G#",
+     "B",
+     "E",
+     "G#",
+     "C#"
+    ],
+    "intervals": [
+     "1",
+     "b3",
+     "5",
+     "b7"
+    ]
+   },
+   {
+    "label": "A-shape fret 4",
+    "frets": [
+     -1,
+     4,
+     6,
+     4,
+     5,
+     4
+    ],
+    "fingers": [
+     0,
+     1,
+     3,
+     1,
+     2,
+     1
+    ],
+    "barreFret": 4,
+    "barreFromString": 1,
+    "barreToString": 5,
+    "notes": [
+     null,
+     "C#",
+     "G#",
+     "B",
+     "E",
+     "G#"
+    ],
+    "intervals": [
+     "1",
+     "b3",
+     "5",
+     "b7"
+    ]
+   }
+  ],
+  "notes": [
+   "B",
+   "C#",
+   "E",
+   "G#"
+  ]
+ },
+ {
+  "id": "csharpsus2",
+  "name": "C#sus2",
+  "root": "C#",
+  "quality": "sus2",
+  "suffix": "sus2",
+  "category": "Sus2",
+  "difficulty": 3,
+  "tip": "Sus2 opens the 3rd up. Roll the finger slightly toward the nut for a cleaner 9th.",
+  "voicings": [
+   {
+    "label": "A-shape fret 4",
+    "frets": [
+     -1,
+     4,
+     6,
+     6,
+     4,
+     4
+    ],
+    "fingers": [
+     0,
+     1,
+     2,
+     3,
+     1,
+     1
+    ],
+    "barreFret": 4,
+    "barreFromString": 1,
+    "barreToString": 5,
+    "notes": [
+     null,
+     "C#",
+     "G#",
+     "C#",
+     "Db",
+     "G#"
+    ],
+    "intervals": [
+     "1",
+     "9",
+     "5"
+    ]
+   }
+  ],
+  "notes": [
+   "C#",
+   "Db",
+   "G#"
+  ]
+ },
+ {
+  "id": "csharpsus4",
+  "name": "C#sus4",
+  "root": "C#",
+  "quality": "sus4",
+  "suffix": "sus4",
+  "category": "Sus4",
+  "difficulty": 3,
+  "tip": "Sus4 leans on the 4th; resolve it by dropping to the 3rd without lifting the other fingers.",
+  "voicings": [
+   {
+    "label": "E-shape barre fret 9",
+    "frets": [
+     9,
+     11,
+     11,
+     11,
+     9,
+     9
+    ],
+    "fingers": [
+     1,
+     2,
+     3,
+     4,
+     1,
+     1
+    ],
+    "barreFret": 9,
+    "barreFromString": 0,
+    "barreToString": 5,
+    "notes": [
+     "C#",
+     "G#",
+     "C#",
+     "F#",
+     "G#",
+     "C#"
+    ],
+    "intervals": [
+     "1",
+     "4",
+     "5"
+    ]
+   },
+   {
+    "label": "A-shape fret 4",
+    "frets": [
+     -1,
+     4,
+     6,
+     6,
+     7,
+     4
+    ],
+    "fingers": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     1
+    ],
+    "barreFret": 4,
+    "barreFromString": 1,
+    "barreToString": 5,
+    "notes": [
+     null,
+     "C#",
+     "G#",
+     "C#",
+     "F#",
+     "G#"
+    ],
+    "intervals": [
+     "1",
+     "4",
+     "5"
+    ]
+   }
+  ],
+  "notes": [
+   "C#",
+   "F#",
+   "G#"
+  ]
+ },
+ {
+  "id": "csharpadd9",
+  "name": "C#add9",
+  "root": "C#",
+  "quality": "add9",
+  "suffix": "add9",
+  "category": "Add9",
+  "difficulty": 4,
+  "tip": "Add9 needs three ringing voices. Pluck each string once slowly, then strum.",
+  "voicings": [
+   {
+    "label": "E-shape barre fret 9",
+    "frets": [
+     9,
+     11,
+     13,
+     10,
+     9,
+     9
+    ],
+    "fingers": [
+     1,
+     3,
+     4,
+     2,
+     1,
+     1
+    ],
+    "barreFret": 9,
+    "barreFromString": 0,
+    "barreToString": 5,
+    "notes": [
+     "C#",
+     "G#",
+     "Db",
+     "F",
+     "G#",
+     "C#"
+    ],
+    "intervals": [
+     "1",
+     "9",
+     "3",
+     "5"
+    ]
+   },
+   {
+    "label": "A-shape fret 4",
+    "frets": [
+     -1,
+     4,
+     6,
+     8,
+     6,
+     4
+    ],
+    "fingers": [
+     0,
+     1,
+     2,
+     4,
+     3,
+     1
+    ],
+    "barreFret": 4,
+    "barreFromString": 1,
+    "barreToString": 5,
+    "notes": [
+     null,
+     "C#",
+     "G#",
+     "Db",
+     "F",
+     "G#"
+    ],
+    "intervals": [
+     "1",
+     "9",
+     "3",
+     "5"
+    ]
+   }
+  ],
+  "notes": [
+   "C#",
+   "Db",
+   "F",
+   "G#"
+  ]
+ },
+ {
+  "id": "csharpdim",
+  "name": "C#dim",
+  "root": "C#",
+  "quality": "dim",
+  "suffix": "dim",
+  "category": "Diminished",
+  "difficulty": 5,
+  "tip": "Diminished shapes are symmetrical - the same grip works everywhere. Clamp evenly, all fingers share pressure.",
+  "voicings": [
+   {
+    "label": "Position voicing",
+    "frets": [
+     -1,
+     10,
+     -1,
+     9,
+     -1,
+     9
+    ],
+    "fingers": [
+     0,
+     2,
+     0,
+     1,
+     0,
+     1
+    ],
+    "barreFret": 9,
+    "barreFromString": 3,
+    "barreToString": 5,
+    "notes": [
+     null,
+     "G",
+     null,
+     "E",
+     null,
+     "C#"
+    ],
+    "intervals": [
+     "1",
+     "b3",
+     "b5"
+    ]
+   }
+  ],
+  "notes": [
+   "C#",
+   "E",
+   "G"
+  ]
+ },
+ {
+  "id": "csharpaug",
+  "name": "C#aug",
+  "root": "C#",
+  "quality": "aug",
+  "suffix": "aug",
+  "category": "Augmented",
+  "difficulty": 5,
+  "tip": "Augmented triads divide the octave in thirds. Keep the hand tall and the thumb centred.",
+  "voicings": [
+   {
+    "label": "Position voicing",
+    "frets": [
+     -1,
+     12,
+     -1,
+     10,
+     -1,
+     9
+    ],
+    "fingers": [
+     0,
+     3,
+     0,
+     2,
+     0,
+     1
+    ],
+    "barreFret": 9,
+    "barreFromString": 5,
+    "barreToString": 5,
+    "notes": [
+     null,
+     "A",
+     null,
+     "F",
+     null,
+     "C#"
+    ],
+    "intervals": [
+     "1",
+     "3",
+     "#5"
+    ]
+   }
+  ],
+  "notes": [
+   "A",
+   "C#",
+   "F"
+  ]
+ },
+ {
+  "id": "csharpm7flat5",
+  "name": "C#m7b5",
+  "root": "C#",
+  "quality": "m7b5",
+  "suffix": "m7b5",
+  "category": "Half-Diminished",
+  "difficulty": 5,
+  "tip": "m7b5 is the ii chord of minor keys. Roll the index slightly so the flat fifth speaks clearly.",
+  "voicings": [
+   {
+    "label": "Position voicing",
+    "frets": [
+     -1,
+     10,
+     -1,
+     9,
+     12,
+     9
+    ],
+    "fingers": [
+     0,
+     2,
+     0,
+     1,
+     3,
+     1
+    ],
+    "barreFret": 9,
+    "barreFromString": 3,
+    "barreToString": 5,
+    "notes": [
+     null,
+     "G",
+     null,
+     "E",
+     "B",
+     "C#"
+    ],
+    "intervals": [
+     "1",
+     "b3",
+     "b5",
+     "b7"
+    ]
+   }
+  ],
+  "notes": [
+   "B",
+   "C#",
+   "E",
+   "G"
+  ]
+ },
+ {
+  "id": "d",
+  "name": "D",
+  "root": "D",
+  "quality": "maj",
+  "suffix": "",
+  "category": "Major",
+  "difficulty": 1,
+  "tip": "Ring the full chord. Lift each finger only enough to clear the string, and keep fingertips arched so nothing buzzes.",
+  "voicings": [
+   {
+    "label": "Open position",
+    "frets": [
+     -1,
+     -1,
+     0,
+     2,
+     3,
+     2
+    ],
+    "fingers": [
+     0,
+     0,
+     0,
+     1,
+     3,
+     2
+    ],
+    "barreFret": 0,
+    "barreFromString": -1,
+    "barreToString": -1,
+    "notes": [
+     null,
+     null,
+     "D",
+     "A",
+     "D",
+     "F#"
+    ],
+    "intervals": [
+     "1",
+     "3",
+     "5"
+    ]
+   },
+   {
+    "label": "E-shape barre fret 10",
+    "frets": [
+     10,
+     12,
+     12,
+     11,
+     10,
+     10
+    ],
+    "fingers": [
+     1,
+     3,
+     4,
+     2,
+     1,
+     1
+    ],
+    "barreFret": 10,
+    "barreFromString": 0,
+    "barreToString": 5,
+    "notes": [
+     "D",
+     "A",
+     "D",
+     "F#",
+     "A",
+     "D"
+    ],
+    "intervals": [
+     "1",
+     "3",
+     "5"
+    ]
+   },
+   {
+    "label": "A-shape fret 5",
+    "frets": [
+     -1,
+     5,
+     7,
+     7,
+     7,
+     5
+    ],
+    "fingers": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     1
+    ],
+    "barreFret": 5,
+    "barreFromString": 1,
+    "barreToString": 5,
+    "notes": [
+     null,
+     "D",
+     "A",
+     "D",
+     "F#",
+     "A"
+    ],
+    "intervals": [
+     "1",
+     "3",
+     "5"
+    ]
+   }
+  ],
+  "notes": [
+   "A",
+   "D",
+   "F#"
+  ]
+ },
+ {
+  "id": "dm",
+  "name": "Dm",
+  "root": "D",
+  "quality": "min",
+  "suffix": "m",
+  "category": "Minor",
+  "difficulty": 2,
+  "tip": "Minor chords want a soft, round fingertip curve. Check the middle string last - it mutes first when fingers slouch.",
+  "voicings": [
+   {
+    "label": "Open position",
+    "frets": [
+     -1,
+     -1,
+     0,
+     2,
+     3,
+     1
+    ],
+    "fingers": [
+     0,
+     0,
+     0,
+     2,
+     3,
+     1
+    ],
+    "barreFret": 0,
+    "barreFromString": -1,
+    "barreToString": -1,
+    "notes": [
+     null,
+     null,
+     "D",
+     "A",
+     "D",
+     "F"
+    ],
+    "intervals": [
+     "1",
+     "b3",
+     "5"
+    ]
+   },
+   {
+    "label": "E-shape barre fret 10",
+    "frets": [
+     10,
+     12,
+     12,
+     10,
+     10,
+     10
+    ],
+    "fingers": [
+     1,
+     2,
+     3,
+     1,
+     1,
+     1
+    ],
+    "barreFret": 10,
+    "barreFromString": 0,
+    "barreToString": 5,
+    "notes": [
+     "D",
+     "A",
+     "D",
+     "F",
+     "A",
+     "D"
+    ],
+    "intervals": [
+     "1",
+     "b3",
+     "5"
+    ]
+   },
+   {
+    "label": "A-shape fret 5",
+    "frets": [
+     -1,
+     5,
+     7,
+     7,
+     6,
+     5
+    ],
+    "fingers": [
+     0,
+     1,
+     3,
+     4,
+     2,
+     1
+    ],
+    "barreFret": 5,
+    "barreFromString": 1,
+    "barreToString": 5,
+    "notes": [
+     null,
+     "D",
+     "A",
+     "D",
+     "F",
+     "A"
+    ],
+    "intervals": [
+     "1",
+     "b3",
+     "5"
+    ]
+   }
+  ],
+  "notes": [
+   "A",
+   "D",
+   "F"
+  ]
+ },
+ {
+  "id": "d7",
+  "name": "D7",
+  "root": "D",
+  "quality": "7",
+  "suffix": "7",
+  "category": "Dominant 7th",
+  "difficulty": 2,
+  "tip": "The flat 7 gives the bluesy pull. Keep the 3rd finger light so the high strings keep ringing.",
+  "voicings": [
+   {
+    "label": "Open position",
+    "frets": [
+     -1,
+     -1,
+     0,
+     2,
+     1,
+     2
+    ],
+    "fingers": [
+     0,
+     0,
+     0,
+     2,
+     1,
+     3
+    ],
+    "barreFret": 0,
+    "barreFromString": -1,
+    "barreToString": -1,
+    "notes": [
+     null,
+     null,
+     "D",
+     "A",
+     "C",
+     "F#"
+    ],
+    "intervals": [
+     "b7",
+     "1",
+     "3",
+     "5"
+    ]
+   },
+   {
+    "label": "E-shape barre fret 10",
+    "frets": [
+     10,
+     12,
+     10,
+     11,
+     10,
+     10
+    ],
+    "fingers": [
+     1,
+     3,
+     1,
+     2,
+     1,
+     1
+    ],
+    "barreFret": 10,
+    "barreFromString": 0,
+    "barreToString": 5,
+    "notes": [
+     "D",
+     "A",
+     "C",
+     "F#",
+     "A",
+     "D"
+    ],
+    "intervals": [
+     "b7",
+     "1",
+     "3",
+     "5"
+    ]
+   },
+   {
+    "label": "A-shape fret 5",
+    "frets": [
+     -1,
+     5,
+     7,
+     5,
+     7,
+     5
+    ],
+    "fingers": [
+     0,
+     1,
+     2,
+     1,
+     3,
+     1
+    ],
+    "barreFret": 5,
+    "barreFromString": 1,
+    "barreToString": 5,
+    "notes": [
+     null,
+     "D",
+     "A",
+     "C",
+     "F#",
+     "A"
+    ],
+    "intervals": [
+     "b7",
+     "1",
+     "3",
+     "5"
+    ]
+   }
+  ],
+  "notes": [
+   "A",
+   "C",
+   "D",
+   "F#"
+  ]
+ },
+ {
+  "id": "dmaj7",
+  "name": "Dmaj7",
+  "root": "D",
+  "quality": "maj7",
+  "suffix": "maj7",
+  "category": "Major 7th",
+  "difficulty": 4,
+  "tip": "Maj7 is a colour chord: let the top strings ring and keep pressure feather-light.",
+  "voicings": [
+   {
+    "label": "E-shape barre fret 10",
+    "frets": [
+     10,
+     12,
+     11,
+     11,
+     10,
+     10
+    ],
+    "fingers": [
+     1,
+     4,
+     2,
+     3,
+     1,
+     1
+    ],
+    "barreFret": 10,
+    "barreFromString": 0,
+    "barreToString": 5,
+    "notes": [
+     "D",
+     "A",
+     "C#",
+     "F#",
+     "A",
+     "D"
+    ],
+    "intervals": [
+     "7",
+     "1",
+     "3",
+     "5"
+    ]
+   },
+   {
+    "label": "A-shape fret 5",
+    "frets": [
+     -1,
+     5,
+     7,
+     6,
+     7,
+     5
+    ],
+    "fingers": [
+     0,
+     1,
+     3,
+     2,
+     4,
+     1
+    ],
+    "barreFret": 5,
+    "barreFromString": 1,
+    "barreToString": 5,
+    "notes": [
+     null,
+     "D",
+     "A",
+     "C#",
+     "F#",
+     "A"
+    ],
+    "intervals": [
+     "7",
+     "1",
+     "3",
+     "5"
+    ]
+   }
+  ],
+  "notes": [
+   "A",
+   "C#",
+   "D",
+   "F#"
+  ]
+ },
+ {
+  "id": "dm7",
+  "name": "Dm7",
+  "root": "D",
+  "quality": "m7",
+  "suffix": "m7",
+  "category": "Minor 7th",
+  "difficulty": 3,
+  "tip": "Two-finger m7 shapes reward a relaxed wrist. Anchor the root finger and only add the colour finger.",
+  "voicings": [
+   {
+    "label": "E-shape barre fret 10",
+    "frets": [
+     10,
+     12,
+     10,
+     10,
+     10,
+     10
+    ],
+    "fingers": [
+     1,
+     2,
+     1,
+     1,
+     1,
+     1
+    ],
+    "barreFret": 10,
+    "barreFromString": 0,
+    "barreToString": 5,
+    "notes": [
+     "D",
+     "A",
+     "C",
+     "F",
+     "A",
+     "D"
+    ],
+    "intervals": [
+     "b7",
+     "1",
+     "b3",
+     "5"
+    ]
+   },
+   {
+    "label": "A-shape fret 5",
+    "frets": [
+     -1,
+     5,
+     7,
+     5,
+     6,
+     5
+    ],
+    "fingers": [
+     0,
+     1,
+     3,
+     1,
+     2,
+     1
+    ],
+    "barreFret": 5,
+    "barreFromString": 1,
+    "barreToString": 5,
+    "notes": [
+     null,
+     "D",
+     "A",
+     "C",
+     "F",
+     "A"
+    ],
+    "intervals": [
+     "b7",
+     "1",
+     "b3",
+     "5"
+    ]
+   }
+  ],
+  "notes": [
+   "A",
+   "C",
+   "D",
+   "F"
+  ]
+ },
+ {
+  "id": "dsus2",
+  "name": "Dsus2",
+  "root": "D",
+  "quality": "sus2",
+  "suffix": "sus2",
+  "category": "Sus2",
+  "difficulty": 3,
+  "tip": "Sus2 opens the 3rd up. Roll the finger slightly toward the nut for a cleaner 9th.",
+  "voicings": [
+   {
+    "label": "A-shape fret 5",
+    "frets": [
+     -1,
+     5,
+     7,
+     7,
+     5,
+     5
+    ],
+    "fingers": [
+     0,
+     1,
+     2,
+     3,
+     1,
+     1
+    ],
+    "barreFret": 5,
+    "barreFromString": 1,
+    "barreToString": 5,
+    "notes": [
+     null,
+     "D",
+     "A",
+     "D",
+     "E",
+     "A"
+    ],
+    "intervals": [
+     "1",
+     "9",
+     "5"
+    ]
+   }
+  ],
+  "notes": [
+   "A",
+   "D",
+   "E"
+  ]
+ },
+ {
+  "id": "dsus4",
+  "name": "Dsus4",
+  "root": "D",
+  "quality": "sus4",
+  "suffix": "sus4",
+  "category": "Sus4",
+  "difficulty": 2,
+  "tip": "Sus4 leans on the 4th; resolve it by dropping to the 3rd without lifting the other fingers.",
+  "voicings": [
+   {
+    "label": "Open position",
+    "frets": [
+     -1,
+     -1,
+     0,
+     2,
+     3,
+     3
+    ],
+    "fingers": [
+     0,
+     0,
+     0,
+     1,
+     3,
+     4
+    ],
+    "barreFret": 0,
+    "barreFromString": -1,
+    "barreToString": -1,
+    "notes": [
+     null,
+     null,
+     "D",
+     "A",
+     "D",
+     "G"
+    ],
+    "intervals": [
+     "1",
+     "4",
+     "5"
+    ]
+   },
+   {
+    "label": "E-shape barre fret 10",
+    "frets": [
+     10,
+     12,
+     12,
+     12,
+     10,
+     10
+    ],
+    "fingers": [
+     1,
+     2,
+     3,
+     4,
+     1,
+     1
+    ],
+    "barreFret": 10,
+    "barreFromString": 0,
+    "barreToString": 5,
+    "notes": [
+     "D",
+     "A",
+     "D",
+     "G",
+     "A",
+     "D"
+    ],
+    "intervals": [
+     "1",
+     "4",
+     "5"
+    ]
+   },
+   {
+    "label": "A-shape fret 5",
+    "frets": [
+     -1,
+     5,
+     7,
+     7,
+     8,
+     5
+    ],
+    "fingers": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     1
+    ],
+    "barreFret": 5,
+    "barreFromString": 1,
+    "barreToString": 5,
+    "notes": [
+     null,
+     "D",
+     "A",
+     "D",
+     "G",
+     "A"
+    ],
+    "intervals": [
+     "1",
+     "4",
+     "5"
+    ]
+   }
+  ],
+  "notes": [
+   "A",
+   "D",
+   "G"
+  ]
+ },
+ {
+  "id": "dadd9",
+  "name": "Dadd9",
+  "root": "D",
+  "quality": "add9",
+  "suffix": "add9",
+  "category": "Add9",
+  "difficulty": 4,
+  "tip": "Add9 needs three ringing voices. Pluck each string once slowly, then strum.",
+  "voicings": [
+   {
+    "label": "E-shape barre fret 10",
+    "frets": [
+     10,
+     12,
+     14,
+     11,
+     10,
+     10
+    ],
+    "fingers": [
+     1,
+     3,
+     4,
+     2,
+     1,
+     1
+    ],
+    "barreFret": 10,
+    "barreFromString": 0,
+    "barreToString": 5,
+    "notes": [
+     "D",
+     "A",
+     "E",
+     "F#",
+     "A",
+     "D"
+    ],
+    "intervals": [
+     "1",
+     "9",
+     "3",
+     "5"
+    ]
+   },
+   {
+    "label": "A-shape fret 5",
+    "frets": [
+     -1,
+     5,
+     7,
+     9,
+     7,
+     5
+    ],
+    "fingers": [
+     0,
+     1,
+     2,
+     4,
+     3,
+     1
+    ],
+    "barreFret": 5,
+    "barreFromString": 1,
+    "barreToString": 5,
+    "notes": [
+     null,
+     "D",
+     "A",
+     "E",
+     "F#",
+     "A"
+    ],
+    "intervals": [
+     "1",
+     "9",
+     "3",
+     "5"
+    ]
+   }
+  ],
+  "notes": [
+   "A",
+   "D",
+   "E",
+   "F#"
+  ]
+ },
+ {
+  "id": "ddim",
+  "name": "Ddim",
+  "root": "D",
+  "quality": "dim",
+  "suffix": "dim",
+  "category": "Diminished",
+  "difficulty": 5,
+  "tip": "Diminished shapes are symmetrical - the same grip works everywhere. Clamp evenly, all fingers share pressure.",
+  "voicings": [
+   {
+    "label": "Position voicing",
+    "frets": [
+     -1,
+     11,
+     -1,
+     10,
+     -1,
+     10
+    ],
+    "fingers": [
+     0,
+     2,
+     0,
+     1,
+     0,
+     1
+    ],
+    "barreFret": 10,
+    "barreFromString": 3,
+    "barreToString": 5,
+    "notes": [
+     null,
+     "G#",
+     null,
+     "F",
+     null,
+     "D"
+    ],
+    "intervals": [
+     "1",
+     "b3",
+     "b5"
+    ]
+   }
+  ],
+  "notes": [
+   "D",
+   "F",
+   "G#"
+  ]
+ },
+ {
+  "id": "daug",
+  "name": "Daug",
+  "root": "D",
+  "quality": "aug",
+  "suffix": "aug",
+  "category": "Augmented",
+  "difficulty": 5,
+  "tip": "Augmented triads divide the octave in thirds. Keep the hand tall and the thumb centred.",
+  "voicings": [
+   {
+    "label": "Position voicing",
+    "frets": [
+     -1,
+     13,
+     -1,
+     11,
+     -1,
+     10
+    ],
+    "fingers": [
+     0,
+     3,
+     0,
+     2,
+     0,
+     1
+    ],
+    "barreFret": 10,
+    "barreFromString": 5,
+    "barreToString": 5,
+    "notes": [
+     null,
+     "A#",
+     null,
+     "F#",
+     null,
+     "D"
+    ],
+    "intervals": [
+     "1",
+     "3",
+     "#5"
+    ]
+   }
+  ],
+  "notes": [
+   "A#",
+   "D",
+   "F#"
+  ]
+ },
+ {
+  "id": "dm7flat5",
+  "name": "Dm7b5",
+  "root": "D",
+  "quality": "m7b5",
+  "suffix": "m7b5",
+  "category": "Half-Diminished",
+  "difficulty": 5,
+  "tip": "m7b5 is the ii chord of minor keys. Roll the index slightly so the flat fifth speaks clearly.",
+  "voicings": [
+   {
+    "label": "Position voicing",
+    "frets": [
+     -1,
+     11,
+     -1,
+     10,
+     13,
+     10
+    ],
+    "fingers": [
+     0,
+     2,
+     0,
+     1,
+     3,
+     1
+    ],
+    "barreFret": 10,
+    "barreFromString": 3,
+    "barreToString": 5,
+    "notes": [
+     null,
+     "G#",
+     null,
+     "F",
+     "C",
+     "D"
+    ],
+    "intervals": [
+     "b7",
+     "1",
+     "b3",
+     "b5"
+    ]
+   }
+  ],
+  "notes": [
+   "C",
+   "D",
+   "F",
+   "G#"
+  ]
+ },
+ {
+  "id": "eflat",
+  "name": "Eb",
+  "root": "Eb",
+  "quality": "maj",
+  "suffix": "",
+  "category": "Major",
+  "difficulty": 2,
+  "tip": "Ring the full chord. Lift each finger only enough to clear the string, and keep fingertips arched so nothing buzzes.",
+  "voicings": [
+   {
+    "label": "E-shape barre fret 11",
+    "frets": [
+     11,
+     13,
+     13,
+     12,
+     11,
+     11
+    ],
+    "fingers": [
+     1,
+     3,
+     4,
+     2,
+     1,
+     1
+    ],
+    "barreFret": 11,
+    "barreFromString": 0,
+    "barreToString": 5,
+    "notes": [
+     "Db",
+     "A#",
+     "Db",
+     "G",
+     "A#",
+     "Db"
+    ],
+    "intervals": [
+     "1",
+     "3",
+     "5"
+    ]
+   },
+   {
+    "label": "A-shape fret 6",
+    "frets": [
+     -1,
+     6,
+     8,
+     8,
+     8,
+     6
+    ],
+    "fingers": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     1
+    ],
+    "barreFret": 6,
+    "barreFromString": 1,
+    "barreToString": 5,
+    "notes": [
+     null,
+     "Db",
+     "A#",
+     "Db",
+     "G",
+     "A#"
+    ],
+    "intervals": [
+     "1",
+     "3",
+     "5"
+    ]
+   }
+  ],
+  "notes": [
+   "A#",
+   "Db",
+   "G"
+  ]
+ },
+ {
+  "id": "eflatm",
+  "name": "Ebm",
+  "root": "Eb",
+  "quality": "min",
+  "suffix": "m",
+  "category": "Minor",
+  "difficulty": 3,
+  "tip": "Minor chords want a soft, round fingertip curve. Check the middle string last - it mutes first when fingers slouch.",
+  "voicings": [
+   {
+    "label": "E-shape barre fret 11",
+    "frets": [
+     11,
+     13,
+     13,
+     11,
+     11,
+     11
+    ],
+    "fingers": [
+     1,
+     2,
+     3,
+     1,
+     1,
+     1
+    ],
+    "barreFret": 11,
+    "barreFromString": 0,
+    "barreToString": 5,
+    "notes": [
+     "Db",
+     "A#",
+     "Db",
+     "F#",
+     "A#",
+     "Db"
+    ],
+    "intervals": [
+     "1",
+     "b3",
+     "5"
+    ]
+   },
+   {
+    "label": "A-shape fret 6",
+    "frets": [
+     -1,
+     6,
+     8,
+     8,
+     7,
+     6
+    ],
+    "fingers": [
+     0,
+     1,
+     3,
+     4,
+     2,
+     1
+    ],
+    "barreFret": 6,
+    "barreFromString": 1,
+    "barreToString": 5,
+    "notes": [
+     null,
+     "Db",
+     "A#",
+     "Db",
+     "F#",
+     "A#"
+    ],
+    "intervals": [
+     "1",
+     "b3",
+     "5"
+    ]
+   }
+  ],
+  "notes": [
+   "A#",
+   "Db",
+   "F#"
+  ]
+ },
+ {
+  "id": "eflat7",
+  "name": "Eb7",
+  "root": "Eb",
+  "quality": "7",
+  "suffix": "7",
+  "category": "Dominant 7th",
+  "difficulty": 3,
+  "tip": "The flat 7 gives the bluesy pull. Keep the 3rd finger light so the high strings keep ringing.",
+  "voicings": [
+   {
+    "label": "E-shape barre fret 11",
+    "frets": [
+     11,
+     13,
+     11,
+     12,
+     11,
+     11
+    ],
+    "fingers": [
+     1,
+     3,
+     1,
+     2,
+     1,
+     1
+    ],
+    "barreFret": 11,
+    "barreFromString": 0,
+    "barreToString": 5,
+    "notes": [
+     "Db",
+     "A#",
+     "C#",
+     "G",
+     "A#",
+     "Db"
+    ],
+    "intervals": [
+     "b7",
+     "1",
+     "3",
+     "5"
+    ]
+   },
+   {
+    "label": "A-shape fret 6",
+    "frets": [
+     -1,
+     6,
+     8,
+     6,
+     8,
+     6
+    ],
+    "fingers": [
+     0,
+     1,
+     2,
+     1,
+     3,
+     1
+    ],
+    "barreFret": 6,
+    "barreFromString": 1,
+    "barreToString": 5,
+    "notes": [
+     null,
+     "Db",
+     "A#",
+     "C#",
+     "G",
+     "A#"
+    ],
+    "intervals": [
+     "b7",
+     "1",
+     "3",
+     "5"
+    ]
+   }
+  ],
+  "notes": [
+   "A#",
+   "C#",
+   "Db",
+   "G"
+  ]
+ },
+ {
+  "id": "eflatmaj7",
+  "name": "Ebmaj7",
+  "root": "Eb",
+  "quality": "maj7",
+  "suffix": "maj7",
+  "category": "Major 7th",
+  "difficulty": 4,
+  "tip": "Maj7 is a colour chord: let the top strings ring and keep pressure feather-light.",
+  "voicings": [
+   {
+    "label": "E-shape barre fret 11",
+    "frets": [
+     11,
+     13,
+     12,
+     12,
+     11,
+     11
+    ],
+    "fingers": [
+     1,
+     4,
+     2,
+     3,
+     1,
+     1
+    ],
+    "barreFret": 11,
+    "barreFromString": 0,
+    "barreToString": 5,
+    "notes": [
+     "Db",
+     "A#",
+     "D",
+     "G",
+     "A#",
+     "Db"
+    ],
+    "intervals": [
+     "7",
+     "1",
+     "3",
+     "5"
+    ]
+   },
+   {
+    "label": "A-shape fret 6",
+    "frets": [
+     -1,
+     6,
+     8,
+     7,
+     8,
+     6
+    ],
+    "fingers": [
+     0,
+     1,
+     3,
+     2,
+     4,
+     1
+    ],
+    "barreFret": 6,
+    "barreFromString": 1,
+    "barreToString": 5,
+    "notes": [
+     null,
+     "Db",
+     "A#",
+     "D",
+     "G",
+     "A#"
+    ],
+    "intervals": [
+     "7",
+     "1",
+     "3",
+     "5"
+    ]
+   }
+  ],
+  "notes": [
+   "A#",
+   "D",
+   "Db",
+   "G"
+  ]
+ },
+ {
+  "id": "eflatm7",
+  "name": "Ebm7",
+  "root": "Eb",
+  "quality": "m7",
+  "suffix": "m7",
+  "category": "Minor 7th",
+  "difficulty": 3,
+  "tip": "Two-finger m7 shapes reward a relaxed wrist. Anchor the root finger and only add the colour finger.",
+  "voicings": [
+   {
+    "label": "E-shape barre fret 11",
+    "frets": [
+     11,
+     13,
+     11,
+     11,
+     11,
+     11
+    ],
+    "fingers": [
+     1,
+     2,
+     1,
+     1,
+     1,
+     1
+    ],
+    "barreFret": 11,
+    "barreFromString": 0,
+    "barreToString": 5,
+    "notes": [
+     "Db",
+     "A#",
+     "C#",
+     "F#",
+     "A#",
+     "Db"
+    ],
+    "intervals": [
+     "b7",
+     "1",
+     "b3",
+     "5"
+    ]
+   },
+   {
+    "label": "A-shape fret 6",
+    "frets": [
+     -1,
+     6,
+     8,
+     6,
+     7,
+     6
+    ],
+    "fingers": [
+     0,
+     1,
+     3,
+     1,
+     2,
+     1
+    ],
+    "barreFret": 6,
+    "barreFromString": 1,
+    "barreToString": 5,
+    "notes": [
+     null,
+     "Db",
+     "A#",
+     "C#",
+     "F#",
+     "A#"
+    ],
+    "intervals": [
+     "b7",
+     "1",
+     "b3",
+     "5"
+    ]
+   }
+  ],
+  "notes": [
+   "A#",
+   "C#",
+   "Db",
+   "F#"
+  ]
+ },
+ {
+  "id": "eflatsus2",
+  "name": "Ebsus2",
+  "root": "Eb",
+  "quality": "sus2",
+  "suffix": "sus2",
+  "category": "Sus2",
+  "difficulty": 3,
+  "tip": "Sus2 opens the 3rd up. Roll the finger slightly toward the nut for a cleaner 9th.",
+  "voicings": [
+   {
+    "label": "A-shape fret 6",
+    "frets": [
+     -1,
+     6,
+     8,
+     8,
+     6,
+     6
+    ],
+    "fingers": [
+     0,
+     1,
+     2,
+     3,
+     1,
+     1
+    ],
+    "barreFret": 6,
+    "barreFromString": 1,
+    "barreToString": 5,
+    "notes": [
+     null,
+     "Db",
+     "A#",
+     "Db",
+     "F",
+     "A#"
+    ],
+    "intervals": [
+     "1",
+     "9",
+     "5"
+    ]
+   }
+  ],
+  "notes": [
+   "A#",
+   "Db",
+   "F"
+  ]
+ },
+ {
+  "id": "eflatsus4",
+  "name": "Ebsus4",
+  "root": "Eb",
+  "quality": "sus4",
+  "suffix": "sus4",
+  "category": "Sus4",
+  "difficulty": 3,
+  "tip": "Sus4 leans on the 4th; resolve it by dropping to the 3rd without lifting the other fingers.",
+  "voicings": [
+   {
+    "label": "E-shape barre fret 11",
+    "frets": [
+     11,
+     13,
+     13,
+     13,
+     11,
+     11
+    ],
+    "fingers": [
+     1,
+     2,
+     3,
+     4,
+     1,
+     1
+    ],
+    "barreFret": 11,
+    "barreFromString": 0,
+    "barreToString": 5,
+    "notes": [
+     "Db",
+     "A#",
+     "Db",
+     "G#",
+     "A#",
+     "Db"
+    ],
+    "intervals": [
+     "1",
+     "4",
+     "5"
+    ]
+   },
+   {
+    "label": "A-shape fret 6",
+    "frets": [
+     -1,
+     6,
+     8,
+     8,
+     9,
+     6
+    ],
+    "fingers": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     1
+    ],
+    "barreFret": 6,
+    "barreFromString": 1,
+    "barreToString": 5,
+    "notes": [
+     null,
+     "Db",
+     "A#",
+     "Db",
+     "G#",
+     "A#"
+    ],
+    "intervals": [
+     "1",
+     "4",
+     "5"
+    ]
+   }
+  ],
+  "notes": [
+   "A#",
+   "Db",
+   "G#"
+  ]
+ },
+ {
+  "id": "eflatadd9",
+  "name": "Ebadd9",
+  "root": "Eb",
+  "quality": "add9",
+  "suffix": "add9",
+  "category": "Add9",
+  "difficulty": 4,
+  "tip": "Add9 needs three ringing voices. Pluck each string once slowly, then strum.",
+  "voicings": [
+   {
+    "label": "E-shape barre fret 11",
+    "frets": [
+     11,
+     13,
+     15,
+     12,
+     11,
+     11
+    ],
+    "fingers": [
+     1,
+     3,
+     4,
+     2,
+     1,
+     1
+    ],
+    "barreFret": 11,
+    "barreFromString": 0,
+    "barreToString": 5,
+    "notes": [
+     "Db",
+     "A#",
+     "F",
+     "G",
+     "A#",
+     "Db"
+    ],
+    "intervals": [
+     "1",
+     "9",
+     "3",
+     "5"
+    ]
+   },
+   {
+    "label": "A-shape fret 6",
+    "frets": [
+     -1,
+     6,
+     8,
+     10,
+     8,
+     6
+    ],
+    "fingers": [
+     0,
+     1,
+     2,
+     4,
+     3,
+     1
+    ],
+    "barreFret": 6,
+    "barreFromString": 1,
+    "barreToString": 5,
+    "notes": [
+     null,
+     "Db",
+     "A#",
+     "F",
+     "G",
+     "A#"
+    ],
+    "intervals": [
+     "1",
+     "9",
+     "3",
+     "5"
+    ]
+   }
+  ],
+  "notes": [
+   "A#",
+   "Db",
+   "F",
+   "G"
+  ]
+ },
+ {
+  "id": "eflatdim",
+  "name": "Ebdim",
+  "root": "Eb",
+  "quality": "dim",
+  "suffix": "dim",
+  "category": "Diminished",
+  "difficulty": 5,
+  "tip": "Diminished shapes are symmetrical - the same grip works everywhere. Clamp evenly, all fingers share pressure.",
+  "voicings": [
+   {
+    "label": "Position voicing",
+    "frets": [
+     -1,
+     12,
+     -1,
+     11,
+     -1,
+     11
+    ],
+    "fingers": [
+     0,
+     2,
+     0,
+     1,
+     0,
+     1
+    ],
+    "barreFret": 11,
+    "barreFromString": 3,
+    "barreToString": 5,
+    "notes": [
+     null,
+     "A",
+     null,
+     "F#",
+     null,
+     "Db"
+    ],
+    "intervals": [
+     "1",
+     "b3",
+     "b5"
+    ]
+   }
+  ],
+  "notes": [
+   "A",
+   "Db",
+   "F#"
+  ]
+ },
+ {
+  "id": "eflataug",
+  "name": "Ebaug",
+  "root": "Eb",
+  "quality": "aug",
+  "suffix": "aug",
+  "category": "Augmented",
+  "difficulty": 5,
+  "tip": "Augmented triads divide the octave in thirds. Keep the hand tall and the thumb centred.",
+  "voicings": [
+   {
+    "label": "Position voicing",
+    "frets": [
+     -1,
+     14,
+     -1,
+     12,
+     -1,
+     11
+    ],
+    "fingers": [
+     0,
+     3,
+     0,
+     2,
+     0,
+     1
+    ],
+    "barreFret": 11,
+    "barreFromString": 5,
+    "barreToString": 5,
+    "notes": [
+     null,
+     "B",
+     null,
+     "G",
+     null,
+     "Db"
+    ],
+    "intervals": [
+     "1",
+     "3",
+     "#5"
+    ]
+   }
+  ],
+  "notes": [
+   "B",
+   "Db",
+   "G"
+  ]
+ },
+ {
+  "id": "eflatm7flat5",
+  "name": "Ebm7b5",
+  "root": "Eb",
+  "quality": "m7b5",
+  "suffix": "m7b5",
+  "category": "Half-Diminished",
+  "difficulty": 5,
+  "tip": "m7b5 is the ii chord of minor keys. Roll the index slightly so the flat fifth speaks clearly.",
+  "voicings": [
+   {
+    "label": "Position voicing",
+    "frets": [
+     -1,
+     12,
+     -1,
+     11,
+     14,
+     11
+    ],
+    "fingers": [
+     0,
+     2,
+     0,
+     1,
+     3,
+     1
+    ],
+    "barreFret": 11,
+    "barreFromString": 3,
+    "barreToString": 5,
+    "notes": [
+     null,
+     "A",
+     null,
+     "F#",
+     "C#",
+     "Db"
+    ],
+    "intervals": [
+     "b7",
+     "1",
+     "b3",
+     "b5"
+    ]
+   }
+  ],
+  "notes": [
+   "A",
+   "C#",
+   "Db",
+   "F#"
+  ]
+ },
+ {
+  "id": "e",
+  "name": "E",
+  "root": "E",
+  "quality": "maj",
+  "suffix": "",
+  "category": "Major",
+  "difficulty": 1,
+  "tip": "Ring the full chord. Lift each finger only enough to clear the string, and keep fingertips arched so nothing buzzes.",
+  "voicings": [
+   {
+    "label": "Open position",
+    "frets": [
+     0,
+     2,
+     2,
+     1,
+     0,
+     0
+    ],
+    "fingers": [
+     0,
+     2,
+     3,
+     1,
+     0,
+     0
+    ],
+    "barreFret": 0,
+    "barreFromString": -1,
+    "barreToString": -1,
+    "notes": [
+     "E",
+     "B",
+     "E",
+     "G#",
+     "B",
+     "E"
+    ],
+    "intervals": [
+     "1",
+     "3",
+     "5"
+    ]
+   },
+   {
+    "label": "A-shape fret 7",
+    "frets": [
+     -1,
+     7,
+     9,
+     9,
+     9,
+     7
+    ],
+    "fingers": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     1
+    ],
+    "barreFret": 7,
+    "barreFromString": 1,
+    "barreToString": 5,
+    "notes": [
+     null,
+     "E",
+     "B",
+     "E",
+     "G#",
+     "B"
+    ],
+    "intervals": [
+     "1",
+     "3",
+     "5"
+    ]
+   }
+  ],
+  "notes": [
+   "B",
+   "E",
+   "G#"
+  ]
+ },
+ {
+  "id": "em",
+  "name": "Em",
+  "root": "E",
+  "quality": "min",
+  "suffix": "m",
+  "category": "Minor",
+  "difficulty": 2,
+  "tip": "Minor chords want a soft, round fingertip curve. Check the middle string last - it mutes first when fingers slouch.",
+  "voicings": [
+   {
+    "label": "Open position",
+    "frets": [
+     0,
+     2,
+     2,
+     0,
+     0,
+     0
+    ],
+    "fingers": [
+     0,
+     2,
+     3,
+     0,
+     0,
+     0
+    ],
+    "barreFret": 0,
+    "barreFromString": -1,
+    "barreToString": -1,
+    "notes": [
+     "E",
+     "B",
+     "E",
+     "G",
+     "B",
+     "E"
+    ],
+    "intervals": [
+     "1",
+     "b3",
+     "5"
+    ]
+   },
+   {
+    "label": "A-shape fret 7",
+    "frets": [
+     -1,
+     7,
+     9,
+     9,
+     8,
+     7
+    ],
+    "fingers": [
+     0,
+     1,
+     3,
+     4,
+     2,
+     1
+    ],
+    "barreFret": 7,
+    "barreFromString": 1,
+    "barreToString": 5,
+    "notes": [
+     null,
+     "E",
+     "B",
+     "E",
+     "G",
+     "B"
+    ],
+    "intervals": [
+     "1",
+     "b3",
+     "5"
+    ]
+   }
+  ],
+  "notes": [
+   "B",
+   "E",
+   "G"
+  ]
+ },
+ {
+  "id": "e7",
+  "name": "E7",
+  "root": "E",
+  "quality": "7",
+  "suffix": "7",
+  "category": "Dominant 7th",
+  "difficulty": 2,
+  "tip": "The flat 7 gives the bluesy pull. Keep the 3rd finger light so the high strings keep ringing.",
+  "voicings": [
+   {
+    "label": "Open position",
+    "frets": [
+     0,
+     2,
+     0,
+     1,
+     0,
+     0
+    ],
+    "fingers": [
+     0,
+     2,
+     0,
+     1,
+     0,
+     0
+    ],
+    "barreFret": 0,
+    "barreFromString": -1,
+    "barreToString": -1,
+    "notes": [
+     "E",
+     "B",
+     "D",
+     "G#",
+     "B",
+     "E"
+    ],
+    "intervals": [
+     "b7",
+     "1",
+     "3",
+     "5"
+    ]
+   },
+   {
+    "label": "A-shape fret 7",
+    "frets": [
+     -1,
+     7,
+     9,
+     7,
+     9,
+     7
+    ],
+    "fingers": [
+     0,
+     1,
+     2,
+     1,
+     3,
+     1
+    ],
+    "barreFret": 7,
+    "barreFromString": 1,
+    "barreToString": 5,
+    "notes": [
+     null,
+     "E",
+     "B",
+     "D",
+     "G#",
+     "B"
+    ],
+    "intervals": [
+     "b7",
+     "1",
+     "3",
+     "5"
+    ]
+   }
+  ],
+  "notes": [
+   "B",
+   "D",
+   "E",
+   "G#"
+  ]
+ },
+ {
+  "id": "emaj7",
+  "name": "Emaj7",
+  "root": "E",
+  "quality": "maj7",
+  "suffix": "maj7",
+  "category": "Major 7th",
+  "difficulty": 4,
+  "tip": "Maj7 is a colour chord: let the top strings ring and keep pressure feather-light.",
+  "voicings": [
+   {
+    "label": "A-shape fret 7",
+    "frets": [
+     -1,
+     7,
+     9,
+     8,
+     9,
+     7
+    ],
+    "fingers": [
+     0,
+     1,
+     3,
+     2,
+     4,
+     1
+    ],
+    "barreFret": 7,
+    "barreFromString": 1,
+    "barreToString": 5,
+    "notes": [
+     null,
+     "E",
+     "B",
+     "Db",
+     "G#",
+     "B"
+    ],
+    "intervals": [
+     "7",
+     "1",
+     "3",
+     "5"
+    ]
+   }
+  ],
+  "notes": [
+   "B",
+   "Db",
+   "E",
+   "G#"
+  ]
+ },
+ {
+  "id": "em7",
+  "name": "Em7",
+  "root": "E",
+  "quality": "m7",
+  "suffix": "m7",
+  "category": "Minor 7th",
+  "difficulty": 2,
+  "tip": "Two-finger m7 shapes reward a relaxed wrist. Anchor the root finger and only add the colour finger.",
+  "voicings": [
+   {
+    "label": "Open position",
+    "frets": [
+     0,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    "fingers": [
+     0,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    "barreFret": 0,
+    "barreFromString": -1,
+    "barreToString": -1,
+    "notes": [
+     "E",
+     "B",
+     "D",
+     "G",
+     "B",
+     "E"
+    ],
+    "intervals": [
+     "b7",
+     "1",
+     "b3",
+     "5"
+    ]
+   },
+   {
+    "label": "A-shape fret 7",
+    "frets": [
+     -1,
+     7,
+     9,
+     7,
+     8,
+     7
+    ],
+    "fingers": [
+     0,
+     1,
+     3,
+     1,
+     2,
+     1
+    ],
+    "barreFret": 7,
+    "barreFromString": 1,
+    "barreToString": 5,
+    "notes": [
+     null,
+     "E",
+     "B",
+     "D",
+     "G",
+     "B"
+    ],
+    "intervals": [
+     "b7",
+     "1",
+     "b3",
+     "5"
+    ]
+   }
+  ],
+  "notes": [
+   "B",
+   "D",
+   "E",
+   "G"
+  ]
+ },
+ {
+  "id": "esus2",
+  "name": "Esus2",
+  "root": "E",
+  "quality": "sus2",
+  "suffix": "sus2",
+  "category": "Sus2",
+  "difficulty": 3,
+  "tip": "Sus2 opens the 3rd up. Roll the finger slightly toward the nut for a cleaner 9th.",
+  "voicings": [
+   {
+    "label": "A-shape fret 7",
+    "frets": [
+     -1,
+     7,
+     9,
+     9,
+     7,
+     7
+    ],
+    "fingers": [
+     0,
+     1,
+     2,
+     3,
+     1,
+     1
+    ],
+    "barreFret": 7,
+    "barreFromString": 1,
+    "barreToString": 5,
+    "notes": [
+     null,
+     "E",
+     "B",
+     "E",
+     "F#",
+     "B"
+    ],
+    "intervals": [
+     "1",
+     "9",
+     "5"
+    ]
+   }
+  ],
+  "notes": [
+   "B",
+   "E",
+   "F#"
+  ]
+ },
+ {
+  "id": "esus4",
+  "name": "Esus4",
+  "root": "E",
+  "quality": "sus4",
+  "suffix": "sus4",
+  "category": "Sus4",
+  "difficulty": 2,
+  "tip": "Sus4 leans on the 4th; resolve it by dropping to the 3rd without lifting the other fingers.",
+  "voicings": [
+   {
+    "label": "Open position",
+    "frets": [
+     0,
+     2,
+     2,
+     2,
+     0,
+     0
+    ],
+    "fingers": [
+     0,
+     2,
+     3,
+     4,
+     0,
+     0
+    ],
+    "barreFret": 0,
+    "barreFromString": -1,
+    "barreToString": -1,
+    "notes": [
+     "E",
+     "B",
+     "E",
+     "A",
+     "B",
+     "E"
+    ],
+    "intervals": [
+     "1",
+     "4",
+     "5"
+    ]
+   },
+   {
+    "label": "A-shape fret 7",
+    "frets": [
+     -1,
+     7,
+     9,
+     9,
+     10,
+     7
+    ],
+    "fingers": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     1
+    ],
+    "barreFret": 7,
+    "barreFromString": 1,
+    "barreToString": 5,
+    "notes": [
+     null,
+     "E",
+     "B",
+     "E",
+     "A",
+     "B"
+    ],
+    "intervals": [
+     "1",
+     "4",
+     "5"
+    ]
+   }
+  ],
+  "notes": [
+   "A",
+   "B",
+   "E"
+  ]
+ },
+ {
+  "id": "eadd9",
+  "name": "Eadd9",
+  "root": "E",
+  "quality": "add9",
+  "suffix": "add9",
+  "category": "Add9",
+  "difficulty": 4,
+  "tip": "Add9 needs three ringing voices. Pluck each string once slowly, then strum.",
+  "voicings": [
+   {
+    "label": "A-shape fret 7",
+    "frets": [
+     -1,
+     7,
+     9,
+     11,
+     9,
+     7
+    ],
+    "fingers": [
+     0,
+     1,
+     2,
+     4,
+     3,
+     1
+    ],
+    "barreFret": 7,
+    "barreFromString": 1,
+    "barreToString": 5,
+    "notes": [
+     null,
+     "E",
+     "B",
+     "F#",
+     "G#",
+     "B"
+    ],
+    "intervals": [
+     "1",
+     "9",
+     "3",
+     "5"
+    ]
+   }
+  ],
+  "notes": [
+   "B",
+   "E",
+   "F#",
+   "G#"
+  ]
+ },
+ {
+  "id": "edim",
+  "name": "Edim",
+  "root": "E",
+  "quality": "dim",
+  "suffix": "dim",
+  "category": "Diminished",
+  "difficulty": 4,
+  "tip": "Diminished shapes are symmetrical - the same grip works everywhere. Clamp evenly, all fingers share pressure.",
+  "voicings": [
+   {
+    "label": "Position voicing",
+    "frets": [
+     -1,
+     1,
+     2,
+     -1,
+     -1,
+     3
+    ],
+    "fingers": [
+     0,
+     1,
+     2,
+     0,
+     0,
+     3
+    ],
+    "barreFret": 1,
+    "barreFromString": 1,
+    "barreToString": 1,
+    "notes": [
+     null,
+     "A#",
+     "E",
+     null,
+     null,
+     "G"
+    ],
+    "intervals": [
+     "1",
+     "b3",
+     "b5"
+    ]
+   }
+  ],
+  "notes": [
+   "A#",
+   "E",
+   "G"
+  ]
+ },
+ {
+  "id": "eaug",
+  "name": "Eaug",
+  "root": "E",
+  "quality": "aug",
+  "suffix": "aug",
+  "category": "Augmented",
+  "difficulty": 5,
+  "tip": "Augmented triads divide the octave in thirds. Keep the hand tall and the thumb centred.",
+  "voicings": [
+   {
+    "label": "Position voicing",
+    "frets": [
+     -1,
+     3,
+     2,
+     -1,
+     -1,
+     4
+    ],
+    "fingers": [
+     0,
+     2,
+     1,
+     0,
+     0,
+     3
+    ],
+    "barreFret": 2,
+    "barreFromString": 2,
+    "barreToString": 2,
+    "notes": [
+     null,
+     "C",
+     "E",
+     null,
+     null,
+     "G#"
+    ],
+    "intervals": [
+     "#5",
+     "1",
+     "3"
+    ]
+   }
+  ],
+  "notes": [
+   "C",
+   "E",
+   "G#"
+  ]
+ },
+ {
+  "id": "em7flat5",
+  "name": "Em7b5",
+  "root": "E",
+  "quality": "m7b5",
+  "suffix": "m7b5",
+  "category": "Half-Diminished",
+  "difficulty": 4,
+  "tip": "m7b5 is the ii chord of minor keys. Roll the index slightly so the flat fifth speaks clearly.",
+  "voicings": [
+   {
+    "label": "Position voicing",
+    "frets": [
+     -1,
+     1,
+     2,
+     -1,
+     3,
+     3
+    ],
+    "fingers": [
+     0,
+     1,
+     2,
+     0,
+     3,
+     4
+    ],
+    "barreFret": 1,
+    "barreFromString": 1,
+    "barreToString": 1,
+    "notes": [
+     null,
+     "A#",
+     "E",
+     null,
+     "D",
+     "G"
+    ],
+    "intervals": [
+     "b7",
+     "1",
+     "b3",
+     "b5"
+    ]
+   }
+  ],
+  "notes": [
+   "A#",
+   "D",
+   "E",
+   "G"
+  ]
+ },
+ {
+  "id": "f",
+  "name": "F",
+  "root": "F",
+  "quality": "maj",
+  "suffix": "",
+  "category": "Major",
+  "difficulty": 1,
+  "tip": "Ring the full chord. Lift each finger only enough to clear the string, and keep fingertips arched so nothing buzzes.",
+  "voicings": [
+   {
+    "label": "Open position",
+    "frets": [
+     1,
+     3,
+     3,
+     2,
+     1,
+     1
+    ],
+    "fingers": [
+     1,
+     3,
+     4,
+     2,
+     1,
+     1
+    ],
+    "barreFret": 0,
+    "barreFromString": -1,
+    "barreToString": -1,
+    "notes": [
+     "F",
+     "C",
+     "F",
+     "A",
+     "C",
+     "F"
+    ],
+    "intervals": [
+     "5",
+     "1",
+     "3"
+    ]
+   },
+   {
+    "label": "A-shape fret 8",
+    "frets": [
+     -1,
+     8,
+     10,
+     10,
+     10,
+     8
+    ],
+    "fingers": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     1
+    ],
+    "barreFret": 8,
+    "barreFromString": 1,
+    "barreToString": 5,
+    "notes": [
+     null,
+     "F",
+     "C",
+     "F",
+     "A",
+     "C"
+    ],
+    "intervals": [
+     "5",
+     "1",
+     "3"
+    ]
+   }
+  ],
+  "notes": [
+   "A",
+   "C",
+   "F"
+  ]
+ },
+ {
+  "id": "fm",
+  "name": "Fm",
+  "root": "F",
+  "quality": "min",
+  "suffix": "m",
+  "category": "Minor",
+  "difficulty": 2,
+  "tip": "Minor chords want a soft, round fingertip curve. Check the middle string last - it mutes first when fingers slouch.",
+  "voicings": [
+   {
+    "label": "E-shape barre fret 1",
+    "frets": [
+     1,
+     3,
+     3,
+     1,
+     1,
+     1
+    ],
+    "fingers": [
+     1,
+     2,
+     3,
+     1,
+     1,
+     1
+    ],
+    "barreFret": 1,
+    "barreFromString": 0,
+    "barreToString": 5,
+    "notes": [
+     "F",
+     "C",
+     "F",
+     "G#",
+     "C",
+     "F"
+    ],
+    "intervals": [
+     "5",
+     "1",
+     "b3"
+    ]
+   },
+   {
+    "label": "A-shape fret 8",
+    "frets": [
+     -1,
+     8,
+     10,
+     10,
+     9,
+     8
+    ],
+    "fingers": [
+     0,
+     1,
+     3,
+     4,
+     2,
+     1
+    ],
+    "barreFret": 8,
+    "barreFromString": 1,
+    "barreToString": 5,
+    "notes": [
+     null,
+     "F",
+     "C",
+     "F",
+     "G#",
+     "C"
+    ],
+    "intervals": [
+     "5",
+     "1",
+     "b3"
+    ]
+   }
+  ],
+  "notes": [
+   "C",
+   "F",
+   "G#"
+  ]
+ },
+ {
+  "id": "f7",
+  "name": "F7",
+  "root": "F",
+  "quality": "7",
+  "suffix": "7",
+  "category": "Dominant 7th",
+  "difficulty": 2,
+  "tip": "The flat 7 gives the bluesy pull. Keep the 3rd finger light so the high strings keep ringing.",
+  "voicings": [
+   {
+    "label": "E-shape barre fret 1",
+    "frets": [
+     1,
+     3,
+     1,
+     2,
+     1,
+     1
+    ],
+    "fingers": [
+     1,
+     3,
+     1,
+     2,
+     1,
+     1
+    ],
+    "barreFret": 1,
+    "barreFromString": 0,
+    "barreToString": 5,
+    "notes": [
+     "F",
+     "C",
+     "Db",
+     "A",
+     "C",
+     "F"
+    ],
+    "intervals": [
+     "5",
+     "b7",
+     "1",
+     "3"
+    ]
+   },
+   {
+    "label": "A-shape fret 8",
+    "frets": [
+     -1,
+     8,
+     10,
+     8,
+     10,
+     8
+    ],
+    "fingers": [
+     0,
+     1,
+     2,
+     1,
+     3,
+     1
+    ],
+    "barreFret": 8,
+    "barreFromString": 1,
+    "barreToString": 5,
+    "notes": [
+     null,
+     "F",
+     "C",
+     "Db",
+     "A",
+     "C"
+    ],
+    "intervals": [
+     "5",
+     "b7",
+     "1",
+     "3"
+    ]
+   }
+  ],
+  "notes": [
+   "A",
+   "C",
+   "Db",
+   "F"
+  ]
+ },
+ {
+  "id": "fmaj7",
+  "name": "Fmaj7",
+  "root": "F",
+  "quality": "maj7",
+  "suffix": "maj7",
+  "category": "Major 7th",
+  "difficulty": 3,
+  "tip": "Maj7 is a colour chord: let the top strings ring and keep pressure feather-light.",
+  "voicings": [
+   {
+    "label": "Open position",
+    "frets": [
+     -1,
+     -1,
+     3,
+     2,
+     1,
+     0
+    ],
+    "fingers": [
+     0,
+     0,
+     3,
+     2,
+     1,
+     0
+    ],
+    "barreFret": 0,
+    "barreFromString": -1,
+    "barreToString": -1,
+    "notes": [
+     null,
+     null,
+     "F",
+     "A",
+     "C",
+     "E"
+    ],
+    "intervals": [
+     "5",
+     "7",
+     "1",
+     "3"
+    ]
+   },
+   {
+    "label": "E-shape barre fret 1",
+    "frets": [
+     1,
+     3,
+     2,
+     2,
+     1,
+     1
+    ],
+    "fingers": [
+     1,
+     4,
+     2,
+     3,
+     1,
+     1
+    ],
+    "barreFret": 1,
+    "barreFromString": 0,
+    "barreToString": 5,
+    "notes": [
+     "F",
+     "C",
+     "E",
+     "A",
+     "C",
+     "F"
+    ],
+    "intervals": [
+     "5",
+     "7",
+     "1",
+     "3"
+    ]
+   },
+   {
+    "label": "A-shape fret 8",
+    "frets": [
+     -1,
+     8,
+     10,
+     9,
+     10,
+     8
+    ],
+    "fingers": [
+     0,
+     1,
+     3,
+     2,
+     4,
+     1
+    ],
+    "barreFret": 8,
+    "barreFromString": 1,
+    "barreToString": 5,
+    "notes": [
+     null,
+     "F",
+     "C",
+     "E",
+     "A",
+     "C"
+    ],
+    "intervals": [
+     "5",
+     "7",
+     "1",
+     "3"
+    ]
+   }
+  ],
+  "notes": [
+   "A",
+   "C",
+   "E",
+   "F"
+  ]
+ },
+ {
+  "id": "fm7",
+  "name": "Fm7",
+  "root": "F",
+  "quality": "m7",
+  "suffix": "m7",
+  "category": "Minor 7th",
+  "difficulty": 2,
+  "tip": "Two-finger m7 shapes reward a relaxed wrist. Anchor the root finger and only add the colour finger.",
+  "voicings": [
+   {
+    "label": "E-shape barre fret 1",
+    "frets": [
+     1,
+     3,
+     1,
+     1,
+     1,
+     1
+    ],
+    "fingers": [
+     1,
+     2,
+     1,
+     1,
+     1,
+     1
+    ],
+    "barreFret": 1,
+    "barreFromString": 0,
+    "barreToString": 5,
+    "notes": [
+     "F",
+     "C",
+     "Db",
+     "G#",
+     "C",
+     "F"
+    ],
+    "intervals": [
+     "5",
+     "b7",
+     "1",
+     "b3"
+    ]
+   },
+   {
+    "label": "A-shape fret 8",
+    "frets": [
+     -1,
+     8,
+     10,
+     8,
+     9,
+     8
+    ],
+    "fingers": [
+     0,
+     1,
+     3,
+     1,
+     2,
+     1
+    ],
+    "barreFret": 8,
+    "barreFromString": 1,
+    "barreToString": 5,
+    "notes": [
+     null,
+     "F",
+     "C",
+     "Db",
+     "G#",
+     "C"
+    ],
+    "intervals": [
+     "5",
+     "b7",
+     "1",
+     "b3"
+    ]
+   }
+  ],
+  "notes": [
+   "C",
+   "Db",
+   "F",
+   "G#"
+  ]
+ },
+ {
+  "id": "fsus2",
+  "name": "Fsus2",
+  "root": "F",
+  "quality": "sus2",
+  "suffix": "sus2",
+  "category": "Sus2",
+  "difficulty": 3,
+  "tip": "Sus2 opens the 3rd up. Roll the finger slightly toward the nut for a cleaner 9th.",
+  "voicings": [
+   {
+    "label": "A-shape fret 8",
+    "frets": [
+     -1,
+     8,
+     10,
+     10,
+     8,
+     8
+    ],
+    "fingers": [
+     0,
+     1,
+     2,
+     3,
+     1,
+     1
+    ],
+    "barreFret": 8,
+    "barreFromString": 1,
+    "barreToString": 5,
+    "notes": [
+     null,
+     "F",
+     "C",
+     "F",
+     "G",
+     "C"
+    ],
+    "intervals": [
+     "5",
+     "1",
+     "9"
+    ]
+   }
+  ],
+  "notes": [
+   "C",
+   "F",
+   "G"
+  ]
+ },
+ {
+  "id": "fsus4",
+  "name": "Fsus4",
+  "root": "F",
+  "quality": "sus4",
+  "suffix": "sus4",
+  "category": "Sus4",
+  "difficulty": 2,
+  "tip": "Sus4 leans on the 4th; resolve it by dropping to the 3rd without lifting the other fingers.",
+  "voicings": [
+   {
+    "label": "E-shape barre fret 1",
+    "frets": [
+     1,
+     3,
+     3,
+     3,
+     1,
+     1
+    ],
+    "fingers": [
+     1,
+     2,
+     3,
+     4,
+     1,
+     1
+    ],
+    "barreFret": 1,
+    "barreFromString": 0,
+    "barreToString": 5,
+    "notes": [
+     "F",
+     "C",
+     "F",
+     "A#",
+     "C",
+     "F"
+    ],
+    "intervals": [
+     "5",
+     "1",
+     "4"
+    ]
+   },
+   {
+    "label": "A-shape fret 8",
+    "frets": [
+     -1,
+     8,
+     10,
+     10,
+     11,
+     8
+    ],
+    "fingers": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     1
+    ],
+    "barreFret": 8,
+    "barreFromString": 1,
+    "barreToString": 5,
+    "notes": [
+     null,
+     "F",
+     "C",
+     "F",
+     "A#",
+     "C"
+    ],
+    "intervals": [
+     "5",
+     "1",
+     "4"
+    ]
+   }
+  ],
+  "notes": [
+   "A#",
+   "C",
+   "F"
+  ]
+ },
+ {
+  "id": "fadd9",
+  "name": "Fadd9",
+  "root": "F",
+  "quality": "add9",
+  "suffix": "add9",
+  "category": "Add9",
+  "difficulty": 3,
+  "tip": "Add9 needs three ringing voices. Pluck each string once slowly, then strum.",
+  "voicings": [
+   {
+    "label": "E-shape barre fret 1",
+    "frets": [
+     1,
+     3,
+     5,
+     2,
+     1,
+     1
+    ],
+    "fingers": [
+     1,
+     3,
+     4,
+     2,
+     1,
+     1
+    ],
+    "barreFret": 1,
+    "barreFromString": 0,
+    "barreToString": 5,
+    "notes": [
+     "F",
+     "C",
+     "G",
+     "A",
+     "C",
+     "F"
+    ],
+    "intervals": [
+     "5",
+     "1",
+     "9",
+     "3"
+    ]
+   },
+   {
+    "label": "A-shape fret 8",
+    "frets": [
+     -1,
+     8,
+     10,
+     12,
+     10,
+     8
+    ],
+    "fingers": [
+     0,
+     1,
+     2,
+     4,
+     3,
+     1
+    ],
+    "barreFret": 8,
+    "barreFromString": 1,
+    "barreToString": 5,
+    "notes": [
+     null,
+     "F",
+     "C",
+     "G",
+     "A",
+     "C"
+    ],
+    "intervals": [
+     "5",
+     "1",
+     "9",
+     "3"
+    ]
+   }
+  ],
+  "notes": [
+   "A",
+   "C",
+   "F",
+   "G"
+  ]
+ },
+ {
+  "id": "fdim",
+  "name": "Fdim",
+  "root": "F",
+  "quality": "dim",
+  "suffix": "dim",
+  "category": "Diminished",
+  "difficulty": 4,
+  "tip": "Diminished shapes are symmetrical - the same grip works everywhere. Clamp evenly, all fingers share pressure.",
+  "voicings": [
+   {
+    "label": "Position voicing",
+    "frets": [
+     -1,
+     2,
+     -1,
+     1,
+     -1,
+     1
+    ],
+    "fingers": [
+     0,
+     2,
+     0,
+     1,
+     0,
+     1
+    ],
+    "barreFret": 1,
+    "barreFromString": 3,
+    "barreToString": 5,
+    "notes": [
+     null,
+     "B",
+     null,
+     "G#",
+     null,
+     "F"
+    ],
+    "intervals": [
+     "1",
+     "b3",
+     "b5"
+    ]
+   }
+  ],
+  "notes": [
+   "B",
+   "F",
+   "G#"
+  ]
+ },
+ {
+  "id": "faug",
+  "name": "Faug",
+  "root": "F",
+  "quality": "aug",
+  "suffix": "aug",
+  "category": "Augmented",
+  "difficulty": 4,
+  "tip": "Augmented triads divide the octave in thirds. Keep the hand tall and the thumb centred.",
+  "voicings": [
+   {
+    "label": "Position voicing",
+    "frets": [
+     -1,
+     4,
+     -1,
+     2,
+     -1,
+     1
+    ],
+    "fingers": [
+     0,
+     3,
+     0,
+     2,
+     0,
+     1
+    ],
+    "barreFret": 1,
+    "barreFromString": 5,
+    "barreToString": 5,
+    "notes": [
+     null,
+     "C#",
+     null,
+     "A",
+     null,
+     "F"
+    ],
+    "intervals": [
+     "#5",
+     "1",
+     "3"
+    ]
+   }
+  ],
+  "notes": [
+   "A",
+   "C#",
+   "F"
+  ]
+ },
+ {
+  "id": "fm7flat5",
+  "name": "Fm7b5",
+  "root": "F",
+  "quality": "m7b5",
+  "suffix": "m7b5",
+  "category": "Half-Diminished",
+  "difficulty": 4,
+  "tip": "m7b5 is the ii chord of minor keys. Roll the index slightly so the flat fifth speaks clearly.",
+  "voicings": [
+   {
+    "label": "Position voicing",
+    "frets": [
+     -1,
+     2,
+     -1,
+     1,
+     4,
+     1
+    ],
+    "fingers": [
+     0,
+     2,
+     0,
+     1,
+     3,
+     1
+    ],
+    "barreFret": 1,
+    "barreFromString": 3,
+    "barreToString": 5,
+    "notes": [
+     null,
+     "B",
+     null,
+     "G#",
+     "Db",
+     "F"
+    ],
+    "intervals": [
+     "b7",
+     "1",
+     "b3",
+     "b5"
+    ]
+   }
+  ],
+  "notes": [
+   "B",
+   "Db",
+   "F",
+   "G#"
+  ]
+ },
+ {
+  "id": "fsharp",
+  "name": "F#",
+  "root": "F#",
+  "quality": "maj",
+  "suffix": "",
+  "category": "Major",
+  "difficulty": 2,
+  "tip": "Ring the full chord. Lift each finger only enough to clear the string, and keep fingertips arched so nothing buzzes.",
+  "voicings": [
+   {
+    "label": "E-shape barre fret 2",
+    "frets": [
+     2,
+     4,
+     4,
+     3,
+     2,
+     2
+    ],
+    "fingers": [
+     1,
+     3,
+     4,
+     2,
+     1,
+     1
+    ],
+    "barreFret": 2,
+    "barreFromString": 0,
+    "barreToString": 5,
+    "notes": [
+     "F#",
+     "C#",
+     "F#",
+     "A#",
+     "C#",
+     "F#"
+    ],
+    "intervals": [
+     "5",
+     "1",
+     "3"
+    ]
+   },
+   {
+    "label": "A-shape fret 9",
+    "frets": [
+     -1,
+     9,
+     11,
+     11,
+     11,
+     9
+    ],
+    "fingers": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     1
+    ],
+    "barreFret": 9,
+    "barreFromString": 1,
+    "barreToString": 5,
+    "notes": [
+     null,
+     "F#",
+     "C#",
+     "F#",
+     "A#",
+     "C#"
+    ],
+    "intervals": [
+     "5",
+     "1",
+     "3"
+    ]
+   }
+  ],
+  "notes": [
+   "A#",
+   "C#",
+   "F#"
+  ]
+ },
+ {
+  "id": "fsharpm",
+  "name": "F#m",
+  "root": "F#",
+  "quality": "min",
+  "suffix": "m",
+  "category": "Minor",
+  "difficulty": 3,
+  "tip": "Minor chords want a soft, round fingertip curve. Check the middle string last - it mutes first when fingers slouch.",
+  "voicings": [
+   {
+    "label": "E-shape barre fret 2",
+    "frets": [
+     2,
+     4,
+     4,
+     2,
+     2,
+     2
+    ],
+    "fingers": [
+     1,
+     2,
+     3,
+     1,
+     1,
+     1
+    ],
+    "barreFret": 2,
+    "barreFromString": 0,
+    "barreToString": 5,
+    "notes": [
+     "F#",
+     "C#",
+     "F#",
+     "A",
+     "C#",
+     "F#"
+    ],
+    "intervals": [
+     "5",
+     "1",
+     "b3"
+    ]
+   },
+   {
+    "label": "A-shape fret 9",
+    "frets": [
+     -1,
+     9,
+     11,
+     11,
+     10,
+     9
+    ],
+    "fingers": [
+     0,
+     1,
+     3,
+     4,
+     2,
+     1
+    ],
+    "barreFret": 9,
+    "barreFromString": 1,
+    "barreToString": 5,
+    "notes": [
+     null,
+     "F#",
+     "C#",
+     "F#",
+     "A",
+     "C#"
+    ],
+    "intervals": [
+     "5",
+     "1",
+     "b3"
+    ]
+   }
+  ],
+  "notes": [
+   "A",
+   "C#",
+   "F#"
+  ]
+ },
+ {
+  "id": "fsharp7",
+  "name": "F#7",
+  "root": "F#",
+  "quality": "7",
+  "suffix": "7",
+  "category": "Dominant 7th",
+  "difficulty": 3,
+  "tip": "The flat 7 gives the bluesy pull. Keep the 3rd finger light so the high strings keep ringing.",
+  "voicings": [
+   {
+    "label": "E-shape barre fret 2",
+    "frets": [
+     2,
+     4,
+     2,
+     3,
+     2,
+     2
+    ],
+    "fingers": [
+     1,
+     3,
+     1,
+     2,
+     1,
+     1
+    ],
+    "barreFret": 2,
+    "barreFromString": 0,
+    "barreToString": 5,
+    "notes": [
+     "F#",
+     "C#",
+     "E",
+     "A#",
+     "C#",
+     "F#"
+    ],
+    "intervals": [
+     "5",
+     "b7",
+     "1",
+     "3"
+    ]
+   },
+   {
+    "label": "A-shape fret 9",
+    "frets": [
+     -1,
+     9,
+     11,
+     9,
+     11,
+     9
+    ],
+    "fingers": [
+     0,
+     1,
+     2,
+     1,
+     3,
+     1
+    ],
+    "barreFret": 9,
+    "barreFromString": 1,
+    "barreToString": 5,
+    "notes": [
+     null,
+     "F#",
+     "C#",
+     "E",
+     "A#",
+     "C#"
+    ],
+    "intervals": [
+     "5",
+     "b7",
+     "1",
+     "3"
+    ]
+   }
+  ],
+  "notes": [
+   "A#",
+   "C#",
+   "E",
+   "F#"
+  ]
+ },
+ {
+  "id": "fsharpmaj7",
+  "name": "F#maj7",
+  "root": "F#",
+  "quality": "maj7",
+  "suffix": "maj7",
+  "category": "Major 7th",
+  "difficulty": 4,
+  "tip": "Maj7 is a colour chord: let the top strings ring and keep pressure feather-light.",
+  "voicings": [
+   {
+    "label": "E-shape barre fret 2",
+    "frets": [
+     2,
+     4,
+     3,
+     3,
+     2,
+     2
+    ],
+    "fingers": [
+     1,
+     4,
+     2,
+     3,
+     1,
+     1
+    ],
+    "barreFret": 2,
+    "barreFromString": 0,
+    "barreToString": 5,
+    "notes": [
+     "F#",
+     "C#",
+     "F",
+     "A#",
+     "C#",
+     "F#"
+    ],
+    "intervals": [
+     "5",
+     "7",
+     "1",
+     "3"
+    ]
+   },
+   {
+    "label": "A-shape fret 9",
+    "frets": [
+     -1,
+     9,
+     11,
+     10,
+     11,
+     9
+    ],
+    "fingers": [
+     0,
+     1,
+     3,
+     2,
+     4,
+     1
+    ],
+    "barreFret": 9,
+    "barreFromString": 1,
+    "barreToString": 5,
+    "notes": [
+     null,
+     "F#",
+     "C#",
+     "F",
+     "A#",
+     "C#"
+    ],
+    "intervals": [
+     "5",
+     "7",
+     "1",
+     "3"
+    ]
+   }
+  ],
+  "notes": [
+   "A#",
+   "C#",
+   "F",
+   "F#"
+  ]
+ },
+ {
+  "id": "fsharpm7",
+  "name": "F#m7",
+  "root": "F#",
+  "quality": "m7",
+  "suffix": "m7",
+  "category": "Minor 7th",
+  "difficulty": 3,
+  "tip": "Two-finger m7 shapes reward a relaxed wrist. Anchor the root finger and only add the colour finger.",
+  "voicings": [
+   {
+    "label": "E-shape barre fret 2",
+    "frets": [
+     2,
+     4,
+     2,
+     2,
+     2,
+     2
+    ],
+    "fingers": [
+     1,
+     2,
+     1,
+     1,
+     1,
+     1
+    ],
+    "barreFret": 2,
+    "barreFromString": 0,
+    "barreToString": 5,
+    "notes": [
+     "F#",
+     "C#",
+     "E",
+     "A",
+     "C#",
+     "F#"
+    ],
+    "intervals": [
+     "5",
+     "b7",
+     "1",
+     "b3"
+    ]
+   },
+   {
+    "label": "A-shape fret 9",
+    "frets": [
+     -1,
+     9,
+     11,
+     9,
+     10,
+     9
+    ],
+    "fingers": [
+     0,
+     1,
+     3,
+     1,
+     2,
+     1
+    ],
+    "barreFret": 9,
+    "barreFromString": 1,
+    "barreToString": 5,
+    "notes": [
+     null,
+     "F#",
+     "C#",
+     "E",
+     "A",
+     "C#"
+    ],
+    "intervals": [
+     "5",
+     "b7",
+     "1",
+     "b3"
+    ]
+   }
+  ],
+  "notes": [
+   "A",
+   "C#",
+   "E",
+   "F#"
+  ]
+ },
+ {
+  "id": "fsharpsus2",
+  "name": "F#sus2",
+  "root": "F#",
+  "quality": "sus2",
+  "suffix": "sus2",
+  "category": "Sus2",
+  "difficulty": 3,
+  "tip": "Sus2 opens the 3rd up. Roll the finger slightly toward the nut for a cleaner 9th.",
+  "voicings": [
+   {
+    "label": "A-shape fret 9",
+    "frets": [
+     -1,
+     9,
+     11,
+     11,
+     9,
+     9
+    ],
+    "fingers": [
+     0,
+     1,
+     2,
+     3,
+     1,
+     1
+    ],
+    "barreFret": 9,
+    "barreFromString": 1,
+    "barreToString": 5,
+    "notes": [
+     null,
+     "F#",
+     "C#",
+     "F#",
+     "G#",
+     "C#"
+    ],
+    "intervals": [
+     "5",
+     "1",
+     "9"
+    ]
+   }
+  ],
+  "notes": [
+   "C#",
+   "F#",
+   "G#"
+  ]
+ },
+ {
+  "id": "fsharpsus4",
+  "name": "F#sus4",
+  "root": "F#",
+  "quality": "sus4",
+  "suffix": "sus4",
+  "category": "Sus4",
+  "difficulty": 3,
+  "tip": "Sus4 leans on the 4th; resolve it by dropping to the 3rd without lifting the other fingers.",
+  "voicings": [
+   {
+    "label": "E-shape barre fret 2",
+    "frets": [
+     2,
+     4,
+     4,
+     4,
+     2,
+     2
+    ],
+    "fingers": [
+     1,
+     2,
+     3,
+     4,
+     1,
+     1
+    ],
+    "barreFret": 2,
+    "barreFromString": 0,
+    "barreToString": 5,
+    "notes": [
+     "F#",
+     "C#",
+     "F#",
+     "B",
+     "C#",
+     "F#"
+    ],
+    "intervals": [
+     "5",
+     "1",
+     "4"
+    ]
+   },
+   {
+    "label": "A-shape fret 9",
+    "frets": [
+     -1,
+     9,
+     11,
+     11,
+     12,
+     9
+    ],
+    "fingers": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     1
+    ],
+    "barreFret": 9,
+    "barreFromString": 1,
+    "barreToString": 5,
+    "notes": [
+     null,
+     "F#",
+     "C#",
+     "F#",
+     "B",
+     "C#"
+    ],
+    "intervals": [
+     "5",
+     "1",
+     "4"
+    ]
+   }
+  ],
+  "notes": [
+   "B",
+   "C#",
+   "F#"
+  ]
+ },
+ {
+  "id": "fsharpadd9",
+  "name": "F#add9",
+  "root": "F#",
+  "quality": "add9",
+  "suffix": "add9",
+  "category": "Add9",
+  "difficulty": 4,
+  "tip": "Add9 needs three ringing voices. Pluck each string once slowly, then strum.",
+  "voicings": [
+   {
+    "label": "E-shape barre fret 2",
+    "frets": [
+     2,
+     4,
+     6,
+     3,
+     2,
+     2
+    ],
+    "fingers": [
+     1,
+     3,
+     4,
+     2,
+     1,
+     1
+    ],
+    "barreFret": 2,
+    "barreFromString": 0,
+    "barreToString": 5,
+    "notes": [
+     "F#",
+     "C#",
+     "G#",
+     "A#",
+     "C#",
+     "F#"
+    ],
+    "intervals": [
+     "5",
+     "1",
+     "9",
+     "3"
+    ]
+   },
+   {
+    "label": "A-shape fret 9",
+    "frets": [
+     -1,
+     9,
+     11,
+     13,
+     11,
+     9
+    ],
+    "fingers": [
+     0,
+     1,
+     2,
+     4,
+     3,
+     1
+    ],
+    "barreFret": 9,
+    "barreFromString": 1,
+    "barreToString": 5,
+    "notes": [
+     null,
+     "F#",
+     "C#",
+     "G#",
+     "A#",
+     "C#"
+    ],
+    "intervals": [
+     "5",
+     "1",
+     "9",
+     "3"
+    ]
+   }
+  ],
+  "notes": [
+   "A#",
+   "C#",
+   "F#",
+   "G#"
+  ]
+ },
+ {
+  "id": "fsharpdim",
+  "name": "F#dim",
+  "root": "F#",
+  "quality": "dim",
+  "suffix": "dim",
+  "category": "Diminished",
+  "difficulty": 5,
+  "tip": "Diminished shapes are symmetrical - the same grip works everywhere. Clamp evenly, all fingers share pressure.",
+  "voicings": [
+   {
+    "label": "Position voicing",
+    "frets": [
+     -1,
+     3,
+     -1,
+     2,
+     -1,
+     2
+    ],
+    "fingers": [
+     0,
+     2,
+     0,
+     1,
+     0,
+     1
+    ],
+    "barreFret": 2,
+    "barreFromString": 3,
+    "barreToString": 5,
+    "notes": [
+     null,
+     "C",
+     null,
+     "A",
+     null,
+     "F#"
+    ],
+    "intervals": [
+     "b5",
+     "1",
+     "b3"
+    ]
+   }
+  ],
+  "notes": [
+   "A",
+   "C",
+   "F#"
+  ]
+ },
+ {
+  "id": "fsharpaug",
+  "name": "F#aug",
+  "root": "F#",
+  "quality": "aug",
+  "suffix": "aug",
+  "category": "Augmented",
+  "difficulty": 5,
+  "tip": "Augmented triads divide the octave in thirds. Keep the hand tall and the thumb centred.",
+  "voicings": [
+   {
+    "label": "Position voicing",
+    "frets": [
+     -1,
+     5,
+     -1,
+     3,
+     -1,
+     2
+    ],
+    "fingers": [
+     0,
+     3,
+     0,
+     2,
+     0,
+     1
+    ],
+    "barreFret": 2,
+    "barreFromString": 5,
+    "barreToString": 5,
+    "notes": [
+     null,
+     "D",
+     null,
+     "A#",
+     null,
+     "F#"
+    ],
+    "intervals": [
+     "#5",
+     "1",
+     "3"
+    ]
+   }
+  ],
+  "notes": [
+   "A#",
+   "D",
+   "F#"
+  ]
+ },
+ {
+  "id": "fsharpm7flat5",
+  "name": "F#m7b5",
+  "root": "F#",
+  "quality": "m7b5",
+  "suffix": "m7b5",
+  "category": "Half-Diminished",
+  "difficulty": 5,
+  "tip": "m7b5 is the ii chord of minor keys. Roll the index slightly so the flat fifth speaks clearly.",
+  "voicings": [
+   {
+    "label": "Position voicing",
+    "frets": [
+     -1,
+     3,
+     -1,
+     2,
+     5,
+     2
+    ],
+    "fingers": [
+     0,
+     2,
+     0,
+     1,
+     3,
+     1
+    ],
+    "barreFret": 2,
+    "barreFromString": 3,
+    "barreToString": 5,
+    "notes": [
+     null,
+     "C",
+     null,
+     "A",
+     "E",
+     "F#"
+    ],
+    "intervals": [
+     "b5",
+     "b7",
+     "1",
+     "b3"
+    ]
+   }
+  ],
+  "notes": [
+   "A",
+   "C",
+   "E",
+   "F#"
+  ]
+ },
+ {
+  "id": "g",
+  "name": "G",
+  "root": "G",
+  "quality": "maj",
+  "suffix": "",
+  "category": "Major",
+  "difficulty": 1,
+  "tip": "Ring the full chord. Lift each finger only enough to clear the string, and keep fingertips arched so nothing buzzes.",
+  "voicings": [
+   {
+    "label": "Open position",
+    "frets": [
+     3,
+     2,
+     0,
+     0,
+     0,
+     3
+    ],
+    "fingers": [
+     3,
+     2,
+     0,
+     0,
+     0,
+     4
+    ],
+    "barreFret": 0,
+    "barreFromString": -1,
+    "barreToString": -1,
+    "notes": [
+     "G",
+     "B",
+     "D",
+     "G",
+     "B",
+     "G"
+    ],
+    "intervals": [
+     "5",
+     "1",
+     "3"
+    ]
+   },
+   {
+    "label": "E-shape barre fret 3",
+    "frets": [
+     3,
+     5,
+     5,
+     4,
+     3,
+     3
+    ],
+    "fingers": [
+     1,
+     3,
+     4,
+     2,
+     1,
+     1
+    ],
+    "barreFret": 3,
+    "barreFromString": 0,
+    "barreToString": 5,
+    "notes": [
+     "G",
+     "D",
+     "G",
+     "B",
+     "D",
+     "G"
+    ],
+    "intervals": [
+     "5",
+     "1",
+     "3"
+    ]
+   },
+   {
+    "label": "A-shape fret 10",
+    "frets": [
+     -1,
+     10,
+     12,
+     12,
+     12,
+     10
+    ],
+    "fingers": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     1
+    ],
+    "barreFret": 10,
+    "barreFromString": 1,
+    "barreToString": 5,
+    "notes": [
+     null,
+     "G",
+     "D",
+     "G",
+     "B",
+     "D"
+    ],
+    "intervals": [
+     "5",
+     "1",
+     "3"
+    ]
+   }
+  ],
+  "notes": [
+   "B",
+   "D",
+   "G"
+  ]
+ },
+ {
+  "id": "gm",
+  "name": "Gm",
+  "root": "G",
+  "quality": "min",
+  "suffix": "m",
+  "category": "Minor",
+  "difficulty": 3,
+  "tip": "Minor chords want a soft, round fingertip curve. Check the middle string last - it mutes first when fingers slouch.",
+  "voicings": [
+   {
+    "label": "E-shape barre fret 3",
+    "frets": [
+     3,
+     5,
+     5,
+     3,
+     3,
+     3
+    ],
+    "fingers": [
+     1,
+     2,
+     3,
+     1,
+     1,
+     1
+    ],
+    "barreFret": 3,
+    "barreFromString": 0,
+    "barreToString": 5,
+    "notes": [
+     "G",
+     "D",
+     "G",
+     "A#",
+     "D",
+     "G"
+    ],
+    "intervals": [
+     "5",
+     "1",
+     "b3"
+    ]
+   },
+   {
+    "label": "A-shape fret 10",
+    "frets": [
+     -1,
+     10,
+     12,
+     12,
+     11,
+     10
+    ],
+    "fingers": [
+     0,
+     1,
+     3,
+     4,
+     2,
+     1
+    ],
+    "barreFret": 10,
+    "barreFromString": 1,
+    "barreToString": 5,
+    "notes": [
+     null,
+     "G",
+     "D",
+     "G",
+     "A#",
+     "D"
+    ],
+    "intervals": [
+     "5",
+     "1",
+     "b3"
+    ]
+   }
+  ],
+  "notes": [
+   "A#",
+   "D",
+   "G"
+  ]
+ },
+ {
+  "id": "g7",
+  "name": "G7",
+  "root": "G",
+  "quality": "7",
+  "suffix": "7",
+  "category": "Dominant 7th",
+  "difficulty": 2,
+  "tip": "The flat 7 gives the bluesy pull. Keep the 3rd finger light so the high strings keep ringing.",
+  "voicings": [
+   {
+    "label": "Open position",
+    "frets": [
+     3,
+     2,
+     0,
+     0,
+     0,
+     1
+    ],
+    "fingers": [
+     3,
+     2,
+     0,
+     0,
+     0,
+     1
+    ],
+    "barreFret": 0,
+    "barreFromString": -1,
+    "barreToString": -1,
+    "notes": [
+     "G",
+     "B",
+     "D",
+     "G",
+     "B",
+     "F"
+    ],
+    "intervals": [
+     "5",
+     "b7",
+     "1",
+     "3"
+    ]
+   },
+   {
+    "label": "E-shape barre fret 3",
+    "frets": [
+     3,
+     5,
+     3,
+     4,
+     3,
+     3
+    ],
+    "fingers": [
+     1,
+     3,
+     1,
+     2,
+     1,
+     1
+    ],
+    "barreFret": 3,
+    "barreFromString": 0,
+    "barreToString": 5,
+    "notes": [
+     "G",
+     "D",
+     "F",
+     "B",
+     "D",
+     "G"
+    ],
+    "intervals": [
+     "5",
+     "b7",
+     "1",
+     "3"
+    ]
+   },
+   {
+    "label": "A-shape fret 10",
+    "frets": [
+     -1,
+     10,
+     12,
+     10,
+     12,
+     10
+    ],
+    "fingers": [
+     0,
+     1,
+     2,
+     1,
+     3,
+     1
+    ],
+    "barreFret": 10,
+    "barreFromString": 1,
+    "barreToString": 5,
+    "notes": [
+     null,
+     "G",
+     "D",
+     "F",
+     "B",
+     "D"
+    ],
+    "intervals": [
+     "5",
+     "b7",
+     "1",
+     "3"
+    ]
+   }
+  ],
+  "notes": [
+   "B",
+   "D",
+   "F",
+   "G"
+  ]
+ },
+ {
+  "id": "gmaj7",
+  "name": "Gmaj7",
+  "root": "G",
+  "quality": "maj7",
+  "suffix": "maj7",
+  "category": "Major 7th",
+  "difficulty": 4,
+  "tip": "Maj7 is a colour chord: let the top strings ring and keep pressure feather-light.",
+  "voicings": [
+   {
+    "label": "E-shape barre fret 3",
+    "frets": [
+     3,
+     5,
+     4,
+     4,
+     3,
+     3
+    ],
+    "fingers": [
+     1,
+     4,
+     2,
+     3,
+     1,
+     1
+    ],
+    "barreFret": 3,
+    "barreFromString": 0,
+    "barreToString": 5,
+    "notes": [
+     "G",
+     "D",
+     "F#",
+     "B",
+     "D",
+     "G"
+    ],
+    "intervals": [
+     "5",
+     "7",
+     "1",
+     "3"
+    ]
+   },
+   {
+    "label": "A-shape fret 10",
+    "frets": [
+     -1,
+     10,
+     12,
+     11,
+     12,
+     10
+    ],
+    "fingers": [
+     0,
+     1,
+     3,
+     2,
+     4,
+     1
+    ],
+    "barreFret": 10,
+    "barreFromString": 1,
+    "barreToString": 5,
+    "notes": [
+     null,
+     "G",
+     "D",
+     "F#",
+     "B",
+     "D"
+    ],
+    "intervals": [
+     "5",
+     "7",
+     "1",
+     "3"
+    ]
+   }
+  ],
+  "notes": [
+   "B",
+   "D",
+   "F#",
+   "G"
+  ]
+ },
+ {
+  "id": "gm7",
+  "name": "Gm7",
+  "root": "G",
+  "quality": "m7",
+  "suffix": "m7",
+  "category": "Minor 7th",
+  "difficulty": 3,
+  "tip": "Two-finger m7 shapes reward a relaxed wrist. Anchor the root finger and only add the colour finger.",
+  "voicings": [
+   {
+    "label": "E-shape barre fret 3",
+    "frets": [
+     3,
+     5,
+     3,
+     3,
+     3,
+     3
+    ],
+    "fingers": [
+     1,
+     2,
+     1,
+     1,
+     1,
+     1
+    ],
+    "barreFret": 3,
+    "barreFromString": 0,
+    "barreToString": 5,
+    "notes": [
+     "G",
+     "D",
+     "F",
+     "A#",
+     "D",
+     "G"
+    ],
+    "intervals": [
+     "5",
+     "b7",
+     "1",
+     "b3"
+    ]
+   },
+   {
+    "label": "A-shape fret 10",
+    "frets": [
+     -1,
+     10,
+     12,
+     10,
+     11,
+     10
+    ],
+    "fingers": [
+     0,
+     1,
+     3,
+     1,
+     2,
+     1
+    ],
+    "barreFret": 10,
+    "barreFromString": 1,
+    "barreToString": 5,
+    "notes": [
+     null,
+     "G",
+     "D",
+     "F",
+     "A#",
+     "D"
+    ],
+    "intervals": [
+     "5",
+     "b7",
+     "1",
+     "b3"
+    ]
+   }
+  ],
+  "notes": [
+   "A#",
+   "D",
+   "F",
+   "G"
+  ]
+ },
+ {
+  "id": "gsus2",
+  "name": "Gsus2",
+  "root": "G",
+  "quality": "sus2",
+  "suffix": "sus2",
+  "category": "Sus2",
+  "difficulty": 3,
+  "tip": "Sus2 opens the 3rd up. Roll the finger slightly toward the nut for a cleaner 9th.",
+  "voicings": [
+   {
+    "label": "A-shape fret 10",
+    "frets": [
+     -1,
+     10,
+     12,
+     12,
+     10,
+     10
+    ],
+    "fingers": [
+     0,
+     1,
+     2,
+     3,
+     1,
+     1
+    ],
+    "barreFret": 10,
+    "barreFromString": 1,
+    "barreToString": 5,
+    "notes": [
+     null,
+     "G",
+     "D",
+     "G",
+     "A",
+     "D"
+    ],
+    "intervals": [
+     "5",
+     "1",
+     "9"
+    ]
+   }
+  ],
+  "notes": [
+   "A",
+   "D",
+   "G"
+  ]
+ },
+ {
+  "id": "gsus4",
+  "name": "Gsus4",
+  "root": "G",
+  "quality": "sus4",
+  "suffix": "sus4",
+  "category": "Sus4",
+  "difficulty": 3,
+  "tip": "Sus4 leans on the 4th; resolve it by dropping to the 3rd without lifting the other fingers.",
+  "voicings": [
+   {
+    "label": "E-shape barre fret 3",
+    "frets": [
+     3,
+     5,
+     5,
+     5,
+     3,
+     3
+    ],
+    "fingers": [
+     1,
+     2,
+     3,
+     4,
+     1,
+     1
+    ],
+    "barreFret": 3,
+    "barreFromString": 0,
+    "barreToString": 5,
+    "notes": [
+     "G",
+     "D",
+     "G",
+     "C",
+     "D",
+     "G"
+    ],
+    "intervals": [
+     "4",
+     "5",
+     "1"
+    ]
+   },
+   {
+    "label": "A-shape fret 10",
+    "frets": [
+     -1,
+     10,
+     12,
+     12,
+     13,
+     10
+    ],
+    "fingers": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     1
+    ],
+    "barreFret": 10,
+    "barreFromString": 1,
+    "barreToString": 5,
+    "notes": [
+     null,
+     "G",
+     "D",
+     "G",
+     "C",
+     "D"
+    ],
+    "intervals": [
+     "4",
+     "5",
+     "1"
+    ]
+   }
+  ],
+  "notes": [
+   "C",
+   "D",
+   "G"
+  ]
+ },
+ {
+  "id": "gadd9",
+  "name": "Gadd9",
+  "root": "G",
+  "quality": "add9",
+  "suffix": "add9",
+  "category": "Add9",
+  "difficulty": 4,
+  "tip": "Add9 needs three ringing voices. Pluck each string once slowly, then strum.",
+  "voicings": [
+   {
+    "label": "E-shape barre fret 3",
+    "frets": [
+     3,
+     5,
+     7,
+     4,
+     3,
+     3
+    ],
+    "fingers": [
+     1,
+     3,
+     4,
+     2,
+     1,
+     1
+    ],
+    "barreFret": 3,
+    "barreFromString": 0,
+    "barreToString": 5,
+    "notes": [
+     "G",
+     "D",
+     "A",
+     "B",
+     "D",
+     "G"
+    ],
+    "intervals": [
+     "5",
+     "1",
+     "9",
+     "3"
+    ]
+   },
+   {
+    "label": "A-shape fret 10",
+    "frets": [
+     -1,
+     10,
+     12,
+     14,
+     12,
+     10
+    ],
+    "fingers": [
+     0,
+     1,
+     2,
+     4,
+     3,
+     1
+    ],
+    "barreFret": 10,
+    "barreFromString": 1,
+    "barreToString": 5,
+    "notes": [
+     null,
+     "G",
+     "D",
+     "A",
+     "B",
+     "D"
+    ],
+    "intervals": [
+     "5",
+     "1",
+     "9",
+     "3"
+    ]
+   }
+  ],
+  "notes": [
+   "A",
+   "B",
+   "D",
+   "G"
+  ]
+ },
+ {
+  "id": "gdim",
+  "name": "Gdim",
+  "root": "G",
+  "quality": "dim",
+  "suffix": "dim",
+  "category": "Diminished",
+  "difficulty": 5,
+  "tip": "Diminished shapes are symmetrical - the same grip works everywhere. Clamp evenly, all fingers share pressure.",
+  "voicings": [
+   {
+    "label": "Position voicing",
+    "frets": [
+     -1,
+     4,
+     -1,
+     3,
+     -1,
+     3
+    ],
+    "fingers": [
+     0,
+     2,
+     0,
+     1,
+     0,
+     1
+    ],
+    "barreFret": 3,
+    "barreFromString": 3,
+    "barreToString": 5,
+    "notes": [
+     null,
+     "C#",
+     null,
+     "A#",
+     null,
+     "G"
+    ],
+    "intervals": [
+     "b5",
+     "1",
+     "b3"
+    ]
+   }
+  ],
+  "notes": [
+   "A#",
+   "C#",
+   "G"
+  ]
+ },
+ {
+  "id": "gaug",
+  "name": "Gaug",
+  "root": "G",
+  "quality": "aug",
+  "suffix": "aug",
+  "category": "Augmented",
+  "difficulty": 5,
+  "tip": "Augmented triads divide the octave in thirds. Keep the hand tall and the thumb centred.",
+  "voicings": [
+   {
+    "label": "Position voicing",
+    "frets": [
+     -1,
+     6,
+     -1,
+     4,
+     -1,
+     3
+    ],
+    "fingers": [
+     0,
+     3,
+     0,
+     2,
+     0,
+     1
+    ],
+    "barreFret": 3,
+    "barreFromString": 5,
+    "barreToString": 5,
+    "notes": [
+     null,
+     "Db",
+     null,
+     "B",
+     null,
+     "G"
+    ],
+    "intervals": [
+     "#5",
+     "1",
+     "3"
+    ]
+   }
+  ],
+  "notes": [
+   "B",
+   "Db",
+   "G"
+  ]
+ },
+ {
+  "id": "gm7flat5",
+  "name": "Gm7b5",
+  "root": "G",
+  "quality": "m7b5",
+  "suffix": "m7b5",
+  "category": "Half-Diminished",
+  "difficulty": 5,
+  "tip": "m7b5 is the ii chord of minor keys. Roll the index slightly so the flat fifth speaks clearly.",
+  "voicings": [
+   {
+    "label": "Position voicing",
+    "frets": [
+     -1,
+     4,
+     -1,
+     3,
+     6,
+     3
+    ],
+    "fingers": [
+     0,
+     2,
+     0,
+     1,
+     3,
+     1
+    ],
+    "barreFret": 3,
+    "barreFromString": 3,
+    "barreToString": 5,
+    "notes": [
+     null,
+     "C#",
+     null,
+     "A#",
+     "F",
+     "G"
+    ],
+    "intervals": [
+     "b5",
+     "b7",
+     "1",
+     "b3"
+    ]
+   }
+  ],
+  "notes": [
+   "A#",
+   "C#",
+   "F",
+   "G"
+  ]
+ },
+ {
+  "id": "aflat",
+  "name": "Ab",
+  "root": "Ab",
+  "quality": "maj",
+  "suffix": "",
+  "category": "Major",
+  "difficulty": 2,
+  "tip": "Ring the full chord. Lift each finger only enough to clear the string, and keep fingertips arched so nothing buzzes.",
+  "voicings": [
+   {
+    "label": "E-shape barre fret 4",
+    "frets": [
+     4,
+     6,
+     6,
+     5,
+     4,
+     4
+    ],
+    "fingers": [
+     1,
+     3,
+     4,
+     2,
+     1,
+     1
+    ],
+    "barreFret": 4,
+    "barreFromString": 0,
+    "barreToString": 5,
+    "notes": [
+     "G#",
+     "Db",
+     "G#",
+     "C",
+     "Db",
+     "G#"
+    ],
+    "intervals": [
+     "3",
+     "5",
+     "1"
+    ]
+   },
+   {
+    "label": "A-shape fret 11",
+    "frets": [
+     -1,
+     11,
+     13,
+     13,
+     13,
+     11
+    ],
+    "fingers": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     1
+    ],
+    "barreFret": 11,
+    "barreFromString": 1,
+    "barreToString": 5,
+    "notes": [
+     null,
+     "G#",
+     "Db",
+     "G#",
+     "C",
+     "Db"
+    ],
+    "intervals": [
+     "3",
+     "5",
+     "1"
+    ]
+   }
+  ],
+  "notes": [
+   "C",
+   "Db",
+   "G#"
+  ]
+ },
+ {
+  "id": "aflatm",
+  "name": "Abm",
+  "root": "Ab",
+  "quality": "min",
+  "suffix": "m",
+  "category": "Minor",
+  "difficulty": 3,
+  "tip": "Minor chords want a soft, round fingertip curve. Check the middle string last - it mutes first when fingers slouch.",
+  "voicings": [
+   {
+    "label": "E-shape barre fret 4",
+    "frets": [
+     4,
+     6,
+     6,
+     4,
+     4,
+     4
+    ],
+    "fingers": [
+     1,
+     2,
+     3,
+     1,
+     1,
+     1
+    ],
+    "barreFret": 4,
+    "barreFromString": 0,
+    "barreToString": 5,
+    "notes": [
+     "G#",
+     "Db",
+     "G#",
+     "B",
+     "Db",
+     "G#"
+    ],
+    "intervals": [
+     "5",
+     "1",
+     "b3"
+    ]
+   },
+   {
+    "label": "A-shape fret 11",
+    "frets": [
+     -1,
+     11,
+     13,
+     13,
+     12,
+     11
+    ],
+    "fingers": [
+     0,
+     1,
+     3,
+     4,
+     2,
+     1
+    ],
+    "barreFret": 11,
+    "barreFromString": 1,
+    "barreToString": 5,
+    "notes": [
+     null,
+     "G#",
+     "Db",
+     "G#",
+     "B",
+     "Db"
+    ],
+    "intervals": [
+     "5",
+     "1",
+     "b3"
+    ]
+   }
+  ],
+  "notes": [
+   "B",
+   "Db",
+   "G#"
+  ]
+ },
+ {
+  "id": "aflat7",
+  "name": "Ab7",
+  "root": "Ab",
+  "quality": "7",
+  "suffix": "7",
+  "category": "Dominant 7th",
+  "difficulty": 3,
+  "tip": "The flat 7 gives the bluesy pull. Keep the 3rd finger light so the high strings keep ringing.",
+  "voicings": [
+   {
+    "label": "E-shape barre fret 4",
+    "frets": [
+     4,
+     6,
+     4,
+     5,
+     4,
+     4
+    ],
+    "fingers": [
+     1,
+     3,
+     1,
+     2,
+     1,
+     1
+    ],
+    "barreFret": 4,
+    "barreFromString": 0,
+    "barreToString": 5,
+    "notes": [
+     "G#",
+     "Db",
+     "F#",
+     "C",
+     "Db",
+     "G#"
+    ],
+    "intervals": [
+     "3",
+     "5",
+     "b7",
+     "1"
+    ]
+   },
+   {
+    "label": "A-shape fret 11",
+    "frets": [
+     -1,
+     11,
+     13,
+     11,
+     13,
+     11
+    ],
+    "fingers": [
+     0,
+     1,
+     2,
+     1,
+     3,
+     1
+    ],
+    "barreFret": 11,
+    "barreFromString": 1,
+    "barreToString": 5,
+    "notes": [
+     null,
+     "G#",
+     "Db",
+     "F#",
+     "C",
+     "Db"
+    ],
+    "intervals": [
+     "3",
+     "5",
+     "b7",
+     "1"
+    ]
+   }
+  ],
+  "notes": [
+   "C",
+   "Db",
+   "F#",
+   "G#"
+  ]
+ },
+ {
+  "id": "aflatmaj7",
+  "name": "Abmaj7",
+  "root": "Ab",
+  "quality": "maj7",
+  "suffix": "maj7",
+  "category": "Major 7th",
+  "difficulty": 4,
+  "tip": "Maj7 is a colour chord: let the top strings ring and keep pressure feather-light.",
+  "voicings": [
+   {
+    "label": "E-shape barre fret 4",
+    "frets": [
+     4,
+     6,
+     5,
+     5,
+     4,
+     4
+    ],
+    "fingers": [
+     1,
+     4,
+     2,
+     3,
+     1,
+     1
+    ],
+    "barreFret": 4,
+    "barreFromString": 0,
+    "barreToString": 5,
+    "notes": [
+     "G#",
+     "Db",
+     "G",
+     "C",
+     "Db",
+     "G#"
+    ],
+    "intervals": [
+     "3",
+     "5",
+     "7",
+     "1"
+    ]
+   },
+   {
+    "label": "A-shape fret 11",
+    "frets": [
+     -1,
+     11,
+     13,
+     12,
+     13,
+     11
+    ],
+    "fingers": [
+     0,
+     1,
+     3,
+     2,
+     4,
+     1
+    ],
+    "barreFret": 11,
+    "barreFromString": 1,
+    "barreToString": 5,
+    "notes": [
+     null,
+     "G#",
+     "Db",
+     "G",
+     "C",
+     "Db"
+    ],
+    "intervals": [
+     "3",
+     "5",
+     "7",
+     "1"
+    ]
+   }
+  ],
+  "notes": [
+   "C",
+   "Db",
+   "G",
+   "G#"
+  ]
+ },
+ {
+  "id": "aflatm7",
+  "name": "Abm7",
+  "root": "Ab",
+  "quality": "m7",
+  "suffix": "m7",
+  "category": "Minor 7th",
+  "difficulty": 3,
+  "tip": "Two-finger m7 shapes reward a relaxed wrist. Anchor the root finger and only add the colour finger.",
+  "voicings": [
+   {
+    "label": "E-shape barre fret 4",
+    "frets": [
+     4,
+     6,
+     4,
+     4,
+     4,
+     4
+    ],
+    "fingers": [
+     1,
+     2,
+     1,
+     1,
+     1,
+     1
+    ],
+    "barreFret": 4,
+    "barreFromString": 0,
+    "barreToString": 5,
+    "notes": [
+     "G#",
+     "Db",
+     "F#",
+     "B",
+     "Db",
+     "G#"
+    ],
+    "intervals": [
+     "5",
+     "b7",
+     "1",
+     "b3"
+    ]
+   },
+   {
+    "label": "A-shape fret 11",
+    "frets": [
+     -1,
+     11,
+     13,
+     11,
+     12,
+     11
+    ],
+    "fingers": [
+     0,
+     1,
+     3,
+     1,
+     2,
+     1
+    ],
+    "barreFret": 11,
+    "barreFromString": 1,
+    "barreToString": 5,
+    "notes": [
+     null,
+     "G#",
+     "Db",
+     "F#",
+     "B",
+     "Db"
+    ],
+    "intervals": [
+     "5",
+     "b7",
+     "1",
+     "b3"
+    ]
+   }
+  ],
+  "notes": [
+   "B",
+   "Db",
+   "F#",
+   "G#"
+  ]
+ },
+ {
+  "id": "aflatsus2",
+  "name": "Absus2",
+  "root": "Ab",
+  "quality": "sus2",
+  "suffix": "sus2",
+  "category": "Sus2",
+  "difficulty": 3,
+  "tip": "Sus2 opens the 3rd up. Roll the finger slightly toward the nut for a cleaner 9th.",
+  "voicings": [
+   {
+    "label": "A-shape fret 11",
+    "frets": [
+     -1,
+     11,
+     13,
+     13,
+     11,
+     11
+    ],
+    "fingers": [
+     0,
+     1,
+     2,
+     3,
+     1,
+     1
+    ],
+    "barreFret": 11,
+    "barreFromString": 1,
+    "barreToString": 5,
+    "notes": [
+     null,
+     "G#",
+     "Db",
+     "G#",
+     "A#",
+     "Db"
+    ],
+    "intervals": [
+     "5",
+     "1",
+     "9"
+    ]
+   }
+  ],
+  "notes": [
+   "A#",
+   "Db",
+   "G#"
+  ]
+ },
+ {
+  "id": "aflatsus4",
+  "name": "Absus4",
+  "root": "Ab",
+  "quality": "sus4",
+  "suffix": "sus4",
+  "category": "Sus4",
+  "difficulty": 3,
+  "tip": "Sus4 leans on the 4th; resolve it by dropping to the 3rd without lifting the other fingers.",
+  "voicings": [
+   {
+    "label": "E-shape barre fret 4",
+    "frets": [
+     4,
+     6,
+     6,
+     6,
+     4,
+     4
+    ],
+    "fingers": [
+     1,
+     2,
+     3,
+     4,
+     1,
+     1
+    ],
+    "barreFret": 4,
+    "barreFromString": 0,
+    "barreToString": 5,
+    "notes": [
+     "G#",
+     "Db",
+     "G#",
+     "C#",
+     "Db",
+     "G#"
+    ],
+    "intervals": [
+     "4",
+     "5",
+     "1"
+    ]
+   },
+   {
+    "label": "A-shape fret 11",
+    "frets": [
+     -1,
+     11,
+     13,
+     13,
+     14,
+     11
+    ],
+    "fingers": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     1
+    ],
+    "barreFret": 11,
+    "barreFromString": 1,
+    "barreToString": 5,
+    "notes": [
+     null,
+     "G#",
+     "Db",
+     "G#",
+     "C#",
+     "Db"
+    ],
+    "intervals": [
+     "4",
+     "5",
+     "1"
+    ]
+   }
+  ],
+  "notes": [
+   "C#",
+   "Db",
+   "G#"
+  ]
+ },
+ {
+  "id": "aflatadd9",
+  "name": "Abadd9",
+  "root": "Ab",
+  "quality": "add9",
+  "suffix": "add9",
+  "category": "Add9",
+  "difficulty": 4,
+  "tip": "Add9 needs three ringing voices. Pluck each string once slowly, then strum.",
+  "voicings": [
+   {
+    "label": "E-shape barre fret 4",
+    "frets": [
+     4,
+     6,
+     8,
+     5,
+     4,
+     4
+    ],
+    "fingers": [
+     1,
+     3,
+     4,
+     2,
+     1,
+     1
+    ],
+    "barreFret": 4,
+    "barreFromString": 0,
+    "barreToString": 5,
+    "notes": [
+     "G#",
+     "Db",
+     "A#",
+     "C",
+     "Db",
+     "G#"
+    ],
+    "intervals": [
+     "3",
+     "5",
+     "1",
+     "9"
+    ]
+   },
+   {
+    "label": "A-shape fret 11",
+    "frets": [
+     -1,
+     11,
+     13,
+     15,
+     13,
+     11
+    ],
+    "fingers": [
+     0,
+     1,
+     2,
+     4,
+     3,
+     1
+    ],
+    "barreFret": 11,
+    "barreFromString": 1,
+    "barreToString": 5,
+    "notes": [
+     null,
+     "G#",
+     "Db",
+     "A#",
+     "C",
+     "Db"
+    ],
+    "intervals": [
+     "3",
+     "5",
+     "1",
+     "9"
+    ]
+   }
+  ],
+  "notes": [
+   "A#",
+   "C",
+   "Db",
+   "G#"
+  ]
+ },
+ {
+  "id": "aflatdim",
+  "name": "Abdim",
+  "root": "Ab",
+  "quality": "dim",
+  "suffix": "dim",
+  "category": "Diminished",
+  "difficulty": 5,
+  "tip": "Diminished shapes are symmetrical - the same grip works everywhere. Clamp evenly, all fingers share pressure.",
+  "voicings": [
+   {
+    "label": "Position voicing",
+    "frets": [
+     -1,
+     5,
+     -1,
+     4,
+     -1,
+     4
+    ],
+    "fingers": [
+     0,
+     2,
+     0,
+     1,
+     0,
+     1
+    ],
+    "barreFret": 4,
+    "barreFromString": 3,
+    "barreToString": 5,
+    "notes": [
+     null,
+     "D",
+     null,
+     "B",
+     null,
+     "G#"
+    ],
+    "intervals": [
+     "b5",
+     "1",
+     "b3"
+    ]
+   }
+  ],
+  "notes": [
+   "B",
+   "D",
+   "G#"
+  ]
+ },
+ {
+  "id": "aflataug",
+  "name": "Abaug",
+  "root": "Ab",
+  "quality": "aug",
+  "suffix": "aug",
+  "category": "Augmented",
+  "difficulty": 5,
+  "tip": "Augmented triads divide the octave in thirds. Keep the hand tall and the thumb centred.",
+  "voicings": [
+   {
+    "label": "Position voicing",
+    "frets": [
+     -1,
+     7,
+     -1,
+     5,
+     -1,
+     4
+    ],
+    "fingers": [
+     0,
+     3,
+     0,
+     2,
+     0,
+     1
+    ],
+    "barreFret": 4,
+    "barreFromString": 5,
+    "barreToString": 5,
+    "notes": [
+     null,
+     "E",
+     null,
+     "C",
+     null,
+     "G#"
+    ],
+    "intervals": [
+     "3",
+     "#5",
+     "1"
+    ]
+   }
+  ],
+  "notes": [
+   "C",
+   "E",
+   "G#"
+  ]
+ },
+ {
+  "id": "aflatm7flat5",
+  "name": "Abm7b5",
+  "root": "Ab",
+  "quality": "m7b5",
+  "suffix": "m7b5",
+  "category": "Half-Diminished",
+  "difficulty": 5,
+  "tip": "m7b5 is the ii chord of minor keys. Roll the index slightly so the flat fifth speaks clearly.",
+  "voicings": [
+   {
+    "label": "Position voicing",
+    "frets": [
+     -1,
+     5,
+     -1,
+     4,
+     7,
+     4
+    ],
+    "fingers": [
+     0,
+     2,
+     0,
+     1,
+     3,
+     1
+    ],
+    "barreFret": 4,
+    "barreFromString": 3,
+    "barreToString": 5,
+    "notes": [
+     null,
+     "D",
+     null,
+     "B",
+     "F#",
+     "G#"
+    ],
+    "intervals": [
+     "b5",
+     "b7",
+     "1",
+     "b3"
+    ]
+   }
+  ],
+  "notes": [
+   "B",
+   "D",
+   "F#",
+   "G#"
+  ]
+ },
+ {
+  "id": "a",
+  "name": "A",
+  "root": "A",
+  "quality": "maj",
+  "suffix": "",
+  "category": "Major",
+  "difficulty": 1,
+  "tip": "Ring the full chord. Lift each finger only enough to clear the string, and keep fingertips arched so nothing buzzes.",
+  "voicings": [
+   {
+    "label": "Open position",
+    "frets": [
+     -1,
+     0,
+     2,
+     2,
+     2,
+     0
+    ],
+    "fingers": [
+     0,
+     0,
+     1,
+     2,
+     3,
+     0
+    ],
+    "barreFret": 0,
+    "barreFromString": -1,
+    "barreToString": -1,
+    "notes": [
+     null,
+     "A",
+     "E",
+     "A",
+     "C#",
+     "E"
+    ],
+    "intervals": [
+     "3",
+     "5",
+     "1"
+    ]
+   },
+   {
+    "label": "E-shape barre fret 5",
+    "frets": [
+     5,
+     7,
+     7,
+     6,
+     5,
+     5
+    ],
+    "fingers": [
+     1,
+     3,
+     4,
+     2,
+     1,
+     1
+    ],
+    "barreFret": 5,
+    "barreFromString": 0,
+    "barreToString": 5,
+    "notes": [
+     "A",
+     "E",
+     "A",
+     "C#",
+     "E",
+     "A"
+    ],
+    "intervals": [
+     "3",
+     "5",
+     "1"
+    ]
+   }
+  ],
+  "notes": [
+   "A",
+   "C#",
+   "E"
+  ]
+ },
+ {
+  "id": "am",
+  "name": "Am",
+  "root": "A",
+  "quality": "min",
+  "suffix": "m",
+  "category": "Minor",
+  "difficulty": 2,
+  "tip": "Minor chords want a soft, round fingertip curve. Check the middle string last - it mutes first when fingers slouch.",
+  "voicings": [
+   {
+    "label": "Open position",
+    "frets": [
+     -1,
+     0,
+     2,
+     2,
+     1,
+     0
+    ],
+    "fingers": [
+     0,
+     0,
+     1,
+     2,
+     3,
+     0
+    ],
+    "barreFret": 0,
+    "barreFromString": -1,
+    "barreToString": -1,
+    "notes": [
+     null,
+     "A",
+     "E",
+     "A",
+     "C",
+     "E"
+    ],
+    "intervals": [
+     "b3",
+     "5",
+     "1"
+    ]
+   },
+   {
+    "label": "E-shape barre fret 5",
+    "frets": [
+     5,
+     7,
+     7,
+     5,
+     5,
+     5
+    ],
+    "fingers": [
+     1,
+     2,
+     3,
+     1,
+     1,
+     1
+    ],
+    "barreFret": 5,
+    "barreFromString": 0,
+    "barreToString": 5,
+    "notes": [
+     "A",
+     "E",
+     "A",
+     "C",
+     "E",
+     "A"
+    ],
+    "intervals": [
+     "b3",
+     "5",
+     "1"
+    ]
+   }
+  ],
+  "notes": [
+   "A",
+   "C",
+   "E"
+  ]
+ },
+ {
+  "id": "a7",
+  "name": "A7",
+  "root": "A",
+  "quality": "7",
+  "suffix": "7",
+  "category": "Dominant 7th",
+  "difficulty": 2,
+  "tip": "The flat 7 gives the bluesy pull. Keep the 3rd finger light so the high strings keep ringing.",
+  "voicings": [
+   {
+    "label": "Open position",
+    "frets": [
+     -1,
+     0,
+     2,
+     0,
+     2,
+     0
+    ],
+    "fingers": [
+     0,
+     0,
+     1,
+     0,
+     3,
+     0
+    ],
+    "barreFret": 0,
+    "barreFromString": -1,
+    "barreToString": -1,
+    "notes": [
+     null,
+     "A",
+     "E",
+     "G",
+     "C#",
+     "E"
+    ],
+    "intervals": [
+     "3",
+     "5",
+     "b7",
+     "1"
+    ]
+   },
+   {
+    "label": "E-shape barre fret 5",
+    "frets": [
+     5,
+     7,
+     5,
+     6,
+     5,
+     5
+    ],
+    "fingers": [
+     1,
+     3,
+     1,
+     2,
+     1,
+     1
+    ],
+    "barreFret": 5,
+    "barreFromString": 0,
+    "barreToString": 5,
+    "notes": [
+     "A",
+     "E",
+     "G",
+     "C#",
+     "E",
+     "A"
+    ],
+    "intervals": [
+     "3",
+     "5",
+     "b7",
+     "1"
+    ]
+   }
+  ],
+  "notes": [
+   "A",
+   "C#",
+   "E",
+   "G"
+  ]
+ },
+ {
+  "id": "amaj7",
+  "name": "Amaj7",
+  "root": "A",
+  "quality": "maj7",
+  "suffix": "maj7",
+  "category": "Major 7th",
+  "difficulty": 4,
+  "tip": "Maj7 is a colour chord: let the top strings ring and keep pressure feather-light.",
+  "voicings": [
+   {
+    "label": "E-shape barre fret 5",
+    "frets": [
+     5,
+     7,
+     6,
+     6,
+     5,
+     5
+    ],
+    "fingers": [
+     1,
+     4,
+     2,
+     3,
+     1,
+     1
+    ],
+    "barreFret": 5,
+    "barreFromString": 0,
+    "barreToString": 5,
+    "notes": [
+     "A",
+     "E",
+     "G#",
+     "C#",
+     "E",
+     "A"
+    ],
+    "intervals": [
+     "3",
+     "5",
+     "7",
+     "1"
+    ]
+   },
+   {
+    "label": "A-shape open-near",
+    "frets": [
+     -1,
+     0,
+     2,
+     1,
+     2,
+     0
+    ],
+    "fingers": [
+     0,
+     0,
+     3,
+     2,
+     4,
+     0
+    ],
+    "barreFret": 0,
+    "barreFromString": -1,
+    "barreToString": -1,
+    "notes": [
+     null,
+     "A",
+     "E",
+     "G#",
+     "C#",
+     "E"
+    ],
+    "intervals": [
+     "3",
+     "5",
+     "7",
+     "1"
+    ]
+   }
+  ],
+  "notes": [
+   "A",
+   "C#",
+   "E",
+   "G#"
+  ]
+ },
+ {
+  "id": "am7",
+  "name": "Am7",
+  "root": "A",
+  "quality": "m7",
+  "suffix": "m7",
+  "category": "Minor 7th",
+  "difficulty": 2,
+  "tip": "Two-finger m7 shapes reward a relaxed wrist. Anchor the root finger and only add the colour finger.",
+  "voicings": [
+   {
+    "label": "Open position",
+    "frets": [
+     -1,
+     0,
+     2,
+     0,
+     1,
+     0
+    ],
+    "fingers": [
+     0,
+     0,
+     2,
+     0,
+     1,
+     0
+    ],
+    "barreFret": 0,
+    "barreFromString": -1,
+    "barreToString": -1,
+    "notes": [
+     null,
+     "A",
+     "E",
+     "G",
+     "C",
+     "E"
+    ],
+    "intervals": [
+     "b3",
+     "5",
+     "b7",
+     "1"
+    ]
+   },
+   {
+    "label": "E-shape barre fret 5",
+    "frets": [
+     5,
+     7,
+     5,
+     5,
+     5,
+     5
+    ],
+    "fingers": [
+     1,
+     2,
+     1,
+     1,
+     1,
+     1
+    ],
+    "barreFret": 5,
+    "barreFromString": 0,
+    "barreToString": 5,
+    "notes": [
+     "A",
+     "E",
+     "G",
+     "C",
+     "E",
+     "A"
+    ],
+    "intervals": [
+     "b3",
+     "5",
+     "b7",
+     "1"
+    ]
+   }
+  ],
+  "notes": [
+   "A",
+   "C",
+   "E",
+   "G"
+  ]
+ },
+ {
+  "id": "asus2",
+  "name": "Asus2",
+  "root": "A",
+  "quality": "sus2",
+  "suffix": "sus2",
+  "category": "Sus2",
+  "difficulty": 2,
+  "tip": "Sus2 opens the 3rd up. Roll the finger slightly toward the nut for a cleaner 9th.",
+  "voicings": [
+   {
+    "label": "Open position",
+    "frets": [
+     -1,
+     0,
+     2,
+     2,
+     0,
+     0
+    ],
+    "fingers": [
+     0,
+     0,
+     1,
+     2,
+     0,
+     0
+    ],
+    "barreFret": 0,
+    "barreFromString": -1,
+    "barreToString": -1,
+    "notes": [
+     null,
+     "A",
+     "E",
+     "A",
+     "B",
+     "E"
+    ],
+    "intervals": [
+     "5",
+     "1",
+     "9"
+    ]
+   }
+  ],
+  "notes": [
+   "A",
+   "B",
+   "E"
+  ]
+ },
+ {
+  "id": "asus4",
+  "name": "Asus4",
+  "root": "A",
+  "quality": "sus4",
+  "suffix": "sus4",
+  "category": "Sus4",
+  "difficulty": 2,
+  "tip": "Sus4 leans on the 4th; resolve it by dropping to the 3rd without lifting the other fingers.",
+  "voicings": [
+   {
+    "label": "Open position",
+    "frets": [
+     -1,
+     0,
+     2,
+     2,
+     3,
+     0
+    ],
+    "fingers": [
+     0,
+     0,
+     1,
+     2,
+     3,
+     0
+    ],
+    "barreFret": 0,
+    "barreFromString": -1,
+    "barreToString": -1,
+    "notes": [
+     null,
+     "A",
+     "E",
+     "A",
+     "D",
+     "E"
+    ],
+    "intervals": [
+     "4",
+     "5",
+     "1"
+    ]
+   },
+   {
+    "label": "E-shape barre fret 5",
+    "frets": [
+     5,
+     7,
+     7,
+     7,
+     5,
+     5
+    ],
+    "fingers": [
+     1,
+     2,
+     3,
+     4,
+     1,
+     1
+    ],
+    "barreFret": 5,
+    "barreFromString": 0,
+    "barreToString": 5,
+    "notes": [
+     "A",
+     "E",
+     "A",
+     "D",
+     "E",
+     "A"
+    ],
+    "intervals": [
+     "4",
+     "5",
+     "1"
+    ]
+   }
+  ],
+  "notes": [
+   "A",
+   "D",
+   "E"
+  ]
+ },
+ {
+  "id": "aadd9",
+  "name": "Aadd9",
+  "root": "A",
+  "quality": "add9",
+  "suffix": "add9",
+  "category": "Add9",
+  "difficulty": 4,
+  "tip": "Add9 needs three ringing voices. Pluck each string once slowly, then strum.",
+  "voicings": [
+   {
+    "label": "E-shape barre fret 5",
+    "frets": [
+     5,
+     7,
+     9,
+     6,
+     5,
+     5
+    ],
+    "fingers": [
+     1,
+     3,
+     4,
+     2,
+     1,
+     1
+    ],
+    "barreFret": 5,
+    "barreFromString": 0,
+    "barreToString": 5,
+    "notes": [
+     "A",
+     "E",
+     "B",
+     "C#",
+     "E",
+     "A"
+    ],
+    "intervals": [
+     "3",
+     "5",
+     "1",
+     "9"
+    ]
+   },
+   {
+    "label": "A-shape open-near",
+    "frets": [
+     -1,
+     0,
+     2,
+     4,
+     2,
+     0
+    ],
+    "fingers": [
+     0,
+     0,
+     2,
+     4,
+     3,
+     0
+    ],
+    "barreFret": 0,
+    "barreFromString": -1,
+    "barreToString": -1,
+    "notes": [
+     null,
+     "A",
+     "E",
+     "B",
+     "C#",
+     "E"
+    ],
+    "intervals": [
+     "3",
+     "5",
+     "1",
+     "9"
+    ]
+   }
+  ],
+  "notes": [
+   "A",
+   "B",
+   "C#",
+   "E"
+  ]
+ },
+ {
+  "id": "adim",
+  "name": "Adim",
+  "root": "A",
+  "quality": "dim",
+  "suffix": "dim",
+  "category": "Diminished",
+  "difficulty": 5,
+  "tip": "Diminished shapes are symmetrical - the same grip works everywhere. Clamp evenly, all fingers share pressure.",
+  "voicings": [
+   {
+    "label": "Position voicing",
+    "frets": [
+     -1,
+     6,
+     -1,
+     5,
+     -1,
+     5
+    ],
+    "fingers": [
+     0,
+     2,
+     0,
+     1,
+     0,
+     1
+    ],
+    "barreFret": 5,
+    "barreFromString": 3,
+    "barreToString": 5,
+    "notes": [
+     null,
+     "Db",
+     null,
+     "C",
+     null,
+     "A"
+    ],
+    "intervals": [
+     "b3",
+     "b5",
+     "1"
+    ]
+   }
+  ],
+  "notes": [
+   "A",
+   "C",
+   "Db"
+  ]
+ },
+ {
+  "id": "aaug",
+  "name": "Aaug",
+  "root": "A",
+  "quality": "aug",
+  "suffix": "aug",
+  "category": "Augmented",
+  "difficulty": 5,
+  "tip": "Augmented triads divide the octave in thirds. Keep the hand tall and the thumb centred.",
+  "voicings": [
+   {
+    "label": "Position voicing",
+    "frets": [
+     -1,
+     8,
+     -1,
+     6,
+     -1,
+     5
+    ],
+    "fingers": [
+     0,
+     3,
+     0,
+     2,
+     0,
+     1
+    ],
+    "barreFret": 5,
+    "barreFromString": 5,
+    "barreToString": 5,
+    "notes": [
+     null,
+     "F",
+     null,
+     "C#",
+     null,
+     "A"
+    ],
+    "intervals": [
+     "3",
+     "#5",
+     "1"
+    ]
+   }
+  ],
+  "notes": [
+   "A",
+   "C#",
+   "F"
+  ]
+ },
+ {
+  "id": "am7flat5",
+  "name": "Am7b5",
+  "root": "A",
+  "quality": "m7b5",
+  "suffix": "m7b5",
+  "category": "Half-Diminished",
+  "difficulty": 5,
+  "tip": "m7b5 is the ii chord of minor keys. Roll the index slightly so the flat fifth speaks clearly.",
+  "voicings": [
+   {
+    "label": "Position voicing",
+    "frets": [
+     -1,
+     6,
+     -1,
+     5,
+     8,
+     5
+    ],
+    "fingers": [
+     0,
+     2,
+     0,
+     1,
+     3,
+     1
+    ],
+    "barreFret": 5,
+    "barreFromString": 3,
+    "barreToString": 5,
+    "notes": [
+     null,
+     "Db",
+     null,
+     "C",
+     "G",
+     "A"
+    ],
+    "intervals": [
+     "b3",
+     "b5",
+     "b7",
+     "1"
+    ]
+   }
+  ],
+  "notes": [
+   "A",
+   "C",
+   "Db",
+   "G"
+  ]
+ },
+ {
+  "id": "flatflat",
+  "name": "Bb",
+  "root": "Bb",
+  "quality": "maj",
+  "suffix": "",
+  "category": "Major",
+  "difficulty": 2,
+  "tip": "Ring the full chord. Lift each finger only enough to clear the string, and keep fingertips arched so nothing buzzes.",
+  "voicings": [
+   {
+    "label": "E-shape barre fret 6",
+    "frets": [
+     6,
+     8,
+     8,
+     7,
+     6,
+     6
+    ],
+    "fingers": [
+     1,
+     3,
+     4,
+     2,
+     1,
+     1
+    ],
+    "barreFret": 6,
+    "barreFromString": 0,
+    "barreToString": 5,
+    "notes": [
+     "A#",
+     "F",
+     "A#",
+     "D",
+     "F",
+     "A#"
+    ],
+    "intervals": [
+     "3",
+     "5",
+     "1"
+    ]
+   },
+   {
+    "label": "A-shape fret 1",
+    "frets": [
+     -1,
+     1,
+     3,
+     3,
+     3,
+     1
+    ],
+    "fingers": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     1
+    ],
+    "barreFret": 1,
+    "barreFromString": 1,
+    "barreToString": 5,
+    "notes": [
+     null,
+     "A#",
+     "F",
+     "A#",
+     "D",
+     "F"
+    ],
+    "intervals": [
+     "3",
+     "5",
+     "1"
+    ]
+   }
+  ],
+  "notes": [
+   "A#",
+   "D",
+   "F"
+  ]
+ },
+ {
+  "id": "flatflatm",
+  "name": "Bbm",
+  "root": "Bb",
+  "quality": "min",
+  "suffix": "m",
+  "category": "Minor",
+  "difficulty": 3,
+  "tip": "Minor chords want a soft, round fingertip curve. Check the middle string last - it mutes first when fingers slouch.",
+  "voicings": [
+   {
+    "label": "E-shape barre fret 6",
+    "frets": [
+     6,
+     8,
+     8,
+     6,
+     6,
+     6
+    ],
+    "fingers": [
+     1,
+     2,
+     3,
+     1,
+     1,
+     1
+    ],
+    "barreFret": 6,
+    "barreFromString": 0,
+    "barreToString": 5,
+    "notes": [
+     "A#",
+     "F",
+     "A#",
+     "C#",
+     "F",
+     "A#"
+    ],
+    "intervals": [
+     "b3",
+     "5",
+     "1"
+    ]
+   },
+   {
+    "label": "A-shape fret 1",
+    "frets": [
+     -1,
+     1,
+     3,
+     3,
+     2,
+     1
+    ],
+    "fingers": [
+     0,
+     1,
+     3,
+     4,
+     2,
+     1
+    ],
+    "barreFret": 1,
+    "barreFromString": 1,
+    "barreToString": 5,
+    "notes": [
+     null,
+     "A#",
+     "F",
+     "A#",
+     "C#",
+     "F"
+    ],
+    "intervals": [
+     "b3",
+     "5",
+     "1"
+    ]
+   }
+  ],
+  "notes": [
+   "A#",
+   "C#",
+   "F"
+  ]
+ },
+ {
+  "id": "flatflat7",
+  "name": "Bb7",
+  "root": "Bb",
+  "quality": "7",
+  "suffix": "7",
+  "category": "Dominant 7th",
+  "difficulty": 3,
+  "tip": "The flat 7 gives the bluesy pull. Keep the 3rd finger light so the high strings keep ringing.",
+  "voicings": [
+   {
+    "label": "E-shape barre fret 6",
+    "frets": [
+     6,
+     8,
+     6,
+     7,
+     6,
+     6
+    ],
+    "fingers": [
+     1,
+     3,
+     1,
+     2,
+     1,
+     1
+    ],
+    "barreFret": 6,
+    "barreFromString": 0,
+    "barreToString": 5,
+    "notes": [
+     "A#",
+     "F",
+     "G#",
+     "D",
+     "F",
+     "A#"
+    ],
+    "intervals": [
+     "3",
+     "5",
+     "b7",
+     "1"
+    ]
+   },
+   {
+    "label": "A-shape fret 1",
+    "frets": [
+     -1,
+     1,
+     3,
+     1,
+     3,
+     1
+    ],
+    "fingers": [
+     0,
+     1,
+     2,
+     1,
+     3,
+     1
+    ],
+    "barreFret": 1,
+    "barreFromString": 1,
+    "barreToString": 5,
+    "notes": [
+     null,
+     "A#",
+     "F",
+     "G#",
+     "D",
+     "F"
+    ],
+    "intervals": [
+     "3",
+     "5",
+     "b7",
+     "1"
+    ]
+   }
+  ],
+  "notes": [
+   "A#",
+   "D",
+   "F",
+   "G#"
+  ]
+ },
+ {
+  "id": "flatflatmaj7",
+  "name": "Bbmaj7",
+  "root": "Bb",
+  "quality": "maj7",
+  "suffix": "maj7",
+  "category": "Major 7th",
+  "difficulty": 4,
+  "tip": "Maj7 is a colour chord: let the top strings ring and keep pressure feather-light.",
+  "voicings": [
+   {
+    "label": "E-shape barre fret 6",
+    "frets": [
+     6,
+     8,
+     7,
+     7,
+     6,
+     6
+    ],
+    "fingers": [
+     1,
+     4,
+     2,
+     3,
+     1,
+     1
+    ],
+    "barreFret": 6,
+    "barreFromString": 0,
+    "barreToString": 5,
+    "notes": [
+     "A#",
+     "F",
+     "A",
+     "D",
+     "F",
+     "A#"
+    ],
+    "intervals": [
+     "3",
+     "5",
+     "7",
+     "1"
+    ]
+   },
+   {
+    "label": "A-shape fret 1",
+    "frets": [
+     -1,
+     1,
+     3,
+     2,
+     3,
+     1
+    ],
+    "fingers": [
+     0,
+     1,
+     3,
+     2,
+     4,
+     1
+    ],
+    "barreFret": 1,
+    "barreFromString": 1,
+    "barreToString": 5,
+    "notes": [
+     null,
+     "A#",
+     "F",
+     "A",
+     "D",
+     "F"
+    ],
+    "intervals": [
+     "3",
+     "5",
+     "7",
+     "1"
+    ]
+   }
+  ],
+  "notes": [
+   "A",
+   "A#",
+   "D",
+   "F"
+  ]
+ },
+ {
+  "id": "flatflatm7",
+  "name": "Bbm7",
+  "root": "Bb",
+  "quality": "m7",
+  "suffix": "m7",
+  "category": "Minor 7th",
+  "difficulty": 3,
+  "tip": "Two-finger m7 shapes reward a relaxed wrist. Anchor the root finger and only add the colour finger.",
+  "voicings": [
+   {
+    "label": "E-shape barre fret 6",
+    "frets": [
+     6,
+     8,
+     6,
+     6,
+     6,
+     6
+    ],
+    "fingers": [
+     1,
+     2,
+     1,
+     1,
+     1,
+     1
+    ],
+    "barreFret": 6,
+    "barreFromString": 0,
+    "barreToString": 5,
+    "notes": [
+     "A#",
+     "F",
+     "G#",
+     "C#",
+     "F",
+     "A#"
+    ],
+    "intervals": [
+     "b3",
+     "5",
+     "b7",
+     "1"
+    ]
+   },
+   {
+    "label": "A-shape fret 1",
+    "frets": [
+     -1,
+     1,
+     3,
+     1,
+     2,
+     1
+    ],
+    "fingers": [
+     0,
+     1,
+     3,
+     1,
+     2,
+     1
+    ],
+    "barreFret": 1,
+    "barreFromString": 1,
+    "barreToString": 5,
+    "notes": [
+     null,
+     "A#",
+     "F",
+     "G#",
+     "C#",
+     "F"
+    ],
+    "intervals": [
+     "b3",
+     "5",
+     "b7",
+     "1"
+    ]
+   }
+  ],
+  "notes": [
+   "A#",
+   "C#",
+   "F",
+   "G#"
+  ]
+ },
+ {
+  "id": "flatflatsus2",
+  "name": "Bbsus2",
+  "root": "Bb",
+  "quality": "sus2",
+  "suffix": "sus2",
+  "category": "Sus2",
+  "difficulty": 2,
+  "tip": "Sus2 opens the 3rd up. Roll the finger slightly toward the nut for a cleaner 9th.",
+  "voicings": [
+   {
+    "label": "A-shape fret 1",
+    "frets": [
+     -1,
+     1,
+     3,
+     3,
+     1,
+     1
+    ],
+    "fingers": [
+     0,
+     1,
+     2,
+     3,
+     1,
+     1
+    ],
+    "barreFret": 1,
+    "barreFromString": 1,
+    "barreToString": 5,
+    "notes": [
+     null,
+     "A#",
+     "F",
+     "A#",
+     "C",
+     "F"
+    ],
+    "intervals": [
+     "9",
+     "5",
+     "1"
+    ]
+   }
+  ],
+  "notes": [
+   "A#",
+   "C",
+   "F"
+  ]
+ },
+ {
+  "id": "flatflatsus4",
+  "name": "Bbsus4",
+  "root": "Bb",
+  "quality": "sus4",
+  "suffix": "sus4",
+  "category": "Sus4",
+  "difficulty": 3,
+  "tip": "Sus4 leans on the 4th; resolve it by dropping to the 3rd without lifting the other fingers.",
+  "voicings": [
+   {
+    "label": "E-shape barre fret 6",
+    "frets": [
+     6,
+     8,
+     8,
+     8,
+     6,
+     6
+    ],
+    "fingers": [
+     1,
+     2,
+     3,
+     4,
+     1,
+     1
+    ],
+    "barreFret": 6,
+    "barreFromString": 0,
+    "barreToString": 5,
+    "notes": [
+     "A#",
+     "F",
+     "A#",
+     "Db",
+     "F",
+     "A#"
+    ],
+    "intervals": [
+     "4",
+     "5",
+     "1"
+    ]
+   },
+   {
+    "label": "A-shape fret 1",
+    "frets": [
+     -1,
+     1,
+     3,
+     3,
+     4,
+     1
+    ],
+    "fingers": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     1
+    ],
+    "barreFret": 1,
+    "barreFromString": 1,
+    "barreToString": 5,
+    "notes": [
+     null,
+     "A#",
+     "F",
+     "A#",
+     "Db",
+     "F"
+    ],
+    "intervals": [
+     "4",
+     "5",
+     "1"
+    ]
+   }
+  ],
+  "notes": [
+   "A#",
+   "Db",
+   "F"
+  ]
+ },
+ {
+  "id": "flatflatadd9",
+  "name": "Bbadd9",
+  "root": "Bb",
+  "quality": "add9",
+  "suffix": "add9",
+  "category": "Add9",
+  "difficulty": 4,
+  "tip": "Add9 needs three ringing voices. Pluck each string once slowly, then strum.",
+  "voicings": [
+   {
+    "label": "E-shape barre fret 6",
+    "frets": [
+     6,
+     8,
+     10,
+     7,
+     6,
+     6
+    ],
+    "fingers": [
+     1,
+     3,
+     4,
+     2,
+     1,
+     1
+    ],
+    "barreFret": 6,
+    "barreFromString": 0,
+    "barreToString": 5,
+    "notes": [
+     "A#",
+     "F",
+     "C",
+     "D",
+     "F",
+     "A#"
+    ],
+    "intervals": [
+     "9",
+     "3",
+     "5",
+     "1"
+    ]
+   },
+   {
+    "label": "A-shape fret 1",
+    "frets": [
+     -1,
+     1,
+     3,
+     5,
+     3,
+     1
+    ],
+    "fingers": [
+     0,
+     1,
+     2,
+     4,
+     3,
+     1
+    ],
+    "barreFret": 1,
+    "barreFromString": 1,
+    "barreToString": 5,
+    "notes": [
+     null,
+     "A#",
+     "F",
+     "C",
+     "D",
+     "F"
+    ],
+    "intervals": [
+     "9",
+     "3",
+     "5",
+     "1"
+    ]
+   }
+  ],
+  "notes": [
+   "A#",
+   "C",
+   "D",
+   "F"
+  ]
+ },
+ {
+  "id": "flatflatdim",
+  "name": "Bbdim",
+  "root": "Bb",
+  "quality": "dim",
+  "suffix": "dim",
+  "category": "Diminished",
+  "difficulty": 5,
+  "tip": "Diminished shapes are symmetrical - the same grip works everywhere. Clamp evenly, all fingers share pressure.",
+  "voicings": [
+   {
+    "label": "Position voicing",
+    "frets": [
+     -1,
+     7,
+     -1,
+     6,
+     -1,
+     6
+    ],
+    "fingers": [
+     0,
+     2,
+     0,
+     1,
+     0,
+     1
+    ],
+    "barreFret": 6,
+    "barreFromString": 3,
+    "barreToString": 5,
+    "notes": [
+     null,
+     "E",
+     null,
+     "C#",
+     null,
+     "A#"
+    ],
+    "intervals": [
+     "b3",
+     "b5",
+     "1"
+    ]
+   }
+  ],
+  "notes": [
+   "A#",
+   "C#",
+   "E"
+  ]
+ },
+ {
+  "id": "flatflataug",
+  "name": "Bbaug",
+  "root": "Bb",
+  "quality": "aug",
+  "suffix": "aug",
+  "category": "Augmented",
+  "difficulty": 5,
+  "tip": "Augmented triads divide the octave in thirds. Keep the hand tall and the thumb centred.",
+  "voicings": [
+   {
+    "label": "Position voicing",
+    "frets": [
+     -1,
+     9,
+     -1,
+     7,
+     -1,
+     6
+    ],
+    "fingers": [
+     0,
+     3,
+     0,
+     2,
+     0,
+     1
+    ],
+    "barreFret": 6,
+    "barreFromString": 5,
+    "barreToString": 5,
+    "notes": [
+     null,
+     "F#",
+     null,
+     "D",
+     null,
+     "A#"
+    ],
+    "intervals": [
+     "3",
+     "#5",
+     "1"
+    ]
+   }
+  ],
+  "notes": [
+   "A#",
+   "D",
+   "F#"
+  ]
+ },
+ {
+  "id": "flatflatm7flat5",
+  "name": "Bbm7b5",
+  "root": "Bb",
+  "quality": "m7b5",
+  "suffix": "m7b5",
+  "category": "Half-Diminished",
+  "difficulty": 5,
+  "tip": "m7b5 is the ii chord of minor keys. Roll the index slightly so the flat fifth speaks clearly.",
+  "voicings": [
+   {
+    "label": "Position voicing",
+    "frets": [
+     -1,
+     7,
+     -1,
+     6,
+     9,
+     6
+    ],
+    "fingers": [
+     0,
+     2,
+     0,
+     1,
+     3,
+     1
+    ],
+    "barreFret": 6,
+    "barreFromString": 3,
+    "barreToString": 5,
+    "notes": [
+     null,
+     "E",
+     null,
+     "C#",
+     "G#",
+     "A#"
+    ],
+    "intervals": [
+     "b3",
+     "b5",
+     "b7",
+     "1"
+    ]
+   }
+  ],
+  "notes": [
+   "A#",
+   "C#",
+   "E",
+   "G#"
+  ]
+ },
+ {
+  "id": "flat",
+  "name": "B",
+  "root": "B",
+  "quality": "maj",
+  "suffix": "",
+  "category": "Major",
+  "difficulty": 2,
+  "tip": "Ring the full chord. Lift each finger only enough to clear the string, and keep fingertips arched so nothing buzzes.",
+  "voicings": [
+   {
+    "label": "E-shape barre fret 7",
+    "frets": [
+     7,
+     9,
+     9,
+     8,
+     7,
+     7
+    ],
+    "fingers": [
+     1,
+     3,
+     4,
+     2,
+     1,
+     1
+    ],
+    "barreFret": 7,
+    "barreFromString": 0,
+    "barreToString": 5,
+    "notes": [
+     "B",
+     "F#",
+     "B",
+     "Db",
+     "F#",
+     "B"
+    ],
+    "intervals": [
+     "3",
+     "5",
+     "1"
+    ]
+   },
+   {
+    "label": "A-shape fret 2",
+    "frets": [
+     -1,
+     2,
+     4,
+     4,
+     4,
+     2
+    ],
+    "fingers": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     1
+    ],
+    "barreFret": 2,
+    "barreFromString": 1,
+    "barreToString": 5,
+    "notes": [
+     null,
+     "B",
+     "F#",
+     "B",
+     "Db",
+     "F#"
+    ],
+    "intervals": [
+     "3",
+     "5",
+     "1"
+    ]
+   }
+  ],
+  "notes": [
+   "B",
+   "Db",
+   "F#"
+  ]
+ },
+ {
+  "id": "flatm",
+  "name": "Bm",
+  "root": "B",
+  "quality": "min",
+  "suffix": "m",
+  "category": "Minor",
+  "difficulty": 2,
+  "tip": "Minor chords want a soft, round fingertip curve. Check the middle string last - it mutes first when fingers slouch.",
+  "voicings": [
+   {
+    "label": "Open position",
+    "frets": [
+     -1,
+     2,
+     4,
+     4,
+     3,
+     2
+    ],
+    "fingers": [
+     0,
+     1,
+     3,
+     4,
+     2,
+     1
+    ],
+    "barreFret": 0,
+    "barreFromString": -1,
+    "barreToString": -1,
+    "notes": [
+     null,
+     "B",
+     "F#",
+     "B",
+     "D",
+     "F#"
+    ],
+    "intervals": [
+     "b3",
+     "5",
+     "1"
+    ]
+   },
+   {
+    "label": "E-shape barre fret 7",
+    "frets": [
+     7,
+     9,
+     9,
+     7,
+     7,
+     7
+    ],
+    "fingers": [
+     1,
+     2,
+     3,
+     1,
+     1,
+     1
+    ],
+    "barreFret": 7,
+    "barreFromString": 0,
+    "barreToString": 5,
+    "notes": [
+     "B",
+     "F#",
+     "B",
+     "D",
+     "F#",
+     "B"
+    ],
+    "intervals": [
+     "b3",
+     "5",
+     "1"
+    ]
+   }
+  ],
+  "notes": [
+   "B",
+   "D",
+   "F#"
+  ]
+ },
+ {
+  "id": "flat7",
+  "name": "B7",
+  "root": "B",
+  "quality": "7",
+  "suffix": "7",
+  "category": "Dominant 7th",
+  "difficulty": 3,
+  "tip": "The flat 7 gives the bluesy pull. Keep the 3rd finger light so the high strings keep ringing.",
+  "voicings": [
+   {
+    "label": "E-shape barre fret 7",
+    "frets": [
+     7,
+     9,
+     7,
+     8,
+     7,
+     7
+    ],
+    "fingers": [
+     1,
+     3,
+     1,
+     2,
+     1,
+     1
+    ],
+    "barreFret": 7,
+    "barreFromString": 0,
+    "barreToString": 5,
+    "notes": [
+     "B",
+     "F#",
+     "A",
+     "Db",
+     "F#",
+     "B"
+    ],
+    "intervals": [
+     "3",
+     "5",
+     "b7",
+     "1"
+    ]
+   },
+   {
+    "label": "A-shape fret 2",
+    "frets": [
+     -1,
+     2,
+     4,
+     2,
+     4,
+     2
+    ],
+    "fingers": [
+     0,
+     1,
+     2,
+     1,
+     3,
+     1
+    ],
+    "barreFret": 2,
+    "barreFromString": 1,
+    "barreToString": 5,
+    "notes": [
+     null,
+     "B",
+     "F#",
+     "A",
+     "Db",
+     "F#"
+    ],
+    "intervals": [
+     "3",
+     "5",
+     "b7",
+     "1"
+    ]
+   }
+  ],
+  "notes": [
+   "A",
+   "B",
+   "Db",
+   "F#"
+  ]
+ },
+ {
+  "id": "flatmaj7",
+  "name": "Bmaj7",
+  "root": "B",
+  "quality": "maj7",
+  "suffix": "maj7",
+  "category": "Major 7th",
+  "difficulty": 4,
+  "tip": "Maj7 is a colour chord: let the top strings ring and keep pressure feather-light.",
+  "voicings": [
+   {
+    "label": "E-shape barre fret 7",
+    "frets": [
+     7,
+     9,
+     8,
+     8,
+     7,
+     7
+    ],
+    "fingers": [
+     1,
+     4,
+     2,
+     3,
+     1,
+     1
+    ],
+    "barreFret": 7,
+    "barreFromString": 0,
+    "barreToString": 5,
+    "notes": [
+     "B",
+     "F#",
+     "A#",
+     "Db",
+     "F#",
+     "B"
+    ],
+    "intervals": [
+     "3",
+     "5",
+     "7",
+     "1"
+    ]
+   },
+   {
+    "label": "A-shape fret 2",
+    "frets": [
+     -1,
+     2,
+     4,
+     3,
+     4,
+     2
+    ],
+    "fingers": [
+     0,
+     1,
+     3,
+     2,
+     4,
+     1
+    ],
+    "barreFret": 2,
+    "barreFromString": 1,
+    "barreToString": 5,
+    "notes": [
+     null,
+     "B",
+     "F#",
+     "A#",
+     "Db",
+     "F#"
+    ],
+    "intervals": [
+     "3",
+     "5",
+     "7",
+     "1"
+    ]
+   }
+  ],
+  "notes": [
+   "A#",
+   "B",
+   "Db",
+   "F#"
+  ]
+ },
+ {
+  "id": "flatm7",
+  "name": "Bm7",
+  "root": "B",
+  "quality": "m7",
+  "suffix": "m7",
+  "category": "Minor 7th",
+  "difficulty": 3,
+  "tip": "Two-finger m7 shapes reward a relaxed wrist. Anchor the root finger and only add the colour finger.",
+  "voicings": [
+   {
+    "label": "E-shape barre fret 7",
+    "frets": [
+     7,
+     9,
+     7,
+     7,
+     7,
+     7
+    ],
+    "fingers": [
+     1,
+     2,
+     1,
+     1,
+     1,
+     1
+    ],
+    "barreFret": 7,
+    "barreFromString": 0,
+    "barreToString": 5,
+    "notes": [
+     "B",
+     "F#",
+     "A",
+     "D",
+     "F#",
+     "B"
+    ],
+    "intervals": [
+     "b3",
+     "5",
+     "b7",
+     "1"
+    ]
+   },
+   {
+    "label": "A-shape fret 2",
+    "frets": [
+     -1,
+     2,
+     4,
+     2,
+     3,
+     2
+    ],
+    "fingers": [
+     0,
+     1,
+     3,
+     1,
+     2,
+     1
+    ],
+    "barreFret": 2,
+    "barreFromString": 1,
+    "barreToString": 5,
+    "notes": [
+     null,
+     "B",
+     "F#",
+     "A",
+     "D",
+     "F#"
+    ],
+    "intervals": [
+     "b3",
+     "5",
+     "b7",
+     "1"
+    ]
+   }
+  ],
+  "notes": [
+   "A",
+   "B",
+   "D",
+   "F#"
+  ]
+ },
+ {
+  "id": "flatsus2",
+  "name": "Bsus2",
+  "root": "B",
+  "quality": "sus2",
+  "suffix": "sus2",
+  "category": "Sus2",
+  "difficulty": 3,
+  "tip": "Sus2 opens the 3rd up. Roll the finger slightly toward the nut for a cleaner 9th.",
+  "voicings": [
+   {
+    "label": "A-shape fret 2",
+    "frets": [
+     -1,
+     2,
+     4,
+     4,
+     2,
+     2
+    ],
+    "fingers": [
+     0,
+     1,
+     2,
+     3,
+     1,
+     1
+    ],
+    "barreFret": 2,
+    "barreFromString": 1,
+    "barreToString": 5,
+    "notes": [
+     null,
+     "B",
+     "F#",
+     "B",
+     "C#",
+     "F#"
+    ],
+    "intervals": [
+     "9",
+     "5",
+     "1"
+    ]
+   }
+  ],
+  "notes": [
+   "B",
+   "C#",
+   "F#"
+  ]
+ },
+ {
+  "id": "flatsus4",
+  "name": "Bsus4",
+  "root": "B",
+  "quality": "sus4",
+  "suffix": "sus4",
+  "category": "Sus4",
+  "difficulty": 3,
+  "tip": "Sus4 leans on the 4th; resolve it by dropping to the 3rd without lifting the other fingers.",
+  "voicings": [
+   {
+    "label": "E-shape barre fret 7",
+    "frets": [
+     7,
+     9,
+     9,
+     9,
+     7,
+     7
+    ],
+    "fingers": [
+     1,
+     2,
+     3,
+     4,
+     1,
+     1
+    ],
+    "barreFret": 7,
+    "barreFromString": 0,
+    "barreToString": 5,
+    "notes": [
+     "B",
+     "F#",
+     "B",
+     "E",
+     "F#",
+     "B"
+    ],
+    "intervals": [
+     "4",
+     "5",
+     "1"
+    ]
+   },
+   {
+    "label": "A-shape fret 2",
+    "frets": [
+     -1,
+     2,
+     4,
+     4,
+     5,
+     2
+    ],
+    "fingers": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     1
+    ],
+    "barreFret": 2,
+    "barreFromString": 1,
+    "barreToString": 5,
+    "notes": [
+     null,
+     "B",
+     "F#",
+     "B",
+     "E",
+     "F#"
+    ],
+    "intervals": [
+     "4",
+     "5",
+     "1"
+    ]
+   }
+  ],
+  "notes": [
+   "B",
+   "E",
+   "F#"
+  ]
+ },
+ {
+  "id": "flatadd9",
+  "name": "Badd9",
+  "root": "B",
+  "quality": "add9",
+  "suffix": "add9",
+  "category": "Add9",
+  "difficulty": 4,
+  "tip": "Add9 needs three ringing voices. Pluck each string once slowly, then strum.",
+  "voicings": [
+   {
+    "label": "E-shape barre fret 7",
+    "frets": [
+     7,
+     9,
+     11,
+     8,
+     7,
+     7
+    ],
+    "fingers": [
+     1,
+     3,
+     4,
+     2,
+     1,
+     1
+    ],
+    "barreFret": 7,
+    "barreFromString": 0,
+    "barreToString": 5,
+    "notes": [
+     "B",
+     "F#",
+     "C#",
+     "Db",
+     "F#",
+     "B"
+    ],
+    "intervals": [
+     "9",
+     "3",
+     "5",
+     "1"
+    ]
+   },
+   {
+    "label": "A-shape fret 2",
+    "frets": [
+     -1,
+     2,
+     4,
+     6,
+     4,
+     2
+    ],
+    "fingers": [
+     0,
+     1,
+     2,
+     4,
+     3,
+     1
+    ],
+    "barreFret": 2,
+    "barreFromString": 1,
+    "barreToString": 5,
+    "notes": [
+     null,
+     "B",
+     "F#",
+     "C#",
+     "Db",
+     "F#"
+    ],
+    "intervals": [
+     "9",
+     "3",
+     "5",
+     "1"
+    ]
+   }
+  ],
+  "notes": [
+   "B",
+   "C#",
+   "Db",
+   "F#"
+  ]
+ },
+ {
+  "id": "flatdim",
+  "name": "Bdim",
+  "root": "B",
+  "quality": "dim",
+  "suffix": "dim",
+  "category": "Diminished",
+  "difficulty": 5,
+  "tip": "Diminished shapes are symmetrical - the same grip works everywhere. Clamp evenly, all fingers share pressure.",
+  "voicings": [
+   {
+    "label": "Position voicing",
+    "frets": [
+     -1,
+     8,
+     -1,
+     7,
+     -1,
+     7
+    ],
+    "fingers": [
+     0,
+     2,
+     0,
+     1,
+     0,
+     1
+    ],
+    "barreFret": 7,
+    "barreFromString": 3,
+    "barreToString": 5,
+    "notes": [
+     null,
+     "F",
+     null,
+     "D",
+     null,
+     "B"
+    ],
+    "intervals": [
+     "b3",
+     "b5",
+     "1"
+    ]
+   }
+  ],
+  "notes": [
+   "B",
+   "D",
+   "F"
+  ]
+ },
+ {
+  "id": "flataug",
+  "name": "Baug",
+  "root": "B",
+  "quality": "aug",
+  "suffix": "aug",
+  "category": "Augmented",
+  "difficulty": 5,
+  "tip": "Augmented triads divide the octave in thirds. Keep the hand tall and the thumb centred.",
+  "voicings": [
+   {
+    "label": "Position voicing",
+    "frets": [
+     -1,
+     10,
+     -1,
+     8,
+     -1,
+     7
+    ],
+    "fingers": [
+     0,
+     3,
+     0,
+     2,
+     0,
+     1
+    ],
+    "barreFret": 7,
+    "barreFromString": 5,
+    "barreToString": 5,
+    "notes": [
+     null,
+     "G",
+     null,
+     "Db",
+     null,
+     "B"
+    ],
+    "intervals": [
+     "3",
+     "#5",
+     "1"
+    ]
+   }
+  ],
+  "notes": [
+   "B",
+   "Db",
+   "G"
+  ]
+ },
+ {
+  "id": "flatm7flat5",
+  "name": "Bm7b5",
+  "root": "B",
+  "quality": "m7b5",
+  "suffix": "m7b5",
+  "category": "Half-Diminished",
+  "difficulty": 5,
+  "tip": "m7b5 is the ii chord of minor keys. Roll the index slightly so the flat fifth speaks clearly.",
+  "voicings": [
+   {
+    "label": "Position voicing",
+    "frets": [
+     -1,
+     8,
+     -1,
+     7,
+     10,
+     7
+    ],
+    "fingers": [
+     0,
+     2,
+     0,
+     1,
+     3,
+     1
+    ],
+    "barreFret": 7,
+    "barreFromString": 3,
+    "barreToString": 5,
+    "notes": [
+     null,
+     "F",
+     null,
+     "D",
+     "A",
+     "B"
+    ],
+    "intervals": [
+     "b3",
+     "b5",
+     "b7",
+     "1"
+    ]
+   }
+  ],
+  "notes": [
+   "A",
+   "B",
+   "D",
+   "F"
+  ]
+ },
+ {
+  "id": "cslashe",
+  "name": "C/E",
+  "root": "C/E",
+  "quality": "maj",
+  "suffix": "/E",
+  "category": "Slash Chord",
+  "difficulty": 2,
+  "tip": "Play the E softly as the new bass: it rewires the harmony under a walking melody note. Keep every other finger exactly where C puts it.",
+  "voicings": [
+   {
+    "label": "C/E bass",
+    "frets": [
+     0,
+     3,
+     2,
+     0,
+     1,
+     0
+    ],
+    "fingers": [
+     0,
+     4,
+     3,
+     0,
+     2,
+     0
+    ],
+    "barreFret": 0,
+    "barreFromString": -1,
+    "barreToString": -1,
+    "notes": [
+     "E",
+     "C",
+     "E",
+     "G",
+     "C",
+     "E"
+    ],
+    "intervals": [
+     "1",
+     "3",
+     "5"
+    ]
+   }
+  ],
+  "notes": [
+   "C",
+   "E",
+   "G"
+  ]
+ },
+ {
+  "id": "cslashg",
+  "name": "C/G",
+  "root": "C/G",
+  "quality": "maj",
+  "suffix": "/G",
+  "category": "Slash Chord",
+  "difficulty": 2,
+  "tip": "Play the G softly as the new bass: it rewires the harmony under a walking melody note. Keep every other finger exactly where C puts it.",
+  "voicings": [
+   {
+    "label": "C/G bass",
+    "frets": [
+     3,
+     3,
+     2,
+     0,
+     1,
+     0
+    ],
+    "fingers": [
+     4,
+     4,
+     3,
+     0,
+     2,
+     0
+    ],
+    "barreFret": 0,
+    "barreFromString": -1,
+    "barreToString": -1,
+    "notes": [
+     "G",
+     "C",
+     "E",
+     "G",
+     "C",
+     "E"
+    ],
+    "intervals": [
+     "1",
+     "3",
+     "5"
+    ]
+   }
+  ],
+  "notes": [
+   "C",
+   "E",
+   "G"
+  ]
+ },
+ {
+  "id": "gslashb",
+  "name": "G/B",
+  "root": "G/B",
+  "quality": "maj",
+  "suffix": "/B",
+  "category": "Slash Chord",
+  "difficulty": 2,
+  "tip": "Play the B softly as the new bass: it rewires the harmony under a walking melody note. Keep every other finger exactly where G puts it.",
+  "voicings": [
+   {
+    "label": "G/B bass",
+    "frets": [
+     3,
+     2,
+     0,
+     0,
+     0,
+     3
+    ],
+    "fingers": [
+     3,
+     2,
+     0,
+     0,
+     0,
+     4
+    ],
+    "barreFret": 0,
+    "barreFromString": -1,
+    "barreToString": -1,
+    "notes": [
+     "G",
+     "B",
+     "D",
+     "G",
+     "B",
+     "G"
+    ],
+    "intervals": [
+     "5",
+     "1",
+     "3"
+    ]
+   }
+  ],
+  "notes": [
+   "B",
+   "D",
+   "G"
+  ]
+ },
+ {
+  "id": "gslashd",
+  "name": "G/D",
+  "root": "G/D",
+  "quality": "maj",
+  "suffix": "/D",
+  "category": "Slash Chord",
+  "difficulty": 2,
+  "tip": "Play the D softly as the new bass: it rewires the harmony under a walking melody note. Keep every other finger exactly where G puts it.",
+  "voicings": [
+   {
+    "label": "G/D bass",
+    "frets": [
+     3,
+     2,
+     0,
+     0,
+     0,
+     3
+    ],
+    "fingers": [
+     3,
+     2,
+     0,
+     0,
+     0,
+     4
+    ],
+    "barreFret": 0,
+    "barreFromString": -1,
+    "barreToString": -1,
+    "notes": [
+     "G",
+     "B",
+     "D",
+     "G",
+     "B",
+     "G"
+    ],
+    "intervals": [
+     "5",
+     "1",
+     "3"
+    ]
+   }
+  ],
+  "notes": [
+   "B",
+   "D",
+   "G"
+  ]
+ },
+ {
+  "id": "dslashfsharp",
+  "name": "D/F#",
+  "root": "D/F#",
+  "quality": "maj",
+  "suffix": "/F#",
+  "category": "Slash Chord",
+  "difficulty": 2,
+  "tip": "Play the F# softly as the new bass: it rewires the harmony under a walking melody note. Keep every other finger exactly where D puts it.",
+  "voicings": [
+   {
+    "label": "D/F# bass",
+    "frets": [
+     2,
+     -1,
+     0,
+     2,
+     3,
+     2
+    ],
+    "fingers": [
+     2,
+     0,
+     0,
+     3,
+     4,
+     4
+    ],
+    "barreFret": 0,
+    "barreFromString": -1,
+    "barreToString": -1,
+    "notes": [
+     "F#",
+     null,
+     "D",
+     "A",
+     "D",
+     "F#"
+    ],
+    "intervals": [
+     "1",
+     "3",
+     "5"
+    ]
+   }
+  ],
+  "notes": [
+   "A",
+   "D",
+   "F#"
+  ]
+ },
+ {
+  "id": "aslashcsharp",
+  "name": "A/C#",
+  "root": "A/C#",
+  "quality": "maj",
+  "suffix": "/C#",
+  "category": "Slash Chord",
+  "difficulty": 2,
+  "tip": "Play the C# softly as the new bass: it rewires the harmony under a walking melody note. Keep every other finger exactly where A puts it.",
+  "voicings": [
+   {
+    "label": "A/C# bass",
+    "frets": [
+     -1,
+     0,
+     2,
+     2,
+     2,
+     0
+    ],
+    "fingers": [
+     0,
+     0,
+     2,
+     3,
+     4,
+     0
+    ],
+    "barreFret": 0,
+    "barreFromString": -1,
+    "barreToString": -1,
+    "notes": [
+     null,
+     "A",
+     "E",
+     "A",
+     "C#",
+     "E"
+    ],
+    "intervals": [
+     "3",
+     "5",
+     "1"
+    ]
+   }
+  ],
+  "notes": [
+   "A",
+   "C#",
+   "E"
+  ]
+ },
+ {
+  "id": "eslashgsharp",
+  "name": "E/G#",
+  "root": "E/G#",
+  "quality": "maj",
+  "suffix": "/G#",
+  "category": "Slash Chord",
+  "difficulty": 2,
+  "tip": "Play the G# softly as the new bass: it rewires the harmony under a walking melody note. Keep every other finger exactly where E puts it.",
+  "voicings": [
+   {
+    "label": "E/G# bass",
+    "frets": [
+     0,
+     2,
+     2,
+     1,
+     0,
+     0
+    ],
+    "fingers": [
+     0,
+     3,
+     4,
+     2,
+     0,
+     0
+    ],
+    "barreFret": 0,
+    "barreFromString": -1,
+    "barreToString": -1,
+    "notes": [
+     "E",
+     "B",
+     "E",
+     "G#",
+     "B",
+     "E"
+    ],
+    "intervals": [
+     "1",
+     "3",
+     "5"
+    ]
+   }
+  ],
+  "notes": [
+   "B",
+   "E",
+   "G#"
+  ]
+ },
+ {
+  "id": "fslasha",
+  "name": "F/A",
+  "root": "F/A",
+  "quality": "maj",
+  "suffix": "/A",
+  "category": "Slash Chord",
+  "difficulty": 2,
+  "tip": "Play the A softly as the new bass: it rewires the harmony under a walking melody note. Keep every other finger exactly where F puts it.",
+  "voicings": [
+   {
+    "label": "F/A bass",
+    "frets": [
+     1,
+     0,
+     3,
+     2,
+     1,
+     1
+    ],
+    "fingers": [
+     2,
+     0,
+     4,
+     4,
+     3,
+     4
+    ],
+    "barreFret": 0,
+    "barreFromString": -1,
+    "barreToString": -1,
+    "notes": [
+     "F",
+     "A",
+     "F",
+     "A",
+     "C",
+     "F"
+    ],
+    "intervals": [
+     "5",
+     "1",
+     "3"
+    ]
+   }
+  ],
+  "notes": [
+   "A",
+   "C",
+   "F"
+  ]
+ },
+ {
+  "id": "fslashc",
+  "name": "F/C",
+  "root": "F/C",
+  "quality": "maj",
+  "suffix": "/C",
+  "category": "Slash Chord",
+  "difficulty": 2,
+  "tip": "Play the C softly as the new bass: it rewires the harmony under a walking melody note. Keep every other finger exactly where F puts it.",
+  "voicings": [
+   {
+    "label": "F/C bass",
+    "frets": [
+     1,
+     3,
+     3,
+     2,
+     1,
+     1
+    ],
+    "fingers": [
+     2,
+     4,
+     4,
+     4,
+     3,
+     4
+    ],
+    "barreFret": 0,
+    "barreFromString": -1,
+    "barreToString": -1,
+    "notes": [
+     "F",
+     "C",
+     "F",
+     "A",
+     "C",
+     "F"
+    ],
+    "intervals": [
+     "5",
+     "1",
+     "3"
+    ]
+   }
+  ],
+  "notes": [
+   "A",
+   "C",
+   "F"
+  ]
+ },
+ {
+  "id": "amslashe",
+  "name": "Am/E",
+  "root": "A/E",
+  "quality": "min",
+  "suffix": "m/E",
+  "category": "Slash Chord",
+  "difficulty": 3,
+  "tip": "Play the E softly as the new bass: it rewires the harmony under a walking melody note. Keep every other finger exactly where Am puts it.",
+  "voicings": [
+   {
+    "label": "Am/E bass",
+    "frets": [
+     0,
+     0,
+     2,
+     2,
+     1,
+     0
+    ],
+    "fingers": [
+     0,
+     0,
+     3,
+     4,
+     2,
+     0
+    ],
+    "barreFret": 0,
+    "barreFromString": -1,
+    "barreToString": -1,
+    "notes": [
+     "E",
+     "A",
+     "E",
+     "A",
+     "C",
+     "E"
+    ],
+    "intervals": [
+     "b3",
+     "5",
+     "1"
+    ]
+   }
+  ],
+  "notes": [
+   "A",
+   "C",
+   "E"
+  ]
+ },
+ {
+  "id": "emslashg",
+  "name": "Em/G",
+  "root": "E/G",
+  "quality": "min",
+  "suffix": "m/G",
+  "category": "Slash Chord",
+  "difficulty": 3,
+  "tip": "Play the G softly as the new bass: it rewires the harmony under a walking melody note. Keep every other finger exactly where Em puts it.",
+  "voicings": [
+   {
+    "label": "Em/G bass",
+    "frets": [
+     0,
+     2,
+     2,
+     0,
+     0,
+     0
+    ],
+    "fingers": [
+     0,
+     2,
+     3,
+     0,
+     0,
+     0
+    ],
+    "barreFret": 0,
+    "barreFromString": -1,
+    "barreToString": -1,
+    "notes": [
+     "E",
+     "B",
+     "E",
+     "G",
+     "B",
+     "E"
+    ],
+    "intervals": [
+     "1",
+     "b3",
+     "5"
+    ]
+   }
+  ],
+  "notes": [
+   "B",
+   "E",
+   "G"
+  ]
+ },
+ {
+  "id": "dmslashf",
+  "name": "Dm/F",
+  "root": "D/F",
+  "quality": "min",
+  "suffix": "m/F",
+  "category": "Slash Chord",
+  "difficulty": 3,
+  "tip": "Play the F softly as the new bass: it rewires the harmony under a walking melody note. Keep every other finger exactly where Dm puts it.",
+  "voicings": [
+   {
+    "label": "Dm/F bass",
+    "frets": [
+     1,
+     -1,
+     0,
+     2,
+     3,
+     1
+    ],
+    "fingers": [
+     2,
+     0,
+     0,
+     4,
+     4,
+     3
+    ],
+    "barreFret": 0,
+    "barreFromString": -1,
+    "barreToString": -1,
+    "notes": [
+     "F",
+     null,
+     "D",
+     "A",
+     "D",
+     "F"
+    ],
+    "intervals": [
+     "1",
+     "b3",
+     "5"
+    ]
+   }
+  ],
+  "notes": [
+   "A",
+   "D",
+   "F"
+  ]
+ },
+ {
+  "id": "dslasha",
+  "name": "D/A",
+  "root": "D/A",
+  "quality": "maj",
+  "suffix": "/A",
+  "category": "Slash Chord",
+  "difficulty": 2,
+  "tip": "Play the A softly as the new bass: it rewires the harmony under a walking melody note. Keep every other finger exactly where D puts it.",
+  "voicings": [
+   {
+    "label": "D/A bass",
+    "frets": [
+     -1,
+     0,
+     0,
+     2,
+     3,
+     2
+    ],
+    "fingers": [
+     0,
+     0,
+     0,
+     2,
+     4,
+     3
+    ],
+    "barreFret": 0,
+    "barreFromString": -1,
+    "barreToString": -1,
+    "notes": [
+     null,
+     "A",
+     "D",
+     "A",
+     "D",
+     "F#"
+    ],
+    "intervals": [
+     "1",
+     "3",
+     "5"
+    ]
+   }
+  ],
+  "notes": [
+   "A",
+   "D",
+   "F#"
+  ]
+ }
+]

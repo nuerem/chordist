@@ -1,0 +1,125 @@
+name: Build FretFlow 3D APK
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+    branches: [main, master]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    name: Assemble debug APK
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Verify repository (zero emojis, assets, JSON, GLBs)
+        run: python3 tools/verify_repo.py
+
+      - name: Verify v2.0 assets (images, datasets, licenses, packages)
+        run: python3 tools/verify_v2_assets.py
+
+      - name: Set up JDK 17 (Temurin)
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+          cache: gradle
+
+      - name: Set up Android SDK (platform 35)
+        run: |
+          SDK_ROOT="${ANDROID_SDK_ROOT:-${ANDROID_HOME:-/usr/local/lib/android/sdk}}"
+          echo "SDK_ROOT=$SDK_ROOT"
+          echo "sdk.dir=$SDK_ROOT" > local.properties
+          SDKMANAGER="$SDK_ROOT/cmdline-tools/latest/bin/sdkmanager"
+          if [ ! -x "$SDKMANAGER" ]; then
+            echo "sdkmanager not found at $SDKMANAGER - listing SDK:"
+            ls -la "$SDK_ROOT" || true
+            ls -la "$SDK_ROOT/cmdline-tools" || true
+            exit 1
+          fi
+          yes | "$SDKMANAGER" --licenses > /dev/null 2>&1 || true
+          "$SDKMANAGER" "platforms;android-35" "build-tools;35.0.0" "platform-tools"
+
+      - name: Set up Gradle cache
+        uses: gradle/actions/setup-gradle@v4
+
+      - name: Validate Gradle wrapper
+        uses: gradle/wrapper-validation-action@v3
+
+      - name: Ensure gradlew is executable
+        run: |
+          chmod +x gradlew
+          ./gradlew --version
+
+      - name: Vendor coroutines-core-jvm from Android SDK
+        run: |
+          SDK_ROOT="${ANDROID_SDK_ROOT:-${ANDROID_HOME:-/usr/local/lib/android/sdk}}"
+          mkdir -p app/libs
+          found=0
+          for jar in $(find "$SDK_ROOT/cmdline-tools" -name "kotlinx-coroutines-core-jvm-*.jar" 2>/dev/null | head -1); do
+            cp "$jar" app/libs/
+            found=1
+            echo "vendored $jar"
+          done
+          if [ "$found" -eq 0 ]; then
+            echo "::error::coroutines-core-jvm jar not found under $SDK_ROOT/cmdline-tools"
+            find "$SDK_ROOT/cmdline-tools" -iname "*coroutines*" 2>/dev/null | head -20
+            exit 1
+          fi
+          # JUnit + Hamcrest for unit tests come from the Gradle distribution
+          # (Maven Central is unreachable in this environment).
+          find "$HOME/.gradle/wrapper" -name "junit-4*.jar" 2>/dev/null | head -1 | while read -r jar; do cp "$jar" app/libs/; echo "vendored $jar"; done
+          find "$HOME/.gradle/wrapper" -name "hamcrest-core-*.jar" 2>/dev/null | head -1 | while read -r jar; do cp "$jar" app/libs/; echo "vendored $jar"; done
+          ls -lh app/libs
+
+      - name: Run unit tests
+        run: |
+          set +e
+          ./gradlew testDebugUnitTest --stacktrace 2>&1 | tee /tmp/tests.log
+          STATUS=${PIPESTATUS[0]}
+          if [ "$STATUS" -ne 0 ]; then
+            grep -E -A6 "^e: |error:|FAILED|What went wrong|Could not|Execution failed|Caused by|Searched in" /tmp/tests.log | head -120 | while IFS= read -r line; do echo "::error::$line"; done
+            echo "--- tail ---"
+            tail -80 /tmp/tests.log
+          fi
+          exit $STATUS
+
+      - name: Assemble debug APK
+        run: |
+          set +e
+          ./gradlew assembleDebug --stacktrace 2>&1 | tee /tmp/assemble.log
+          STATUS=${PIPESTATUS[0]}
+          if [ "$STATUS" -ne 0 ]; then
+            grep -E -A6 "^e: |error:|FAILED|What went wrong|Could not|Execution failed|Caused by|Searched in|Duplicate" /tmp/assemble.log | head -160 | while IFS= read -r line; do echo "::error::$line"; done
+            echo "--- tail ---"
+            tail -100 /tmp/assemble.log
+          fi
+          exit $STATUS
+
+      - name: Rename APK
+        run: |
+          mkdir -p dist
+          cp app/build/outputs/apk/debug/app-debug.apk dist/FretFlow3D-debug.apk
+          ls -lh dist/
+
+      - name: Upload APK artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: FretFlow3D-debug
+          path: dist/FretFlow3D-debug.apk
+          if-no-files-found: error
+          retention-days: 30
+

@@ -1,0 +1,925 @@
+[
+ {
+  "id": "down-quarters",
+  "name": "Down Quarters",
+  "description": "Four-on-the-floor foundation strums.",
+  "steps": [
+   {
+    "slot": 0,
+    "hit": "D"
+   },
+   {
+    "slot": 1,
+    "hit": "."
+   },
+   {
+    "slot": 2,
+    "hit": "."
+   },
+   {
+    "slot": 3,
+    "hit": "."
+   },
+   {
+    "slot": 4,
+    "hit": "D"
+   },
+   {
+    "slot": 5,
+    "hit": "."
+   },
+   {
+    "slot": 6,
+    "hit": "."
+   },
+   {
+    "slot": 7,
+    "hit": "."
+   },
+   {
+    "slot": 8,
+    "hit": "D"
+   },
+   {
+    "slot": 9,
+    "hit": "."
+   },
+   {
+    "slot": 10,
+    "hit": "."
+   },
+   {
+    "slot": 11,
+    "hit": "."
+   },
+   {
+    "slot": 12,
+    "hit": "D"
+   },
+   {
+    "slot": 13,
+    "hit": "."
+   },
+   {
+    "slot": 14,
+    "hit": "."
+   },
+   {
+    "slot": 15,
+    "hit": "."
+   }
+  ]
+ },
+ {
+  "id": "eighth-drive",
+  "name": "Eighth-Note Drive",
+  "description": "Down-up eighths for verse momentum.",
+  "steps": [
+   {
+    "slot": 0,
+    "hit": "D"
+   },
+   {
+    "slot": 1,
+    "hit": "U"
+   },
+   {
+    "slot": 2,
+    "hit": "D"
+   },
+   {
+    "slot": 3,
+    "hit": "U"
+   },
+   {
+    "slot": 4,
+    "hit": "D"
+   },
+   {
+    "slot": 5,
+    "hit": "U"
+   },
+   {
+    "slot": 6,
+    "hit": "D"
+   },
+   {
+    "slot": 7,
+    "hit": "U"
+   },
+   {
+    "slot": 8,
+    "hit": "D"
+   },
+   {
+    "slot": 9,
+    "hit": "U"
+   },
+   {
+    "slot": 10,
+    "hit": "D"
+   },
+   {
+    "slot": 11,
+    "hit": "U"
+   },
+   {
+    "slot": 12,
+    "hit": "D"
+   },
+   {
+    "slot": 13,
+    "hit": "U"
+   },
+   {
+    "slot": 14,
+    "hit": "D"
+   },
+   {
+    "slot": 15,
+    "hit": "U"
+   }
+  ]
+ },
+ {
+  "id": "island",
+  "name": "Island Strum (D DU UDU)",
+  "description": "Syncopated beach groove: D - D U - U D U per bar of 8ths in 4/4 feel.",
+  "steps": [
+   {
+    "slot": 0,
+    "hit": "D"
+   },
+   {
+    "slot": 1,
+    "hit": "."
+   },
+   {
+    "slot": 2,
+    "hit": "D"
+   },
+   {
+    "slot": 3,
+    "hit": "U"
+   },
+   {
+    "slot": 4,
+    "hit": "U"
+   },
+   {
+    "slot": 5,
+    "hit": "D"
+   },
+   {
+    "slot": 6,
+    "hit": "U"
+   },
+   {
+    "slot": 7,
+    "hit": "."
+   },
+   {
+    "slot": 8,
+    "hit": "D"
+   },
+   {
+    "slot": 9,
+    "hit": "U"
+   },
+   {
+    "slot": 10,
+    "hit": "U"
+   },
+   {
+    "slot": 11,
+    "hit": "D"
+   },
+   {
+    "slot": 12,
+    "hit": "U"
+   },
+   {
+    "slot": 13,
+    "hit": "."
+   },
+   {
+    "slot": 14,
+    "hit": "."
+   },
+   {
+    "slot": 15,
+    "hit": "."
+   }
+  ]
+ },
+ {
+  "id": "folk-ballad",
+  "name": "Folk Ballad",
+  "description": "Soft downbeats with feathered off-beats.",
+  "steps": [
+   {
+    "slot": 0,
+    "hit": "D"
+   },
+   {
+    "slot": 1,
+    "hit": "."
+   },
+   {
+    "slot": 2,
+    "hit": "."
+   },
+   {
+    "slot": 3,
+    "hit": "."
+   },
+   {
+    "slot": 4,
+    "hit": "D"
+   },
+   {
+    "slot": 5,
+    "hit": "U"
+   },
+   {
+    "slot": 6,
+    "hit": "."
+   },
+   {
+    "slot": 7,
+    "hit": "."
+   },
+   {
+    "slot": 8,
+    "hit": "D"
+   },
+   {
+    "slot": 9,
+    "hit": "."
+   },
+   {
+    "slot": 10,
+    "hit": "."
+   },
+   {
+    "slot": 11,
+    "hit": "."
+   },
+   {
+    "slot": 12,
+    "hit": "D"
+   },
+   {
+    "slot": 13,
+    "hit": "U"
+   },
+   {
+    "slot": 14,
+    "hit": "."
+   },
+   {
+    "slot": 15,
+    "hit": "."
+   }
+  ]
+ },
+ {
+  "id": "arpeggio-8",
+  "name": "Fingerpick Arpeggio 8",
+  "description": "Rolled arpeggio: one string per eighth.",
+  "steps": [
+   {
+    "slot": 0,
+    "hit": "D"
+   },
+   {
+    "slot": 1,
+    "hit": "U"
+   },
+   {
+    "slot": 2,
+    "hit": "D"
+   },
+   {
+    "slot": 3,
+    "hit": "U"
+   },
+   {
+    "slot": 4,
+    "hit": "D"
+   },
+   {
+    "slot": 5,
+    "hit": "U"
+   },
+   {
+    "slot": 6,
+    "hit": "D"
+   },
+   {
+    "slot": 7,
+    "hit": "U"
+   },
+   {
+    "slot": 8,
+    "hit": "D"
+   },
+   {
+    "slot": 9,
+    "hit": "U"
+   },
+   {
+    "slot": 10,
+    "hit": "D"
+   },
+   {
+    "slot": 11,
+    "hit": "U"
+   },
+   {
+    "slot": 12,
+    "hit": "D"
+   },
+   {
+    "slot": 13,
+    "hit": "U"
+   },
+   {
+    "slot": 14,
+    "hit": "D"
+   },
+   {
+    "slot": 15,
+    "hit": "U"
+   }
+  ]
+ },
+ {
+  "id": "blues-shuffle",
+  "name": "Blues Shuffle",
+  "description": "Swung shuffle eighths with muted chops.",
+  "steps": [
+   {
+    "slot": 0,
+    "hit": "D"
+   },
+   {
+    "slot": 1,
+    "hit": "X"
+   },
+   {
+    "slot": 2,
+    "hit": "D"
+   },
+   {
+    "slot": 3,
+    "hit": "X"
+   },
+   {
+    "slot": 4,
+    "hit": "D"
+   },
+   {
+    "slot": 5,
+    "hit": "X"
+   },
+   {
+    "slot": 6,
+    "hit": "D"
+   },
+   {
+    "slot": 7,
+    "hit": "X"
+   },
+   {
+    "slot": 8,
+    "hit": "D"
+   },
+   {
+    "slot": 9,
+    "hit": "X"
+   },
+   {
+    "slot": 10,
+    "hit": "D"
+   },
+   {
+    "slot": 11,
+    "hit": "X"
+   },
+   {
+    "slot": 12,
+    "hit": "D"
+   },
+   {
+    "slot": 13,
+    "hit": "X"
+   },
+   {
+    "slot": 14,
+    "hit": "D"
+   },
+   {
+    "slot": 15,
+    "hit": "X"
+   }
+  ]
+ },
+ {
+  "id": "rock-8",
+  "name": "Acoustic Rock 8",
+  "description": "Driving eighth-note power strums.",
+  "steps": [
+   {
+    "slot": 0,
+    "hit": "D"
+   },
+   {
+    "slot": 1,
+    "hit": "U"
+   },
+   {
+    "slot": 2,
+    "hit": "D"
+   },
+   {
+    "slot": 3,
+    "hit": "U"
+   },
+   {
+    "slot": 4,
+    "hit": "D"
+   },
+   {
+    "slot": 5,
+    "hit": "U"
+   },
+   {
+    "slot": 6,
+    "hit": "D"
+   },
+   {
+    "slot": 7,
+    "hit": "U"
+   },
+   {
+    "slot": 8,
+    "hit": "D"
+   },
+   {
+    "slot": 9,
+    "hit": "U"
+   },
+   {
+    "slot": 10,
+    "hit": "D"
+   },
+   {
+    "slot": 11,
+    "hit": "U"
+   },
+   {
+    "slot": 12,
+    "hit": "D"
+   },
+   {
+    "slot": 13,
+    "hit": "U"
+   },
+   {
+    "slot": 14,
+    "hit": "D"
+   },
+   {
+    "slot": 15,
+    "hit": "U"
+   }
+  ]
+ },
+ {
+  "id": "soul-keith",
+  "name": "Soul Comping",
+  "description": "Short stabby comping hits with rests.",
+  "steps": [
+   {
+    "slot": 0,
+    "hit": "D"
+   },
+   {
+    "slot": 1,
+    "hit": "."
+   },
+   {
+    "slot": 2,
+    "hit": "."
+   },
+   {
+    "slot": 3,
+    "hit": "X"
+   },
+   {
+    "slot": 4,
+    "hit": "."
+   },
+   {
+    "slot": 5,
+    "hit": "."
+   },
+   {
+    "slot": 6,
+    "hit": "D"
+   },
+   {
+    "slot": 7,
+    "hit": "."
+   },
+   {
+    "slot": 8,
+    "hit": "X"
+   },
+   {
+    "slot": 9,
+    "hit": "."
+   },
+   {
+    "slot": 10,
+    "hit": "D"
+   },
+   {
+    "slot": 11,
+    "hit": "."
+   },
+   {
+    "slot": 12,
+    "hit": "."
+   },
+   {
+    "slot": 13,
+    "hit": "X"
+   },
+   {
+    "slot": 14,
+    "hit": "."
+   },
+   {
+    "slot": 15,
+    "hit": "."
+   }
+  ]
+ },
+ {
+  "id": "bossa-16",
+  "name": "Bossa 16th Groove",
+  "description": "Sixteenth-note syncopation, thumb-bass feel.",
+  "steps": [
+   {
+    "slot": 0,
+    "hit": "D"
+   },
+   {
+    "slot": 1,
+    "hit": "."
+   },
+   {
+    "slot": 2,
+    "hit": "."
+   },
+   {
+    "slot": 3,
+    "hit": "D"
+   },
+   {
+    "slot": 4,
+    "hit": "U"
+   },
+   {
+    "slot": 5,
+    "hit": "."
+   },
+   {
+    "slot": 6,
+    "hit": "."
+   },
+   {
+    "slot": 7,
+    "hit": "X"
+   },
+   {
+    "slot": 8,
+    "hit": "D"
+   },
+   {
+    "slot": 9,
+    "hit": "."
+   },
+   {
+    "slot": 10,
+    "hit": "."
+   },
+   {
+    "slot": 11,
+    "hit": "D"
+   },
+   {
+    "slot": 12,
+    "hit": "U"
+   },
+   {
+    "slot": 13,
+    "hit": "."
+   },
+   {
+    "slot": 14,
+    "hit": "X"
+   },
+   {
+    "slot": 15,
+    "hit": "."
+   }
+  ]
+ },
+ {
+  "id": "train-8",
+  "name": "Country Train",
+  "description": "Alternating bass feel with brushy eighths.",
+  "steps": [
+   {
+    "slot": 0,
+    "hit": "D"
+   },
+   {
+    "slot": 1,
+    "hit": "U"
+   },
+   {
+    "slot": 2,
+    "hit": "D"
+   },
+   {
+    "slot": 3,
+    "hit": "U"
+   },
+   {
+    "slot": 4,
+    "hit": "D"
+   },
+   {
+    "slot": 5,
+    "hit": "U"
+   },
+   {
+    "slot": 6,
+    "hit": "D"
+   },
+   {
+    "slot": 7,
+    "hit": "U"
+   },
+   {
+    "slot": 8,
+    "hit": "D"
+   },
+   {
+    "slot": 9,
+    "hit": "U"
+   },
+   {
+    "slot": 10,
+    "hit": "D"
+   },
+   {
+    "slot": 11,
+    "hit": "U"
+   },
+   {
+    "slot": 12,
+    "hit": "D"
+   },
+   {
+    "slot": 13,
+    "hit": "U"
+   },
+   {
+    "slot": 14,
+    "hit": "D"
+   },
+   {
+    "slot": 15,
+    "hit": "U"
+   }
+  ]
+ },
+ {
+  "id": "reggae-skank",
+  "name": "Reggae Skank",
+  "description": "Off-beat bubble hits on the 'and'.",
+  "steps": [
+   {
+    "slot": 0,
+    "hit": "."
+   },
+   {
+    "slot": 1,
+    "hit": "."
+   },
+   {
+    "slot": 2,
+    "hit": "X"
+   },
+   {
+    "slot": 3,
+    "hit": "."
+   },
+   {
+    "slot": 4,
+    "hit": "."
+   },
+   {
+    "slot": 5,
+    "hit": "."
+   },
+   {
+    "slot": 6,
+    "hit": "X"
+   },
+   {
+    "slot": 7,
+    "hit": "."
+   },
+   {
+    "slot": 8,
+    "hit": "."
+   },
+   {
+    "slot": 9,
+    "hit": "."
+   },
+   {
+    "slot": 10,
+    "hit": "X"
+   },
+   {
+    "slot": 11,
+    "hit": "."
+   },
+   {
+    "slot": 12,
+    "hit": "."
+   },
+   {
+    "slot": 13,
+    "hit": "."
+   },
+   {
+    "slot": 14,
+    "hit": "X"
+   },
+   {
+    "slot": 15,
+    "hit": "."
+   }
+  ]
+ },
+ {
+  "id": "flamenco",
+  "name": "Flamenco Rasgueado Feel",
+  "description": "Rasgueado rolls, accent on beat 1 and 3.",
+  "steps": [
+   {
+    "slot": 0,
+    "hit": "D"
+   },
+   {
+    "slot": 1,
+    "hit": "D"
+   },
+   {
+    "slot": 2,
+    "hit": "D"
+   },
+   {
+    "slot": 3,
+    "hit": "D"
+   },
+   {
+    "slot": 4,
+    "hit": "."
+   },
+   {
+    "slot": 5,
+    "hit": "."
+   },
+   {
+    "slot": 6,
+    "hit": "D"
+   },
+   {
+    "slot": 7,
+    "hit": "D"
+   },
+   {
+    "slot": 8,
+    "hit": "."
+   },
+   {
+    "slot": 9,
+    "hit": "."
+   },
+   {
+    "slot": 10,
+    "hit": "D"
+   },
+   {
+    "slot": 11,
+    "hit": "D"
+   },
+   {
+    "slot": 12,
+    "hit": "D"
+   },
+   {
+    "slot": 13,
+    "hit": "D"
+   },
+   {
+    "slot": 14,
+    "hit": "."
+   },
+   {
+    "slot": 15,
+    "hit": "."
+   }
+  ]
+ },
+ {
+  "id": "stadium",
+  "name": "Stadium Anthem",
+  "description": "Full-voice quarter-note arena strums.",
+  "steps": [
+   {
+    "slot": 0,
+    "hit": "D"
+   },
+   {
+    "slot": 1,
+    "hit": "."
+   },
+   {
+    "slot": 2,
+    "hit": "."
+   },
+   {
+    "slot": 3,
+    "hit": "."
+   },
+   {
+    "slot": 4,
+    "hit": "D"
+   },
+   {
+    "slot": 5,
+    "hit": "."
+   },
+   {
+    "slot": 6,
+    "hit": "."
+   },
+   {
+    "slot": 7,
+    "hit": "."
+   },
+   {
+    "slot": 8,
+    "hit": "D"
+   },
+   {
+    "slot": 9,
+    "hit": "."
+   },
+   {
+    "slot": 10,
+    "hit": "."
+   },
+   {
+    "slot": 11,
+    "hit": "."
+   },
+   {
+    "slot": 12,
+    "hit": "D"
+   },
+   {
+    "slot": 13,
+    "hit": "D"
+   },
+   {
+    "slot": 14,
+    "hit": "D"
+   },
+   {
+    "slot": 15,
+    "hit": "."
+   }
+  ]
+ }
+]

@@ -1,0 +1,1079 @@
+[
+ {
+  "id": "l01-holding",
+  "title": "Holding the Guitar, Posture & Thumb Anchor",
+  "module": "Foundations",
+  "minutes": 8,
+  "xp": 50,
+  "difficulty": 1,
+  "summary": "Sit tall, rest the guitar on your right thigh, and anchor the left thumb mid-neck before touching a string.",
+  "chordRefs": [],
+  "steps": [
+   {
+    "title": "Set your seat",
+    "body": "Sit tall with both feet flat. Rest the guitar's waist on your right thigh and tilt the neck up about 30 degrees so you can see the fretboard edge-on, exactly as the 3D Player POV frames it.",
+    "minutes": 2
+   },
+   {
+    "title": "Thumb anchor",
+    "body": "Place the left thumb pad behind the neck around the 2nd fret, opposite the middle finger. The thumb is a clamp, not a crutch: it pushes gently so fingertips can stay arched.",
+    "minutes": 2,
+    "drill": {
+     "type": "pose",
+     "chordId": "em",
+     "camera": "player"
+    }
+   },
+   {
+    "title": "Relax check",
+    "body": "Shake both hands out, then re-anchor. If your shoulders climb toward your ears, drop the guitar slightly and reset. Tension here becomes pain by lesson 6.",
+    "minutes": 2
+   },
+   {
+    "title": "First touch",
+    "body": "Rest fingertips on the low E string at frets 1-2-3-4 without pressing. Feel the crown of each fret wire; your pads should land just behind the wire, never on top of it.",
+    "minutes": 2
+   }
+  ],
+  "quiz": [
+   {
+    "question": "Where does the left thumb belong?",
+    "options": [
+     "On top of the fretboard",
+     "Behind the neck, opposite the middle finger",
+     "Behind the body",
+     "Under the headstock"
+    ],
+    "answerIndex": 1,
+    "explanation": "Thumb behind the neck gives fingertips leverage while staying arched."
+   }
+  ]
+ },
+ {
+  "id": "l02-strings",
+  "title": "String Names, Fret Numbers & Finger Numbers",
+  "module": "Foundations",
+  "minutes": 8,
+  "xp": 50,
+  "difficulty": 1,
+  "summary": "E-A-D-G-B-E from the thickest string to the thinnest, frets counted from the nut, fingers numbered 1-2-3-4 plus thumb T.",
+  "chordRefs": [],
+  "steps": [
+   {
+    "title": "String names",
+    "body": "From the floor up (thickest nearest your chin): E, A, D, G, B, E. The mnemonic Every Apple Does Go By Easter sticks. In FretFlow the 3D beacons label every string at the nut.",
+    "minutes": 3,
+    "drill": {
+     "type": "tapStrings",
+     "camera": "macroNut"
+    }
+   },
+   {
+    "title": "Fret numbers",
+    "body": "Frets are the metal strips; fret 1 is nearest the nut. The fret number is the strip's position, and notes live just behind the strip toward the nut.",
+    "minutes": 2
+   },
+   {
+    "title": "Finger numbers",
+    "body": "Index = 1, middle = 2, ring = 3, pinky = 4, thumb = T. FretFlow colour-codes them everywhere: blue, green, amber, red, violet.",
+    "minutes": 2
+   },
+   {
+    "title": "Count-down drill",
+    "body": "Tap each string at fret 1 with fingers 1, 2, 3, 4 in turn, then back down. Keep the wrist low and fingers hovering like claws.",
+    "minutes": 1
+   }
+  ],
+  "quiz": [
+   {
+    "question": "Which string is the thickest?",
+    "options": [
+     "High E",
+     "B",
+     "Low E (6th string)",
+     "G"
+    ],
+    "answerIndex": 2,
+    "explanation": "Low E is the 6th string and the thickest, wound with bronze."
+   },
+   {
+    "question": "Finger 3 is the...",
+    "options": [
+     "Index",
+     "Middle",
+     "Ring",
+     "Pinky"
+    ],
+    "answerIndex": 2,
+    "explanation": "1 index, 2 middle, 3 ring, 4 pinky."
+   }
+  ]
+ },
+ {
+  "id": "l03-em-am",
+  "title": "First Open Chords: Em and Am",
+  "module": "First Chords",
+  "minutes": 12,
+  "xp": 80,
+  "difficulty": 1,
+  "summary": "Two-finger Em and three-finger Am - the gentlest door into real chords.",
+  "chordRefs": [
+   "em",
+   "am"
+  ],
+  "steps": [
+   {
+    "title": "Em in 3D",
+    "body": "Middle finger (2, green) on the A string fret 2, ring finger (3, amber) on the D string fret 2. Everything else rings open. Open it in 3D and watch the translucent hand settle.",
+    "minutes": 4,
+    "drill": {
+     "type": "chordPose",
+     "chordId": "em",
+     "camera": "player"
+    }
+   },
+   {
+    "title": "Am in 3D",
+    "body": "Index (1) on B string fret 1, middle (2) on D string fret 2, ring (3) on G string fret 2. Keep fingertips tall: the B string at fret 1 buzzes if the index slouches.",
+    "minutes": 4,
+    "drill": {
+     "type": "chordPose",
+     "chordId": "am",
+     "camera": "player"
+    }
+   },
+   {
+    "title": "Em to Am switch",
+    "body": "Ring finger is the anchor: it moves from D string to G string only. Lift, hover, land. Use the one-minute changes drill later at 40 BPM to build speed without rushing.",
+    "minutes": 4
+   }
+  ],
+  "quiz": [
+   {
+    "question": "Em uses which fingers?",
+    "options": [
+     "1 and 2",
+     "2 and 3",
+     "1 and 3",
+     "3 and 4"
+    ],
+    "answerIndex": 1,
+    "explanation": "Em = middle (2) + ring (3) at fret 2 on A and D strings."
+   }
+  ]
+ },
+ {
+  "id": "l04-ead",
+  "title": "Core Open Chords: E, A and D",
+  "module": "First Chords",
+  "minutes": 14,
+  "xp": 90,
+  "difficulty": 1,
+  "summary": "The E-A-D family interlock like puzzle pieces; learn their shared fingerboard geography.",
+  "chordRefs": [
+   "e",
+   "a",
+   "d"
+  ],
+  "steps": [
+   {
+    "title": "E major",
+    "body": "Index (1) G string fret 1, middle (2) A string fret 2, ring (3) D string fret 2. This is the same skeleton as Em with one finger added - the G string becomes the major 3rd.",
+    "minutes": 4,
+    "drill": {
+     "type": "chordPose",
+     "chordId": "e",
+     "camera": "player"
+    }
+   },
+   {
+    "title": "A major",
+    "body": "Index, middle, ring squeeze in a row on the D, G, B strings at fret 2. Stack them like pencils side by side, tips leaning toward the nut, so no string touches a neighbour finger.",
+    "minutes": 5,
+    "drill": {
+     "type": "chordPose",
+     "chordId": "a",
+     "camera": "front"
+    }
+   },
+   {
+    "title": "D major",
+    "body": "Index (1) G string fret 2, ring (3) B string fret 3, middle (2) high E fret 2 - a triangle. Flatten the ring finger slightly so it does not mute the high E.",
+    "minutes": 5
+   }
+  ],
+  "quiz": [
+   {
+    "question": "A major puts three fingers on frets...",
+    "options": [
+     "1",
+     "2",
+     "3",
+     "5"
+    ],
+    "answerIndex": 1,
+    "explanation": "D, G and B strings all at fret 2."
+   }
+  ]
+ },
+ {
+  "id": "l05-big-four",
+  "title": "The Big Four: G, C, D, Em",
+  "module": "First Chords",
+  "minutes": 15,
+  "xp": 100,
+  "difficulty": 2,
+  "summary": "Four chords, hundreds of songs. Master their transitions and you can play real music this week.",
+  "chordRefs": [
+   "g",
+   "c",
+   "d",
+   "em"
+  ],
+  "steps": [
+   {
+    "title": "G major",
+    "body": "Middle (2) low E fret 3, index (1) A string fret 2, ring (3) high E fret 3. Keep the pinky free - you will need it for the G-to-C shortcut later.",
+    "minutes": 4,
+    "drill": {
+     "type": "chordPose",
+     "chordId": "g",
+     "camera": "player"
+    }
+   },
+   {
+    "title": "C major",
+    "body": "Ring (3) A string fret 3, middle (2) D string fret 2, index (1) B string fret 1. Let the ring finger's tip clear the low E string so it stays muted.",
+    "minutes": 4,
+    "drill": {
+     "type": "chordPose",
+     "chordId": "c",
+     "camera": "front"
+    }
+   },
+   {
+    "title": "G to C with the spare finger",
+    "body": "Keep fingers 2 and 3 planted and slide: index goes A2->B1, middle goes low E3->D2, ring stays near fret 3. The bridge finger makes this famous change nearly instant.",
+    "minutes": 4
+   },
+   {
+    "title": "Loop the four",
+    "body": "G - C - D - Em, four beats each at 60 BPM in the Loop Trainer. Watch the 3D hand glide: the hand moves as one unit, fingers only reshaping at the destination.",
+    "minutes": 3
+   }
+  ],
+  "quiz": [
+   {
+    "question": "The G-to-C shortcut keeps which fingers planted?",
+    "options": [
+     "1 and 2",
+     "2 and 3",
+     "3 and 4",
+     "None"
+    ],
+    "answerIndex": 1,
+    "explanation": "Fingers 2 and 3 stay anchored; only the index travels."
+   }
+  ]
+ },
+ {
+  "id": "l06-transitions",
+  "title": "Clean Transitions & Anchor-Finger Technique",
+  "module": "Technique",
+  "minutes": 12,
+  "xp": 90,
+  "difficulty": 2,
+  "summary": "Speed comes from stillness: the fastest change is the one where most fingers never move.",
+  "chordRefs": [
+   "am",
+   "c",
+   "g",
+   "d"
+  ],
+  "steps": [
+   {
+    "title": "Find the anchor",
+    "body": "In Am->C only the ring finger travels (G string fret 2 to A string fret 3); index and middle shift one string over together. In Em->G, fingers 2 and 3 stay glued.",
+    "minutes": 4
+   },
+   {
+    "title": "Move as a shape",
+    "body": "Lift all fingers 2 mm, translate the whole hand shape, land. Never move fingers one at a time mid-air - the shape lands assembled or not at all.",
+    "minutes": 4,
+    "drill": {
+     "type": "chordPose",
+     "chordId": "am",
+     "camera": "player"
+    }
+   },
+   {
+    "title": "One-minute changes",
+    "body": "Run the One-Minute Chord Changes drill between Em and G, then Am and C. Speed follows accuracy: only count changes where every string rings clean.",
+    "minutes": 4
+   }
+  ],
+  "quiz": [
+   {
+    "question": "The fastest chord change...",
+    "options": [
+     "Moves fingers one at a time",
+     "Keeps fingers still that can stay still",
+     "Reaches furthest",
+     "Uses more pressure"
+    ],
+    "answerIndex": 1,
+    "explanation": "Anchor fingers stay planted; only travellers move."
+   }
+  ]
+ },
+ {
+  "id": "l07-strumming",
+  "title": "Strumming Mechanics & Quarter/Eighth Rhythms",
+  "module": "Strumming",
+  "minutes": 12,
+  "xp": 80,
+  "difficulty": 2,
+  "summary": "Strum from the elbow with a pick shaped like a teardrop; the wrist stays loose like a shaking hand dry of water.",
+  "chordRefs": [],
+  "steps": [
+   {
+    "title": "Grip and angle",
+    "body": "Pinch the pick between thumb pad and index side, edge barely past the fingertip. Angle it 30 degrees off the strings so it slices, never hacks.",
+    "minutes": 3
+   },
+   {
+    "title": "Down-strum engine",
+    "body": "Shake the imaginary water off your hand: the down-strum is a wrist flick powered from the forearm. Palm the strings first - mute, strum, feel the groove without fret buzz.",
+    "minutes": 4,
+    "drill": {
+     "type": "strumPattern",
+     "patternId": "down-quarters",
+     "camera": "front"
+    }
+   },
+   {
+    "title": "Eighth notes",
+    "body": "Add up-strums on the off-beats ('and'): DOWN-and-DOWN-and. The up-strum brushes only the top three strings with the pick's edge.",
+    "minutes": 3
+   },
+   {
+    "title": "Groove check",
+    "body": "Play Em with the 8th-note pattern at 70 BPM in the Loop Trainer and watch the strum ribbon sweep the soundhole in 3D.",
+    "minutes": 2
+   }
+  ],
+  "quiz": [
+   {
+    "question": "Power for a strum comes mainly from...",
+    "options": [
+     "The wrist flicking alone",
+     "Forearm rotation with a loose wrist",
+     "Shoulder movement",
+     "Finger pressure"
+    ],
+    "answerIndex": 1,
+    "explanation": "Forearm drives, wrist stays loose and springy."
+   }
+  ]
+ },
+ {
+  "id": "l08-island",
+  "title": "Syncopated Island Strum: D D U U D U",
+  "module": "Strumming",
+  "minutes": 12,
+  "xp": 90,
+  "difficulty": 2,
+  "summary": "The beach-ready groove behind countless pop songs, built one accent at a time.",
+  "chordRefs": [
+   "g",
+   "c",
+   "d",
+   "em"
+  ],
+  "steps": [
+   {
+    "title": "The pattern",
+    "body": "Down - Down - Up - Up - Down - Up across two beats pairs: D DU UDU. Say it out loud while tapping your foot; the mouth learns it before the hand.",
+    "minutes": 3
+   },
+   {
+    "title": "Ghost the muted strums",
+    "body": "The second Down is lightly damped with the palm edge - a chunk, not a ring. Mark it with a soft 'du'.",
+    "minutes": 4,
+    "drill": {
+     "type": "strumPattern",
+     "patternId": "island",
+     "camera": "front"
+    }
+   },
+   {
+    "title": "Full loop",
+    "body": "Run G-C-D-Em with Island Strum in the Loop Trainer at 80 BPM. The 3D ribbon shows the wave direction; internalise the gap before the Up-Up pickup.",
+    "minutes": 5
+   }
+  ],
+  "quiz": [
+   {
+    "question": "In D DU UDU, the second Down is usually...",
+    "options": [
+     "Full volume",
+     "Lightly palm-muted",
+     "Skipped",
+     "Played on one string"
+    ],
+    "answerIndex": 1,
+    "explanation": "A soft palm-damped chunk creates the groove's pocket."
+   }
+  ]
+ },
+ {
+  "id": "l09-minor-progression",
+  "title": "Minor Chords & the Am Fmaj7 C G Progression",
+  "module": "Progressions",
+  "minutes": 14,
+  "xp": 100,
+  "difficulty": 2,
+  "summary": "Emotional minor motion: Am to Fmaj7 (the friendly F) to C to G.",
+  "chordRefs": [
+   "am",
+   "fmaj7",
+   "c",
+   "g"
+  ],
+  "steps": [
+   {
+    "title": "Fmaj7 the easy way",
+    "body": "Index (1) low E fret 1, middle (2) A string fret 2, ring (3) D string fret 3 is Fmaj7 without the barre. Three fingers, instantly friendly.",
+    "minutes": 4,
+    "drill": {
+     "type": "chordPose",
+     "chordId": "fmaj7",
+     "camera": "player"
+    }
+   },
+   {
+    "title": "Am to Fmaj7",
+    "body": "Index stays on fret 1 area, middle stays fret 2; only the ring finger rolls G2->D3. Another two-anchor change.",
+    "minutes": 3
+   },
+   {
+    "title": "Feel the pull",
+    "body": "Loop Am-Fmaj7-C-G at 72 BPM. The maj7 colour is the sigh in this progression - let it ring a full bar before moving.",
+    "minutes": 4
+   },
+   {
+    "title": "Add the melody",
+    "body": "End each bar with a single high-E pluck. The singable top line turns a drill into a song fragment.",
+    "minutes": 3
+   }
+  ],
+  "quiz": [
+   {
+    "question": "Fmaj7 (easy grip) avoids...",
+    "options": [
+     "The G string",
+     "The F barre",
+     "The high E",
+     "The A string"
+    ],
+    "answerIndex": 1,
+    "explanation": "Three fingers give Fmaj7 with no barre at all."
+   }
+  ]
+ },
+ {
+  "id": "l10-sevenths",
+  "title": "Intro to 7th Chords: A7 D7 E7 G7 C7",
+  "module": "Harmony",
+  "minutes": 14,
+  "xp": 100,
+  "difficulty": 3,
+  "summary": "Dominant 7ths loosen one finger from their major parents and add blues spice.",
+  "chordRefs": [
+   "a7",
+   "d7",
+   "e7",
+   "g7",
+   "c7"
+  ],
+  "steps": [
+   {
+    "title": "E7 and A7",
+    "body": "E7 drops the ring finger off E major, freeing the D string: 020100. A7 drops the middle finger off A major: x02020. Two fingers, huge sound.",
+    "minutes": 4,
+    "drill": {
+     "type": "chordPose",
+     "chordId": "e7",
+     "camera": "player"
+    }
+   },
+   {
+    "title": "D7 triangle",
+    "body": "D7 is D major with the middle finger moved from high E fret 2 to B string fret 1 - the triangle tilts, the grip stays tiny.",
+    "minutes": 3
+   },
+   {
+    "title": "G7 and C7",
+    "body": "G7 = G major with ring finger lifted off the low E and pinky onto B string fret 1. C7 keeps C's frame and adds ring... pinky on G string fret 3.",
+    "minutes": 4
+   },
+   {
+    "title": "Blues comp",
+    "body": "Loop E7-A7-B7 at shuffle, resolving back to E7. Dominant 7ths want a short, choppy comping strum; let the flat 7th hang in the air between hits.",
+    "minutes": 3
+   }
+  ],
+  "quiz": [
+   {
+    "question": "A7 differs from A major by...",
+    "options": [
+     "Moving the ring finger",
+     "Lifting the middle finger off the G string",
+     "Adding the pinky",
+     "Barreing fret 1"
+    ],
+    "answerIndex": 1,
+    "explanation": "A7 = x02020: the G string opens to become the b7."
+   }
+  ]
+ },
+ {
+  "id": "l11-sus",
+  "title": "Sus2 & Sus4 Ornamentation",
+  "module": "Harmony",
+  "minutes": 12,
+  "xp": 90,
+  "difficulty": 2,
+  "summary": "Lift or drop the 3rd for a suspended moment, then resolve - the oldest tension trick in folk music.",
+  "chordRefs": [
+   "dsus4",
+   "asus2",
+   "asus4",
+   "esus4"
+  ],
+  "steps": [
+   {
+    "title": "Dsus4",
+    "body": "D major plus pinky on the high E fret 3. The 4th leans forward; drop the pinky mid-bar and the chord resolves to D under your strumming hand.",
+    "minutes": 4,
+    "drill": {
+     "type": "chordPose",
+     "chordId": "dsus4",
+     "camera": "macroNut"
+    }
+   },
+   {
+    "title": "Asus2 and Asus4",
+    "body": "Asus2 opens the B string (x00200). Asus4 lifts the B string to fret 3 with the pinky (x00230) while index and middle stay anchored - one finger travels, the shape survives.",
+    "minutes": 4
+   },
+   {
+    "title": "Ornament drill",
+    "body": "For one bar each: Asus4 -> A -> Asus2 -> A, fingering the changes legato while strumming. The 3D markers flash colour as the 3rd moves.",
+    "minutes": 4
+   }
+  ],
+  "quiz": [
+   {
+    "question": "Dsus4 differs from D major by...",
+    "options": [
+     "An extra pinky on high E fret 3",
+     "Barreing fret 2",
+     "Muting the G string",
+     "Moving the index"
+    ],
+    "answerIndex": 0,
+    "explanation": "The added pinky creates the suspended 4th."
+   }
+  ]
+ },
+ {
+  "id": "l12-f-barre",
+  "title": "Conquering F: Barre Mechanics",
+  "module": "Barre Chords",
+  "minutes": 16,
+  "xp": 120,
+  "difficulty": 3,
+  "summary": "The index becomes a capo powered by the thumb and the arm's weight - not by squeezing harder.",
+  "chordRefs": [
+   "f"
+  ],
+  "steps": [
+   {
+    "title": "Index roll",
+    "body": "Lay the index across fret 1, rolled slightly toward the thumb side so the bony ridge presses. Thumb behind the neck at fret 2 pushes through the neck's centre.",
+    "minutes": 5,
+    "drill": {
+     "type": "chordPose",
+     "chordId": "f",
+     "camera": "macroNut"
+    }
+   },
+   {
+    "title": "Build the mini-barre",
+    "body": "First press only the top two strings (the 'skinny F' xxy211). When those ring clean, add the A and D strings with fingers 3 and 4 in the E-chord frame.",
+    "minutes": 5
+   },
+   {
+    "title": "Check each string",
+    "body": "Pluck low-to-high in 3D. Any buzz means pressure is uneven - usually the pinky side of the index. Roll the index a degree or thumb-push harder.",
+    "minutes": 3
+   },
+   {
+    "title": "Endurance",
+    "body": "Hold F for 10-second sets with full shakes between. Barre strength is endurance, not peak squeeze; two weeks of sets makes it permanent.",
+    "minutes": 3
+   }
+  ],
+  "quiz": [
+   {
+    "question": "Barre pressure should come mostly from...",
+    "options": [
+     "Squeezing the index alone",
+     "Thumb push through the neck centre plus arm weight",
+     "Digging fingertips",
+     "Raising the action"
+    ],
+    "answerIndex": 1,
+    "explanation": "Thumb opposition + arm weight beats finger squeezing."
+   }
+  ]
+ },
+ {
+  "id": "l13-movable",
+  "title": "Movable E-Shape & A-Shape Barre Chords",
+  "module": "Barre Chords",
+  "minutes": 16,
+  "xp": 110,
+  "difficulty": 3,
+  "summary": "Two grips unlock every key: the E-shape (root = 6th string) and A-shape (root = 5th string).",
+  "chordRefs": [
+   "f",
+   "bm",
+   "b",
+   "gm"
+  ],
+  "steps": [
+   {
+    "title": "E-shape system",
+    "body": "Any F-shape slid up the neck keeps its notes a semitone per fret. F at 1, F# at 2, G at 3... The root is always under finger 1 on the low E string.",
+    "minutes": 4,
+    "drill": {
+     "type": "chordPose",
+     "chordId": "g",
+     "camera": "player"
+    }
+   },
+   {
+    "title": "A-shape system",
+    "body": "The A-shape roots on the 5th string: Bm is x24432 at fret 2, C#m x46654 at fret 4. Same idea, one string over.",
+    "minutes": 4,
+    "drill": {
+     "type": "chordPose",
+     "chordId": "bm",
+     "camera": "front"
+    }
+   },
+   {
+    "title": "Choose your shape",
+    "body": "In 3D, open any chord's alternate voicings: the app shows both the E-shape and A-shape grips so you can pick the one nearest your next chord.",
+    "minutes": 4
+   },
+   {
+    "title": "Key-hop drill",
+    "body": "Play F -> Bb (A-shape fret 1) -> G (E-shape fret 3) -> A (E-shape fret 5 or open). Hopping shapes is the real barre skill.",
+    "minutes": 4
+   }
+  ],
+  "quiz": [
+   {
+    "question": "The A-shape barre roots on...",
+    "options": [
+     "Low E string",
+     "A string",
+     "D string",
+     "High E string"
+    ],
+    "answerIndex": 1,
+    "explanation": "A-shape grips root on the 5th (A) string."
+   }
+  ]
+ },
+ {
+  "id": "l14-blues",
+  "title": "Classic 12-Bar Blues Shuffle in A and E",
+  "module": "Progressions",
+  "minutes": 16,
+  "xp": 120,
+  "difficulty": 3,
+  "summary": "I-IV-V on dominant 7ths with a swung eighth-note shuffle: the most-played progression on earth.",
+  "chordRefs": [
+   "a7",
+   "d7",
+   "e7"
+  ],
+  "steps": [
+   {
+    "title": "The form",
+    "body": "12 bars: I (4) - IV (2) - I (2) - V (2) - IV (2) - I (2) with a turnaround in bars 11-12. In A: A7, D7, E7. Sing the bar numbers while your foot keeps time.",
+    "minutes": 4
+   },
+   {
+    "title": "Shuffle feel",
+    "body": "Swing the eighth notes: long-short, long-short. The Loop Trainer tempo-ramp can grow this from 60 to 120 BPM automatically (+5 every 4 bars).",
+    "minutes": 4,
+    "drill": {
+     "type": "strumPattern",
+     "patternId": "blues-shuffle",
+     "camera": "front"
+    }
+   },
+   {
+    "title": "Root-6th stabs",
+    "body": "Between strums, pop the 6th above the root (fret 2 above the root finger) for the classic Chuck Berry comping snap.",
+    "minutes": 4
+   },
+   {
+    "title": "Turnaround",
+    "body": "Bars 11-12: walk down V - IV - I - V with single-note plucks on the A string, then the whole band crashes back to bar 1.",
+    "minutes": 4
+   }
+  ],
+  "quiz": [
+   {
+    "question": "A 12-bar blues in A uses chords...",
+    "options": [
+     "A - D - E (major)",
+     "A7 - D7 - E7",
+     "Am - Dm - Em",
+     "A - G - D"
+    ],
+    "answerIndex": 1,
+    "explanation": "Dominant 7ths: A7, D7, E7."
+   }
+  ]
+ },
+ {
+  "id": "l15-fingerpicking",
+  "title": "Fingerpicking Foundations: P-I-M-A",
+  "module": "Fingerstyle",
+  "minutes": 16,
+  "xp": 120,
+  "difficulty": 3,
+  "summary": "Thumb plants the bass, index-middle-ring pluck the treble: the classical hand, adapted for steel strings.",
+  "chordRefs": [
+   "am",
+   "c",
+   "g",
+   "em"
+  ],
+  "steps": [
+   {
+    "title": "Hand position",
+    "body": "Anchor the pinky or ring fingertip lightly on the pickguard below the B string. Fingers curl like holding a tennis ball; nails, not pads, pluck.",
+    "minutes": 4
+   },
+   {
+    "title": "Arpeggio skeleton",
+    "body": "Over Am: thumb plays A string, then I-M-A on G-D-B... no, strings: thumb D string bass, index G, middle B, ring high E - a rolling 1-2-3 pattern that never stops moving.",
+    "minutes": 5,
+    "drill": {
+     "type": "chordPose",
+     "chordId": "am",
+     "camera": "front"
+    }
+   },
+   {
+    "title": "Bass alternation",
+    "body": "Add the thumb alternating root-5th: Am goes A string then E... thumb on D string between. The thumb becomes a second drummer.",
+    "minutes": 4
+   },
+   {
+    "title": "Roll it",
+    "body": "Combine: thumb, index, middle, ring patterns over Am-C-G-Em at 60 BPM with the metronome's eighth-note subdivision for evenness.",
+    "minutes": 3
+   }
+  ],
+  "quiz": [
+   {
+    "question": "P-I-M-A stands for...",
+    "options": [
+     "Pinky-Index-Middle-Arch",
+     "Thumb-Index-Middle-Ring (pulgara, index, medio, anular)",
+     "Pick-Index-Middle-Amp",
+     "Palm-In-Mute-Accent"
+    ],
+    "answerIndex": 1,
+    "explanation": "Spanish classical naming: pulgar, indice, medio, anular."
+   }
+  ]
+ },
+ {
+  "id": "l16-travis",
+  "title": "Travis Picking Basics",
+  "module": "Fingerstyle",
+  "minutes": 18,
+  "xp": 140,
+  "difficulty": 4,
+  "summary": "Merle Travis's alternating-thumb bass under syncopated melody fingers - country royalty in one hand.",
+  "chordRefs": [
+   "g",
+   "c",
+   "d"
+  ],
+  "steps": [
+   {
+    "title": "Thumb track",
+    "body": "Thumb alternates root-5th-root-5th on eighth notes: on G chord, low E then A string, forever. The thumb track never stops, even when melody notes rest.",
+    "minutes": 5
+   },
+   {
+    "title": "Melody fingers",
+    "body": "Index and middle pinch melody notes on the top strings between thumb beats. Pinch-and-release gives Travis its bounce.",
+    "minutes": 5,
+    "drill": {
+     "type": "chordPose",
+     "chordId": "g",
+     "camera": "front"
+    }
+   },
+   {
+    "title": "Syncopation",
+    "body": "Delayed melody notes (the 'and' after the thumb) create the signature lilt. Count 1-and-2-and as thumb-blank-melody-blank.",
+    "minutes": 4
+   },
+   {
+    "title": "Full verse",
+    "body": "Play G-C-G-D with Travis thumb at 80 BPM for a full verse of your own humming. Record it in Practice Studio; your history tracks every take.",
+    "minutes": 4
+   }
+  ],
+  "quiz": [
+   {
+    "question": "Travis picking is defined by...",
+    "options": [
+     "Fast tremolo",
+     "Alternating-thumb bass with finger melody",
+     "No thumb",
+     "Bottleneck slide"
+    ],
+    "answerIndex": 1,
+    "explanation": "The thumb walks root-5th while fingers sing above."
+   }
+  ]
+ },
+ {
+  "id": "l17-tab",
+  "title": "Reading Tablature (TAB) & Rhythm Notation",
+  "module": "Reading",
+  "minutes": 12,
+  "xp": 90,
+  "difficulty": 2,
+  "summary": "Six lines, six strings: numbers are frets. Paste any tab into the TAB Editor and hear it on the 3D neck.",
+  "chordRefs": [],
+  "steps": [
+   {
+    "title": "TAB anatomy",
+    "body": "Top line = high E, bottom line = low E (as if the guitar lay face-up). A number sits on its string's line and means 'press this fret': 0 means open.",
+    "minutes": 4
+   },
+   {
+    "title": "Rhythm marks",
+    "body": "Stems and beams above the staff carry rhythm: quarter = filled, eighth = one flag, sixteenth = two. In the TAB Editor, beats render as a grid under each tab step.",
+    "minutes": 3
+   },
+   {
+    "title": "Paste and play",
+    "body": "Copy a riff, paste it into Practice -> TAB Editor, and FretFlow parses it into a playable 3D fret sequence with string-vibration animation.",
+    "minutes": 3,
+    "drill": {
+     "type": "tabParse",
+     "camera": "player"
+    }
+   },
+   {
+    "title": "First riff",
+    "body": "Read this: e|-0-2-3-2-0-| - the Smoke-On-The-Water style climb. Say the string names aloud as you play each note.",
+    "minutes": 2
+   }
+  ],
+  "quiz": [
+   {
+    "question": "In TAB, 0 means...",
+    "options": [
+     "Mute",
+     "Open string",
+     "Fret 0 bar",
+     "Skip"
+    ],
+    "answerIndex": 1,
+    "explanation": "0 = play the string open, no finger."
+   }
+  ]
+ },
+ {
+  "id": "l18-pentatonic",
+  "title": "Minor Pentatonic Box 1 Soloing",
+  "module": "Improvisation",
+  "minutes": 18,
+  "xp": 140,
+  "difficulty": 4,
+  "summary": "Five notes, endless solos: A minor pentatonic Box 1 at fret 5 is your first improvisation home.",
+  "chordRefs": [
+   "am"
+  ],
+  "steps": [
+   {
+    "title": "Box 1 map",
+    "body": "A minor pentatonic Box 1: A C D E G starting on the A string... standard grip roots A at low E fret 5. Open the Scale Explorer to see the box light up across the 3D neck.",
+    "minutes": 5,
+    "drill": {
+     "type": "scaleBox",
+     "scaleId": "a-minor-pentatonic",
+     "camera": "player"
+    }
+   },
+   {
+    "title": "One string at a time",
+    "body": "Play each note up the low E string only, then the A string. Sing every note name as you land it - the ear maps the box faster than the eye.",
+    "minutes": 4
+   },
+   {
+    "title": "Call and response",
+    "body": "Play a 2-note idea, pause a beat, answer it higher. Silence is a note; Box 1 solos breathe in the gaps.",
+    "minutes": 5
+   },
+   {
+    "title": "Improv over Am",
+    "body": "Loop an Am groove in the Loop Trainer at 80 BPM and solo Box 1. Record takes; review your practice minutes and best streaks on Home.",
+    "minutes": 4
+   }
+  ],
+  "quiz": [
+   {
+    "question": "A minor pentatonic contains...",
+    "options": [
+     "A B C D E",
+     "A C D E G",
+     "A C# E G B",
+     "A Bb C D Eb"
+    ],
+    "answerIndex": 1,
+    "explanation": "1-b3-4-5-b7: A C D E G."
+   }
+  ]
+ },
+ {
+  "id": "l19-hammer",
+  "title": "Hammer-Ons, Pull-Offs & Slides",
+  "module": "Technique",
+  "minutes": 14,
+  "xp": 110,
+  "difficulty": 3,
+  "summary": "Left-hand legato: snap down for hammer-ons, flick off for pull-offs, glide for slides - no pick needed.",
+  "chordRefs": [
+   "am",
+   "em"
+  ],
+  "steps": [
+   {
+    "title": "Hammer-on mechanics",
+    "body": "Fret a note with finger 2, then snap finger 3 down a fret or two higher like a tiny hammer strike. The string rings the new note with zero picking. Curl wrist slightly for power.",
+    "minutes": 5,
+    "drill": {
+     "type": "chordPose",
+     "chordId": "am",
+     "camera": "macroNut"
+    }
+   },
+   {
+    "title": "Pull-off flick",
+    "body": "Reverse: press both, then flick the upper finger off sideways (toward the ceiling) so the lower note rings clean. Flicking straight up mutes the string.",
+    "minutes": 4
+   },
+   {
+    "title": "Slides",
+    "body": "Press once, glide along the string keeping even pressure, stop exactly on the target fret-wire. Speed is even; arrival is confident.",
+    "minutes": 3
+   },
+   {
+    "title": "Legato lick",
+    "body": "Over Am: hammer 1->3 on the B string, pull off to open, slide from G string fret 2 to 4. Loop slowly; legato is precision, not speed.",
+    "minutes": 2
+   }
+  ],
+  "quiz": [
+   {
+    "question": "A pull-off finger flicks...",
+    "options": [
+     "Straight up off the string",
+     "Sideways toward the ceiling",
+     "Toward the bridge",
+     "Toward the nut only"
+    ],
+    "answerIndex": 1,
+    "explanation": "Sideways flick lets the lower note ring without muting."
+   }
+  ]
+ },
+ {
+  "id": "l20-first-song",
+  "title": "Playing Your First Full Song End-to-End",
+  "module": "Songs",
+  "minutes": 20,
+  "xp": 200,
+  "difficulty": 3,
+  "summary": "Assemble everything: verse, chorus, strum patterns and chord changes into one complete performance.",
+  "chordRefs": [
+   "g",
+   "c",
+   "d",
+   "em"
+  ],
+  "steps": [
+   {
+    "title": "Pick your song",
+    "body": "Open Practice Studio progressions and choose 'Four-Chord Pop Anthem (G C D Em)'. Verse and chorus share the loop; only the dynamics change.",
+    "minutes": 3
+   },
+   {
+    "title": "Arrange dynamics",
+    "body": "Verse: soft down-strums or fingerpicked arpeggios. Pre-chorus: add eighth-note UPs. Chorus: full Island Strum at full voice. Dynamics turn drills into music.",
+    "minutes": 5,
+    "drill": {
+     "type": "strumPattern",
+     "patternId": "island",
+     "camera": "front"
+    }
+   },
+   {
+    "title": "Count-in discipline",
+    "body": "Start with the 1-bar count-in and tempo ramp OFF at 70 BPM. Use the beat progress bar in 3D - the hand pre-positions just before each barline.",
+    "minutes": 4
+   },
+   {
+    "title": "End-to-end run",
+    "body": "Play verse-chorus-verse-chorus-outro without stopping. Stumble? Keep the strumming hand moving and re-land the chord next bar - pros call this 'playing through'.",
+    "minutes": 5
+   },
+   {
+    "title": "Graduation",
+    "body": "Log the session, claim the XP, and check your streak ring on Home. Then open Lesson 17-quality material (Scales, TAB Editor) - you are officially a guitarist.",
+    "minutes": 3
+   }
+  ],
+  "quiz": [
+   {
+    "question": "When you stumble mid-song, a pro...",
+    "options": [
+     "Stops and restarts",
+     "Keeps strumming and rejoins next bar",
+     "Slows to silence",
+     "Apologises and repeats the verse"
+    ],
+    "answerIndex": 1,
+    "explanation": "Keep the pulse; land the chord next bar. Playing through is the skill."
+   }
+  ]
+ }
+]

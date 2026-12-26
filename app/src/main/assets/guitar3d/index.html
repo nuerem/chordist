@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+<title>FretFlow 3D</title>
+<link rel="stylesheet" href="./styles.css" />
+<script type="importmap">
+{
+  "imports": {
+    "three": "./vendor/three.module.js",
+    "three/addons/controls/OrbitControls.js": "./vendor/OrbitControls.js",
+    "three/addons/loaders/GLTFLoader.js": "./vendor/GLTFLoader.js"
+  }
+}
+</script>
+</head>
+<body>
+<div id="stage">
+  <canvas id="gl"></canvas>
+
+  <div id="loading" class="overlay">
+    <div class="load-card">
+      <div class="load-mark"></div>
+      <div class="load-title">FretFlow 3D</div>
+      <div class="load-sub" id="loadStatus">Preparing the studio...</div>
+      <div class="load-bar"><div id="loadFill"></div></div>
+    </div>
+  </div>
+
+  <div id="hud" class="hidden">
+    <div class="hud-top glass">
+      <div class="hud-chord">
+        <div id="hudChordName">Em</div>
+        <div id="hudChordNotes">E - B - E - G - B - E</div>
+      </div>
+      <div class="hud-badges">
+        <span class="badge" id="hudVoicing">Open position</span>
+        <span class="badge amber" id="hudBpm">72 BPM</span>
+      </div>
+    </div>
+
+    <div class="hud-legend glass" id="hudLegend">
+      <span><i class="dot f1"></i>1 Index</span>
+      <span><i class="dot f2"></i>2 Middle</span>
+      <span><i class="dot f3"></i>3 Ring</span>
+      <span><i class="dot f4"></i>4 Pinky</span>
+      <span><i class="dot open"></i>O Open</span>
+      <span><i class="dot mute"></i>X Muted</span>
+    </div>
+
+    <div class="hud-controls glass">
+      <button data-action="strum" class="ctl primary" aria-label="Strum chord">Strum</button>
+      <button data-action="strumUp" class="ctl" aria-label="Strum up">Up</button>
+      <button data-action="toggleHand" class="ctl" aria-label="Toggle hand visibility">Hand</button>
+      <button data-action="toggleMirror" class="ctl" aria-label="Toggle left-handed mirror">Mirror</button>
+      <button data-action="resetCamera" class="ctl" aria-label="Reset camera">Reset view</button>
+    </div>
+
+    <div class="hud-cameras glass" id="cameraBar">
+      <button data-camera="player" class="cam active">Player</button>
+      <button data-camera="front" class="cam">Front</button>
+      <button data-camera="macroNut" class="cam">Macro Nut</button>
+      <button data-camera="orbit" class="cam">Orbit</button>
+    </div>
+
+    <div id="strumToast" class="hidden"></div>
+  </div>
+
+  <div id="fallbackBanner" class="hidden">
+    3D studio unavailable on this device. Chord diagrams and audio still work in the app.
+  </div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
