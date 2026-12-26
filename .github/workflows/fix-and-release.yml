@@ -147,6 +147,7 @@ jobs:
 
       - name: Emulator cold-launch smoke test (manual boot)
         run: |
+          set +e
           SDK_ROOT="${ANDROID_SDK_ROOT:-${ANDROID_HOME:-/usr/local/lib/android/sdk}}"
           SDKMANAGER="$SDK_ROOT/cmdline-tools/latest/bin/sdkmanager"
           AVDMANAGER="$SDK_ROOT/cmdline-tools/latest/bin/avdmanager"
@@ -181,6 +182,7 @@ jobs:
           echo "::warning::stage=boot complete, running instrumented tests"
           timeout 1200 ./gradlew connectedDebugAndroidTest 2>&1 | tee /tmp/androidtest.log
           TEST_STATUS=${PIPESTATUS[0]}
+          echo "::warning::stage=connectedDebugAndroidTest finished rc=$TEST_STATUS"
           if [ "$TEST_STATUS" -ne 0 ]; then
             python3 tools/androidtest_digest.py || true
             FATAL=$("$ADB" logcat -d 2>/dev/null | grep -A 30 "FATAL EXCEPTION" | head -60 || true)
@@ -190,7 +192,14 @@ jobs:
           fi
           fi
           "$ADB" install -r app/build/outputs/apk/release/app-release.apk || { echo "::error::adb install of release APK failed"; exit 1; }
-          "$ADB" shell am start -W -n com.fretflow.app/.MainActivity
+          echo "::warning::stage=install ok, am-starting release APK"
+          AMRC=0
+          "$ADB" shell am start -W -n com.fretflow.app/.MainActivity || AMRC=$?
+          echo "::warning::stage=am start rc=$AMRC"
+          if [ "$AMRC" != "0" ]; then
+            echo "::error::am start FAILED rc=$AMRC. logcat: $("$ADB" logcat -d 2>/dev/null | grep -A 20 'FATAL EXCEPTION' | head -30 | tr '\n' '|')"
+            exit 1
+          fi
           sleep 6
           PID=$("$ADB" shell pidof com.fretflow.app || true)
           echo "MainActivity pid: $PID"
