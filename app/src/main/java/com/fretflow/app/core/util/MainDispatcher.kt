@@ -1,3 +1,8 @@
+@file:OptIn(
+    kotlinx.coroutines.ExperimentalCoroutinesApi::class,
+    kotlinx.coroutines.InternalCoroutinesApi::class
+)
+
 package com.fretflow.app.core.util
 
 import android.os.Handler
@@ -59,10 +64,6 @@ internal class HandlerMainDispatcher(
     override fun isDispatchNeeded(context: CoroutineContext): Boolean =
         Looper.myLooper() != mainLooper
 
-    override fun dispatchYield(context: CoroutineContext, value: Any?) {
-        handler.postAtFrontOfQueue(value as Runnable)
-    }
-
     override fun scheduleResumeAfterDelay(
         timeMillis: Long,
         continuation: CancellableContinuation<Unit>
@@ -72,25 +73,11 @@ internal class HandlerMainDispatcher(
                 if (continuation.isActive) continuation.resume(Unit)
             }
         }
-        continuation.invokeOnCancellation { handler.removeCallbacks(task) }
+        continuation.invokeOnCancellation(onCancellation = { handler.removeCallbacks(task) })
         if (timeMillis <= 0) {
             handler.post(task)
         } else {
             handler.postDelayed(task, timeMillis)
-        }
-    }
-
-    override fun invokeOnTimeout(timeMillis: Long, block: Runnable): DisposableHandle {
-        val task = Runnable { block.run() }
-        if (timeMillis <= 0) {
-            handler.post(task)
-        } else {
-            handler.postDelayed(task, timeMillis)
-        }
-        return object : DisposableHandle {
-            override fun dispose() {
-                handler.removeCallbacks(task)
-            }
         }
     }
 
