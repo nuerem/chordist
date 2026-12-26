@@ -79,9 +79,30 @@ jobs:
           ./gradlew lintDebug testDebugUnitTest --stacktrace 2>&1 | tee /tmp/lint-tests.log
           STATUS=${PIPESTATUS[0]}
           if [ "$STATUS" -ne 0 ]; then
-            echo "::group::Lint errors (XML report)"
-            grep -B1 -A6 'severity="Error"' app/build/reports/lint-results-debug.xml 2>/dev/null | head -120 || true
-            echo "::endgroup::"
+            python3 - <<'PYEOF'
+import xml.etree.ElementTree as ET, os
+try:
+    root = ET.parse("app/build/reports/lint-results-debug.xml").getroot()
+except Exception as e:
+    print(f"::error::lint XML unavailable: {e}")
+    raise SystemExit(0)
+cwd = os.getcwd() + "/"
+digest = []
+for issue in root.iter("issue"):
+    if issue.get("severity") != "Error":
+        continue
+    loc = issue.find("location")
+    f = (loc.get("file") or "") if loc is not None else ""
+    ln = (loc.get("line") or "1") if loc is not None else "1"
+    msg = f"[{issue.get('id')}] {issue.get('message')}"
+    digest.append(f"- `{f.replace(cwd, '')}:{ln}` — {msg}")
+    print(f"::error file={f.replace(cwd, '')},line={ln},title=Lint {issue.get('id')}::{msg}")
+summary = os.environ.get("GITHUB_STEP_SUMMARY", "")
+if summary:
+    with open(summary, "a") as fh:
+        fh.write("\n## Lint errors (" + str(len(digest)) + ")\n\n" + "\n".join(digest) + "\n")
+print(f"emitted {len(digest)} lint error annotations")
+PYEOF
             grep -E -A6 "^e: |error:|FAILED|What went wrong|Lint found|Execution failed" /tmp/lint-tests.log | head -120 | while IFS= read -r line; do echo "::error::$line"; done
             echo "--- tail ---"; tail -60 /tmp/lint-tests.log
           fi
