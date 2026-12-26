@@ -72,6 +72,12 @@ jobs:
           done
           code=$(curl -s -o /dev/null -w "%{http_code}" --max-time 15 "https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-runtime-ktx/2.8.6/lifecycle-runtime-ktx-2.8.6.module" || echo "curl-failed")
           echo "::error::google lifecycle-ktx HTTP $code"
+          for v in 1.6.4 1.7.3 1.8.1 1.9.0 1.10.2; do
+            gcode=$(curl -s -o /dev/null -w "%{http_code}" --max-time 15 "https://dl.google.com/dl/android/maven2/org/jetbrains/kotlinx/coroutines-android/$v/coroutines-android-$v.module" || echo "curl-failed")
+            echo "::error::GOOGLE coroutines-android $v .module HTTP $gcode"
+            gcode2=$(curl -s -o /dev/null -w "%{http_code}" --max-time 15 "https://dl.google.com/dl/android/maven2/org/jetbrains/kotlinx/coroutines-core/$v/coroutines-core-$v.module" || echo "curl-failed")
+            echo "::error::GOOGLE coroutines-core $v .module HTTP $gcode2"
+          done
 
       - name: Run unit tests
         run: |
