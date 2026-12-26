@@ -223,7 +223,7 @@ private fun BoxButton(label: String, icon: Int, onClick: () -> Unit, modifier: M
     Row(
         modifier.height(48.dp).clip(RoundedCornerShape(14.dp)).background(StudioColors.SurfaceElevated)
             .border(1.dp, StudioColors.GlassBorder, RoundedCornerShape(14.dp))
-            .clickable(onClick),
+            .clickable { onClick() },
         verticalAlignment = Alignment.CenterVertically,
         horizontalArrangement = Arrangement.Center,
     ) {

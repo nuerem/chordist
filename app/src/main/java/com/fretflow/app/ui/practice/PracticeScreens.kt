@@ -62,6 +62,7 @@ import com.fretflow.app.domain.engine.TempoRampController
 import com.fretflow.app.domain.model.Progression
 import com.fretflow.app.domain.model.StrumPattern
 import kotlin.math.roundToInt
+import kotlinx.coroutines.launch
 
 @Composable
 fun PracticeHubScreen(
