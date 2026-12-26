@@ -65,18 +65,14 @@ jobs:
       - name: Diagnose Maven availability
         run: |
           for v in 1.6.4 1.7.3 1.8.1 1.9.0 1.10.2; do
-            code=$(curl -s -o /dev/null -w "%{http_code}" --max-time 15 "https://repo.maven.apache.org/maven2/org/jetbrains/kotlinx/coroutines-android/$v/coroutines-android-$v.module" || echo "curl-failed")
-            echo "::error::coroutines-android $v .module HTTP $code"
-            code2=$(curl -s -o /dev/null -w "%{http_code}" --max-time 15 "https://repo1.maven.org/maven2/org/jetbrains/kotlinx/coroutines-android/$v/coroutines-android-$v.pom" || echo "curl-failed")
-            echo "::error::repo1 coroutines-android $v .pom HTTP $code2"
-          done
-          code=$(curl -s -o /dev/null -w "%{http_code}" --max-time 15 "https://dl.google.com/dl/android/maven2/androidx/lifecycle/lifecycle-runtime-ktx/2.8.6/lifecycle-runtime-ktx-2.8.6.module" || echo "curl-failed")
-          echo "::error::google lifecycle-ktx HTTP $code"
-          for v in 1.6.4 1.7.3 1.8.1 1.9.0 1.10.2; do
             gcode=$(curl -s -o /dev/null -w "%{http_code}" --max-time 15 "https://dl.google.com/dl/android/maven2/org/jetbrains/kotlinx/coroutines-android/$v/coroutines-android-$v.module" || echo "curl-failed")
-            echo "::error::GOOGLE coroutines-android $v .module HTTP $gcode"
-            gcode2=$(curl -s -o /dev/null -w "%{http_code}" --max-time 15 "https://dl.google.com/dl/android/maven2/org/jetbrains/kotlinx/coroutines-core/$v/coroutines-core-$v.module" || echo "curl-failed")
-            echo "::error::GOOGLE coroutines-core $v .module HTTP $gcode2"
+            echo "::error::GOOGLE coroutines-android $v module HTTP $gcode"
+          done
+          for v in 1.7.3 1.8.1 1.9.0; do
+            gcode=$(curl -s -o /dev/null -w "%{http_code}" --max-time 15 "https://dl.google.com/dl/android/maven2/org/jetbrains/kotlinx/coroutines-core/$v/coroutines-core-$v.module" || echo "curl-failed")
+            echo "::error::GOOGLE coroutines-core $v module HTTP $gcode"
+            gcode=$(curl -s -o /dev/null -w "%{http_code}" --max-time 15 "https://dl.google.com/dl/android/maven2/org/jetbrains/kotlinx/coroutines-core-jvm/$v/coroutines-core-jvm-$v.module" || echo "curl-failed")
+            echo "::error::GOOGLE coroutines-core-jvm $v module HTTP $gcode"
           done
 
       - name: Run unit tests
