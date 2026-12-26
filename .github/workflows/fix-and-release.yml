@@ -127,8 +127,7 @@ jobs:
           echo "$XMLTREE" | grep -q "uses-sdk" || { echo "::error::aapt2 xmltree FAILED or empty: $(echo "$XMLTREE" | head -3)"; exit 1; }
           MINLINE=$(echo "$XMLTREE" | grep -m1 "minSdkVersion" || true)
           echo "manifest minSdkVersion line: $MINLINE"
-          MINSDK=$(echo "$MINLINE" | grep -oE "0x[0-9a-fA-F]+" | tail -1)
-          [ -n "$MINSDK" ] || MINSDK=$(echo "$MINLINE" | grep -oE "[0-9]+[[:space:]]*$" | tr -d '[:space:]')
+          MINSDK=$(echo "$MINLINE" | sed -E 's/\([0-9xXa-fA-F]+\)//g' | grep -oE "0x[0-9a-fA-F]+|[0-9]+" | tail -1)
           case "$MINSDK" in
             0x1a|0x1A|26) echo "minSdk OK: $MINSDK" ;;
             *) echo "::error::badging: minSdkVersion != 26 (raw=[$MINSDK], line=[$MINLINE])"; exit 1 ;;
