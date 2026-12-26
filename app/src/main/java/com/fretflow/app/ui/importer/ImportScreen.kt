@@ -124,6 +124,7 @@ fun ImportScreen(container: AppContainer, onBack: () -> Unit, onOpenTabFile: (St
 
     fun shareAlphaTex(analysis: ImportAnalysis) {
         scope.launch(Dispatchers.IO) {
+          runCatching {
             val dir = File(context.cacheDir, "shared").apply { mkdirs() }
             val file = File(dir, "fretflow-import.alphatex")
             file.writeText(ImportAnalyzer.toAlphaTex(analysis))
@@ -137,6 +138,11 @@ fun ImportScreen(container: AppContainer, onBack: () -> Unit, onOpenTabFile: (St
             withContext(Dispatchers.Main) {
                 context.startActivity(Intent.createChooser(intent, "Share alphaTex lesson"))
             }
+          }.onFailure {
+            withContext(Dispatchers.Main) {
+                android.widget.Toast.makeText(context, "Could not share the file. It is saved in your tab library instead.", android.widget.Toast.LENGTH_LONG).show()
+            }
+          }
         }
     }
 

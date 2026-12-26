@@ -66,6 +66,7 @@ class AppContainer(context: Context) {
 
     fun checkForUpdatesNow(manual: Boolean = false) {
         scope.launch {
+          try {
             val prefs = updateStore.snapshot()
             val skipped = prefs.skippedVersion.ifBlank { null }
             when (val r = updateManager.checkForUpdate(BuildConfig.VERSION_NAME, skipped)) {
@@ -82,6 +83,12 @@ class AppContainer(context: Context) {
                 }
             }
             updateStore.markChecked()
+          } catch (t: Throwable) {
+            // Update checks are best-effort background work: never crash.
+            if (manual) {
+                android.widget.Toast.makeText(appContext, "Update check failed: ${t.message}", android.widget.Toast.LENGTH_LONG).show()
+            }
+          }
         }
     }
 
@@ -101,7 +108,9 @@ class AppContainer(context: Context) {
     }
 
     init {
-        guitarAudio.loadSamples()
-        guitarAudio.preloadFretted()
+        // Audio warm-up must never block or crash launch: samples load
+        // asynchronously and every failure falls back to synthesis.
+        runCatching { guitarAudio.loadSamples() }
+        runCatching { guitarAudio.preloadFretted() }
     }
 }

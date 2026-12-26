@@ -224,6 +224,21 @@ SONGS = [
 
 CHANGELOG = [
     {
+        "version": "2.0.1", "date": "2026-12-26", "codename": "Launch Guard",
+        "groups": {
+            "Bug Fixes": [
+                "Fixed FileProvider roots so update installs and tab sharing no longer fail",
+                "Made app startup defensive: audio warm-up, update checks and DI init can no longer crash launch",
+                "Guarded the importer share action so a sharing failure shows a message instead of closing the app",
+            ],
+            "Improvements": [
+                "Added a crash diagnostic screen with Copy Crash Log, Restart App and Clear App Data actions",
+                "Repository integrity gate and emulator launch smoke test now run in CI",
+            ],
+            "Assets": ["No asset changes; startup paths hardened only"],
+        },
+    },
+    {
         "version": "2.0.0", "date": "2026-12-26", "codename": "Follow-Along Studio",
         "groups": {
             "New Features": [

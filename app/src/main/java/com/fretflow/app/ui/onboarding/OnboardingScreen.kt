@@ -157,7 +157,7 @@ fun OnboardingScreen(container: AppContainer, onFinished: () -> Unit) {
                     ) {
                         if (option.artwork != null) {
                             val resId = remember(option.artwork) {
-                                context.resources.getIdentifier(option.artwork, "drawable", context.packageName)
+                                context.resources.getIdentifier(option.artwork.removeSuffix(".webp").removeSuffix(".png").removeSuffix(".jpg"), "drawable", context.packageName)
                             }
                             if (resId != 0) {
                                 Image(

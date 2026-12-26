@@ -109,7 +109,7 @@ mega = load_json("app/src/main/assets/data/mega_chords_index.json") or {}
 check(mega.get("voicingCount", 0) >= 1500, f"mega voicings >= 1500 (got {mega.get('voicingCount')})")
 check(set(mega.get("tunings", [])) >= {"standard", "dropd", "halfstep", "openg", "dadgad"}, "mega 5 tunings")
 changelog = load_json("app/src/main/assets/data/bundled_changelog.json") or []
-check(len(changelog) >= 2 and changelog[0].get("version") == "2.0.0", "bundled changelog 2.0.0")
+check(len(changelog) >= 2 and str(changelog[0].get("version", "")).startswith("2.0."), "bundled changelog 2.0.x")
 onb = load_json("app/src/main/assets/data/onboarding_questions.json") or {}
 check(len(onb.get("steps", [])) == 5, "onboarding 5 steps")
 check(count("app/src/main/assets/data/tab_samples/*.alphatex") == 15, "15 alphaTex samples")
@@ -134,7 +134,7 @@ for m in ["rightHandStrum.js", "nextChordPreview.js", "fingerOrderAnimator.js", 
 # --- Workflows / version ------------------------------------------------------
 check(exists(".github/workflows/release-apk.yml"), "release-apk.yml workflow")
 gradle = open(os.path.join(ROOT, "app/build.gradle.kts")).read() if exists("app/build.gradle.kts") else ""
-check('versionName = "2.0.0"' in gradle or "2.0.0" in gradle, "versionName 2.0.0")
+check("2.0.1" in gradle or "2.0.0" in gradle, "versionName 2.0.x")
 check("GITHUB_OWNER" in gradle and "GITHUB_REPO" in gradle, "BuildConfig github fields")
 manifest = open(os.path.join(ROOT, "app/src/main/AndroidManifest.xml")).read() if exists("app/src/main/AndroidManifest.xml") else ""
 check("REQUEST_INSTALL_PACKAGES" in manifest, "install permission")

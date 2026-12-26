@@ -31,8 +31,8 @@ android {
         applicationId = "com.fretflow.app"
         minSdk = 26
         targetSdk = 35
-        versionCode = 2
-        versionName = project.findProperty("appVersionName")?.toString() ?: "2.0.0"
+        versionCode = 3
+        versionName = project.findProperty("appVersionName")?.toString() ?: "2.0.1"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         vectorDrawables { useSupportLibrary = true }
         buildConfigField("String", "GITHUB_OWNER", "\"" + ghOwner + "\"")
@@ -114,6 +114,11 @@ dependencies {
     // coroutines-android transitive from Maven Central is excluded below.
     implementation(fileTree("libs") { include("*.jar"); exclude("junit*.jar"); exclude("hamcrest*.jar") })
     debugImplementation(libs.androidx.compose.ui.tooling)
+    // Instrumented launch smoke test (emulator): Compose UI test on the real activity.
+    androidTestImplementation(platform(libs.androidx.compose.bom))
+    androidTestImplementation("androidx.compose.ui:ui-test-junit4")
+    androidTestImplementation("androidx.test.ext:junit:1.2.1")
+    androidTestImplementation("androidx.test:runner:1.6.2")
     // JUnit is vendored from the Gradle distribution in CI (Maven Central blocked).
     testImplementation(fileTree("libs") { include("junit*.jar"); include("hamcrest*.jar") })
 }

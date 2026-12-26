@@ -7,6 +7,6 @@
         <item name="android:windowLightStatusBar">false</item>
     </style>
     <style name="Theme.FretFlow.Splash" parent="Theme.FretFlow">
-        <item name="android:windowBackground">@drawable/splash_background</item>
+        <item name="android:windowBackground">@color/studio_canvas</item>
     </style>
 </resources>

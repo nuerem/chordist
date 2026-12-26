@@ -32,7 +32,7 @@ jobs:
         run: |
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
             V="${{ inputs.version }}"
-            if [ -z "$V" ]; then V="2.0.0"; fi
+            if [ -z "$V" ]; then V="2.0.1"; fi
             echo "version=$V" >> "$GITHUB_OUTPUT"
             echo "tag=v$V" >> "$GITHUB_OUTPUT"
             echo "prerelease=${{ inputs.prerelease }}" >> "$GITHUB_OUTPUT"
