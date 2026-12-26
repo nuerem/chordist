@@ -44,7 +44,8 @@
                 <data android:mimeType="audio/*" />
             </intent-filter>
             <!-- Open tab files shared from file managers / browsers -->
-            <intent-filter android:label="@string/open_tab_label">
+            <!-- content/file schemes for shared tab files; not web links, so no host (AppLinkUrlError n/a) -->
+            <intent-filter android:label="@string/open_tab_label" tools:ignore="AppLinkUrlError">
                 <action android:name="android.intent.action.VIEW" />
                 <category android:name="android.intent.category.DEFAULT" />
                 <data android:scheme="content" />
