@@ -4,7 +4,6 @@ import android.content.Context
 import android.os.Build
 import android.os.VibrationEffect
 import android.os.Vibrator
-import android.os.VibratorManager
 import android.view.HapticFeedbackConstants
 import android.view.View
 
@@ -14,7 +13,12 @@ class Haptics(private val context: Context) {
 
     private val vibrator: Vibrator? by lazy {
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.S) {
-            (context.getSystemService(Context.VIBRATOR_MANAGER_SERVICE) as? VibratorManager)?.defaultVibrator
+            // String lookup: referencing the API-31 VibratorManager class from
+            // code that also runs on API 26-30 can trip class verification.
+            val manager = context.getSystemService("vibrator_manager")
+            runCatching {
+                manager?.javaClass?.getMethod("getDefaultVibrator")?.invoke(manager) as? Vibrator
+            }.getOrNull()
         } else {
             @Suppress("DEPRECATION")
             context.getSystemService(Context.VIBRATOR_SERVICE) as? Vibrator
