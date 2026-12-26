@@ -40,12 +40,15 @@ android {
     }
 }
 
-configurations.configureEach {
-    exclude(group = "org.jetbrains.kotlinx", module = "kotlinx-coroutines-android")
-    exclude(group = "org.jetbrains.kotlinx", module = "kotlinx-coroutines-core")
-    exclude(group = "org.jetbrains.kotlinx", module = "kotlinx-coroutines-core-jvm")
-    exclude(group = "org.jetbrains.kotlinx", module = "kotlinx-coroutines-core-js")
-}
+// Exclude only the app runtime/compile classpaths: KSP keeps its own
+// coroutines copy for processing, the APK ships the vendored SDK jar once.
+configurations.matching { it.name.contains("runtimeClasspath") || it.name.contains("compileClasspath") }
+    .configureEach {
+        exclude(group = "org.jetbrains.kotlinx", module = "kotlinx-coroutines-android")
+        exclude(group = "org.jetbrains.kotlinx", module = "kotlinx-coroutines-core")
+        exclude(group = "org.jetbrains.kotlinx", module = "kotlinx-coroutines-core-jvm")
+        exclude(group = "org.jetbrains.kotlinx", module = "kotlinx-coroutines-core-js")
+    }
 
 room {
     schemaDirectory("$projectDir/schemas")
