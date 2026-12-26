@@ -6,6 +6,23 @@ plugins {
     alias(libs.plugins.ksp)
 }
 
+// GitHub coordinates for the in-app updater: CI env wins, then the local
+// git remote, then the upstream defaults.
+val remoteUrl = runCatching {
+    providers.exec { commandLine("git", "remote", "get-url", "origin") }
+        .standardOutput.asText.get().trim()
+}.getOrDefault("")
+val remoteSlug = remoteUrl.removeSuffix(".git")
+    .substringAfterLast("github.com").substringAfterLast("github.com:")
+    .trimStart('/', ':')
+val slugParts = remoteSlug.split("/").filter { it.isNotBlank() }
+val ghOwner: String = System.getenv("GITHUB_OWNER")
+    ?: project.findProperty("githubOwner")?.toString()
+    ?: slugParts.getOrElse(slugParts.size - 2) { "nuerem" }
+val ghRepo: String = System.getenv("GITHUB_REPOSITORY")?.substringAfter("/")
+    ?: project.findProperty("githubRepo")?.toString()
+    ?: slugParts.getOrElse(slugParts.size - 1) { "chordist" }
+
 android {
     namespace = "com.fretflow.app"
     compileSdk = 35
@@ -14,14 +31,35 @@ android {
         applicationId = "com.fretflow.app"
         minSdk = 26
         targetSdk = 35
-        versionCode = 1
-        versionName = "1.0.0"
+        versionCode = 2
+        versionName = project.findProperty("appVersionName")?.toString() ?: "2.0.0"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         vectorDrawables { useSupportLibrary = true }
+        buildConfigField("String", "GITHUB_OWNER", "\"" + ghOwner + "\"")
+        buildConfigField("String", "GITHUB_REPO", "\"" + ghRepo + "\"")
+    }
+
+    // Release signing: environment-provided keystore when present, otherwise
+    // the debug key so the release APK is always installable.
+    val releaseKeystore = System.getenv("RELEASE_KEYSTORE")?.takeIf { it.isNotBlank() }
+    signingConfigs {
+        create("release") {
+            if (releaseKeystore != null) {
+                storeFile = file(releaseKeystore)
+                storePassword = System.getenv("RELEASE_STORE_PASSWORD") ?: ""
+                keyAlias = System.getenv("RELEASE_KEY_ALIAS") ?: ""
+                keyPassword = System.getenv("RELEASE_KEY_PASSWORD") ?: ""
+            }
+        }
     }
 
     buildTypes {
         release {
+            signingConfig = if (releaseKeystore != null) {
+                signingConfigs.getByName("release")
+            } else {
+                signingConfigs.getByName("debug")
+            }
             isMinifyEnabled = false
             proguardFiles(
                 getDefaultProguardFile("proguard-android-optimize.txt"),
@@ -34,7 +72,10 @@ android {
         targetCompatibility = JavaVersion.VERSION_17
     }
     kotlinOptions { jvmTarget = "17" }
-    buildFeatures { compose = true }
+    buildFeatures {
+        compose = true
+        buildConfig = true
+    }
     packaging {
         resources { excludes += "/META-INF/{AL2.0,LGPL2.1}" }
     }
@@ -71,6 +112,8 @@ dependencies {
     implementation(libs.androidx.datastore.preferences)
     // Coroutines core is vendored from the Android SDK in CI (see workflow);
     // coroutines-android transitive from Maven Central is excluded below.
-    implementation(fileTree("libs") { include("*.jar") })
+    implementation(fileTree("libs") { include("*.jar"); exclude("junit*.jar"); exclude("hamcrest*.jar") })
     debugImplementation(libs.androidx.compose.ui.tooling)
+    // JUnit is vendored from the Gradle distribution in CI (Maven Central blocked).
+    testImplementation(fileTree("libs") { include("junit*.jar"); include("hamcrest*.jar") })
 }

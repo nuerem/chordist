@@ -58,8 +58,16 @@ import org.json.JSONObject
 import java.io.File
 
 @Composable
-fun SettingsScreen(container: AppContainer, onBack: () -> Unit) {
+fun SettingsScreen(
+    container: AppContainer,
+    onBack: () -> Unit,
+    onOpenChangelog: () -> Unit = {},
+    onOpenLicenses: () -> Unit = {},
+    onOpenImporter: () -> Unit = {},
+) {
     val settings by container.settingsStore.settings.collectAsState(initial = com.fretflow.app.data.prefs.AppSettings())
+    val v2prefs by container.v2Prefs.prefs.collectAsState(initial = com.fretflow.app.data.prefs.V2Prefs())
+    val updatePrefs by container.updateStore.prefs.collectAsState(initial = com.fretflow.app.updater.UpdatePrefs())
     val scope = rememberCoroutineScope()
     val context = LocalContext.current
     val importLauncher = rememberLauncherForActivityResult(ActivityResultContracts.OpenDocument()) { uri ->
@@ -174,6 +182,47 @@ fun SettingsScreen(container: AppContainer, onBack: () -> Unit) {
                     Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
                         listOf(0.25f, 0.5f, 0.75f, 1.0f).forEach { v -> ChipLabel("${v}x", settings.autoStrumSpeed == v) { update { it.copy(autoStrumSpeed = v) } } }
                     }
+                }
+            }
+            SectionTitle("Finish, updates & licensing")
+            GlassCard(Modifier.fillMaxWidth()) {
+                Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
+                    Text("3D guitar finish", fontWeight = FontWeight.SemiBold)
+                    Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+                        com.fretflow.app.data.prefs.GuitarFinishes.ALL.forEach { (id, label) ->
+                            ChipLabel(label, v2prefs.guitarFinish == id) {
+                                scope.launch { container.v2Prefs.setFinish(id) }
+                                container.bridge3d.setFinish(id)
+                                container.haptics.tick()
+                            }
+                        }
+                    }
+                    Row(verticalAlignment = Alignment.CenterVertically) {
+                        Column(Modifier.weight(1f)) {
+                            Text("Auto-check for updates", fontWeight = FontWeight.SemiBold)
+                            Text("Silent GitHub Releases check at most once a day.", style = MaterialTheme.typography.bodySmall, color = StudioColors.TextSecondary)
+                        }
+                        Switch(checked = updatePrefs.autoCheckEnabled, onCheckedChange = { v ->
+                            scope.launch { container.updateStore.setAutoCheck(v) }
+                        }, colors = SwitchDefaults.colors(checkedThumbColor = Color.White, checkedTrackColor = StudioColors.Sapphire))
+                    }
+                    Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+                        BoxButton("Check for updates", icon = R.drawable.ic_spark, onClick = {
+                            android.widget.Toast.makeText(context, "Checking GitHub Releases...", android.widget.Toast.LENGTH_SHORT).show()
+                            container.checkForUpdatesNow(manual = true)
+                        }, modifier = Modifier.weight(1f))
+                        BoxButton("What's New", icon = R.drawable.ic_learn, onClick = onOpenChangelog, modifier = Modifier.weight(1f))
+                    }
+                    Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+                        BoxButton("Licenses", icon = R.drawable.ic_import, onClick = onOpenLicenses, modifier = Modifier.weight(1f))
+                        BoxButton("Importer & AI key", icon = R.drawable.ic_guitar, onClick = onOpenImporter, modifier = Modifier.weight(1f))
+                    }
+                    Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+                        BoxButton("Redo onboarding", icon = R.drawable.ic_loop, onClick = {
+                            scope.launch { container.v2Prefs.resetOnboarding() }
+                        }, modifier = Modifier.weight(1f))
+                    }
+                    Text("FretFlow 3D v${com.fretflow.app.BuildConfig.VERSION_NAME} - updates install in-place and keep all your progress.", style = MaterialTheme.typography.bodySmall, color = StudioColors.TextTertiary)
                 }
             }
             SectionTitle("Your data")

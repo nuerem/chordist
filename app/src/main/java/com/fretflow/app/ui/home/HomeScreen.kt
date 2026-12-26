@@ -58,6 +58,9 @@ fun HomeScreen(
     onOpenSettings: () -> Unit,
     onOpenStudio: () -> Unit,
     onOpenChords: () -> Unit,
+    onOpenSongs: () -> Unit = {},
+    onOpenTabs: () -> Unit = {},
+    onOpenImporter: () -> Unit = {},
 ) {
     val settings by container.settingsStore.settings.collectAsState(initial = com.fretflow.app.data.prefs.AppSettings())
     val sessions by container.practiceRepo.recent(120).collectAsState(initial = emptyList())
@@ -140,6 +143,17 @@ fun HomeScreen(
         Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
             QuickAction("3D Trainer", "Pose any chord hand", R.drawable.ic_3d, StudioColors.Sapphire, Modifier.weight(1f)) { onOpenStudio() }
             QuickAction("Chord Library", "145 chords, 3 voicings", R.drawable.ic_chords, StudioColors.SpruceAmber, Modifier.weight(1f)) { onOpenChords() }
+        }
+
+        RoadmapCard(container, onOpenSongs)
+
+        Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+            QuickAction("Song Library", "22 finishable songs", R.drawable.ic_learn, StudioColors.Sapphire, Modifier.weight(1f)) { onOpenSongs() }
+            QuickAction("Tab Player", "alphaTab + 3D sync", R.drawable.ic_chords, StudioColors.SpruceAmber, Modifier.weight(1f)) { onOpenTabs() }
+        }
+        Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+            QuickAction("Import Tutorial", "TikTok to 3D lesson", R.drawable.ic_import, StudioColors.Success, Modifier.weight(1f)) { onOpenImporter() }
+            QuickAction("Follow Along", "Freeze + ghost preview", R.drawable.ic_3d, StudioColors.Sapphire, Modifier.weight(1f)) { onOpenSongs() }
         }
 
         SectionTitle("Daily chord challenge", "One clean change, sixty seconds, counted honestly.")
@@ -243,3 +257,76 @@ private fun computeStreak(sessions: List<PracticeSessionEntity>): Int {
 
 private fun formatDay(millis: Long): String =
     SimpleDateFormat("MMM d", Locale.US).format(java.util.Date(millis))
+
+
+/** v2.0 four-week roadmap derived from the onboarding skill quiz. */
+@Composable
+private fun RoadmapCard(container: AppContainer, onOpenSongs: () -> Unit) {
+    val v2 by container.v2Prefs.prefs.collectAsState(initial = com.fretflow.app.data.prefs.V2Prefs())
+    var songsLoaded by remember { mutableStateOf<List<com.fretflow.app.domain.model.BeginnerSong>>(emptyList()) }
+    var onboarding by remember { mutableStateOf<com.fretflow.app.domain.model.OnboardingData?>(null) }
+    LaunchedEffect(Unit) {
+        songsLoaded = container.beginnerSongRepo.all()
+        onboarding = container.onboardingRepo.load()
+    }
+    val scoring = onboarding?.scoringFor(v2.skillLevel)
+    val firstSong = songsLoaded.firstOrNull { it.id == scoring?.firstSongId } ?: songsLoaded.firstOrNull()
+    val started = v2.roadmapStartedAt
+    val dayMs = 24L * 3600 * 1000
+    val daysIn = if (started > 0) ((System.currentTimeMillis() - started) / dayMs).toInt() else 0
+    val week = (daysIn / 7 + 1).coerceIn(1, 4)
+    val daily = when {
+        v2.dailyGoalMinutes > 0 -> v2.dailyGoalMinutes
+        scoring != null -> scoring.dailyTargetMinutes
+        else -> 15
+    }
+    val focusText = if (v2.focusGoals.isEmpty()) "first songs and steady strumming"
+    else v2.focusGoals.joinToString(", ")
+
+    GlassCard(Modifier.fillMaxWidth(), onClick = onOpenSongs) {
+        Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                Column(Modifier.weight(1f)) {
+                    Text("YOUR 4-WEEK ROADMAP", style = MaterialTheme.typography.labelSmall, color = StudioColors.Sapphire)
+                    Text("Week $week of 4 - $daily min/day", style = MaterialTheme.typography.titleMedium)
+                }
+                ChipLabelText(if (firstSong != null) "First song: ${firstSong.title}" else "Pick a first song")
+            }
+            val weeks = listOf(
+                1 to ("Foundations" to "First chords clean at ultra-slow speed. ${firstSong?.title ?: "Your first song"} with the 0.20x freeze mode."),
+                2 to ("Smooth changes" to "Anchor-finger transitions and the one-minute drill lock in your two-chord grooves."),
+                3 to ("Rhythm and tabs" to "Island strums, the beat ribbon and your first alphaTab exercises with 3D sync."),
+                4 to ("Full songs" to "Run whole songs end to end at target tempo, then import a tutorial of your own."),
+            )
+            weeks.forEach { (n, pair) ->
+                Row(verticalAlignment = Alignment.CenterVertically) {
+                    Box(
+                        Modifier.size(26.dp).clip(RoundedCornerShape(8.dp))
+                            .background(if (n == week) StudioColors.Sapphire else StudioColors.SurfaceElevated),
+                        contentAlignment = Alignment.Center,
+                    ) {
+                        Text("$n", fontSize = 12.sp, fontWeight = FontWeight.Bold,
+                            color = if (n == week) Color.White else StudioColors.TextSecondary)
+                    }
+                    Spacer(Modifier.width(10.dp))
+                    Column(Modifier.weight(1f)) {
+                        Text(pair.first, fontSize = 13.sp, fontWeight = FontWeight.SemiBold,
+                            color = if (n == week) MaterialTheme.colorScheme.onSurface else StudioColors.TextSecondary)
+                        Text(pair.second, fontSize = 11.5.sp, color = StudioColors.TextTertiary)
+                    }
+                }
+            }
+            Text("Focus: $focusText", style = MaterialTheme.typography.bodySmall, color = StudioColors.TextSecondary)
+        }
+    }
+}
+
+@Composable
+private fun ChipLabelText(text: String) {
+    Box(
+        Modifier.clip(RoundedCornerShape(999.dp)).background(StudioColors.Sapphire.copy(alpha = 0.20f))
+            .padding(horizontal = 10.dp, vertical = 5.dp),
+    ) {
+        Text(text, fontSize = 10.5.sp, fontWeight = FontWeight.Bold, color = MaterialTheme.colorScheme.onSurface)
+    }
+}

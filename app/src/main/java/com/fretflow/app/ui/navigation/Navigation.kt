@@ -26,6 +26,8 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -58,6 +60,15 @@ import com.fretflow.app.ui.practice.PracticeHubScreen
 import com.fretflow.app.ui.practice.ProgressionPlayerScreen
 import com.fretflow.app.ui.practice.TabEditorScreen
 import com.fretflow.app.ui.settings.SettingsScreen
+import com.fretflow.app.ui.songs.BeginnerSongsScreen
+import com.fretflow.app.ui.songs.SongDetailScreen
+import com.fretflow.app.ui.tabs.TabLibraryScreen
+import com.fretflow.app.ui.tabs.TabPlayerScreen
+import com.fretflow.app.ui.importer.ImportScreen
+import com.fretflow.app.ui.practice.FollowAlongScreen
+import com.fretflow.app.ui.update.ChangelogScreen
+import com.fretflow.app.ui.update.LicensesScreen
+import com.fretflow.app.ui.update.UpdateSheet
 import com.fretflow.app.ui.tuner.TunerScreen
 
 object Routes {
@@ -73,9 +84,20 @@ object Routes {
     const val METRONOME = "metronome"
     const val ONE_MINUTE = "oneMinute"
     const val TAB_EDITOR = "tabEditor"
+    const val SONGS = "songs"
+    const val TABS = "tabs"
+    const val IMPORT = "importer"
+    const val CHANGELOG = "changelog"
+    const val LICENSES = "licenses"
     fun lesson(id: String) = "lesson/$id"
     fun chord(id: String) = "chord/$id"
     fun progression(id: String) = "progression/$id"
+    fun song(id: String) = "song/$id"
+    fun followSong(id: String) = "followSong/$id"
+    fun followProg(id: String) = "followProg/$id"
+    fun tabSample(file: String) = "tabSample/$file"
+    fun tabSong(id: String) = "tabSong/$id"
+    fun tabFile(file: String) = "tabFile/$file"
 }
 
 private data class Tab(val route: String, val label: String, val icon: Int)
@@ -98,6 +120,14 @@ fun FretFlowScaffold(container: AppContainer) {
         )
     }
 
+    val pendingUpdate by container.pendingUpdate.collectAsState()
+    val importTick by container.importSignal.collectAsState()
+    LaunchedEffect(importTick) {
+        if (importTick > 0 && currentRoute != Routes.IMPORT) {
+            nav.navigate(Routes.IMPORT)
+        }
+    }
+
     Box(Modifier.fillMaxSize().background(MaterialTheme.colorScheme.background)) {
         Column(Modifier.fillMaxSize().statusBarsPadding()) {
             Box(Modifier.weight(1f).fillMaxSize()) {
@@ -106,7 +136,10 @@ fun FretFlowScaffold(container: AppContainer) {
                         HomeScreen(container, onOpenLesson = { nav.navigate(Routes.lesson(it)) },
                             onOpenSettings = { nav.navigate(Routes.SETTINGS) },
                             onOpenStudio = { nav.navigate(Routes.STUDIO) },
-                            onOpenChords = { nav.navigate(Routes.CHORDS) })
+                            onOpenChords = { nav.navigate(Routes.CHORDS) },
+                            onOpenSongs = { nav.navigate(Routes.SONGS) },
+                            onOpenTabs = { nav.navigate(Routes.TABS) },
+                            onOpenImporter = { nav.navigate(Routes.IMPORT) })
                     }
                     composable(Routes.LEARN) {
                         LearnScreen(container, onOpenLesson = { nav.navigate(Routes.lesson(it)) })
@@ -126,7 +159,12 @@ fun FretFlowScaffold(container: AppContainer) {
                             onOpenStudio = { nav.navigate(Routes.STUDIO) })
                     }
                     composable(Routes.TUNER) { TunerScreen(container) }
-                    composable(Routes.SETTINGS) { SettingsScreen(container, onBack = { nav.popBackStack() }) }
+                    composable(Routes.SETTINGS) {
+                        SettingsScreen(container, onBack = { nav.popBackStack() },
+                            onOpenChangelog = { nav.navigate(Routes.CHANGELOG) },
+                            onOpenLicenses = { nav.navigate(Routes.LICENSES) },
+                            onOpenImporter = { nav.navigate(Routes.IMPORT) })
+                    }
                     composable(Routes.lesson("{id}")) { entry ->
                         val id = entry.arguments?.getString("id") ?: ""
                         LessonDetailScreen(container, id, onBack = { nav.popBackStack() },
@@ -139,15 +177,64 @@ fun FretFlowScaffold(container: AppContainer) {
                     }
                     composable(Routes.progression("{id}")) { entry ->
                         val id = entry.arguments?.getString("id") ?: ""
-                        ProgressionPlayerScreen(container, id, onBack = { nav.popBackStack() })
+                        ProgressionPlayerScreen(container, id, onBack = { nav.popBackStack() },
+                            onFollowAlong3D = { nav.navigate(Routes.followProg(it)) })
                     }
                     composable(Routes.SCALES) { ScaleExplorerScreen(container, onBack = { nav.popBackStack() }) }
                     composable(Routes.REVERSE) { ReverseChordScreen(container, onBack = { nav.popBackStack() }, onOpenChord = { nav.navigate(Routes.chord(it)) }) }
                     composable(Routes.METRONOME) { MetronomeScreen(container, onBack = { nav.popBackStack() }) }
                     composable(Routes.ONE_MINUTE) { OneMinuteChangesScreen(container, onBack = { nav.popBackStack() }) }
                     composable(Routes.TAB_EDITOR) { TabEditorScreen(container, onBack = { nav.popBackStack() }) }
+                    composable(Routes.SONGS) {
+                        BeginnerSongsScreen(container, onBack = { nav.popBackStack() },
+                            onOpenSong = { nav.navigate(Routes.song(it)) })
+                    }
+                    composable(Routes.song("{id}")) { entry ->
+                        val id = entry.arguments?.getString("id") ?: ""
+                        SongDetailScreen(container, id, onBack = { nav.popBackStack() },
+                            onFollowAlong = { nav.navigate(Routes.followSong(it)) },
+                            onOpenTab = { nav.navigate(Routes.tabSong(it)) })
+                    }
+                    composable(Routes.TABS) {
+                        TabLibraryScreen(container, onBack = { nav.popBackStack() },
+                            onOpenSample = { nav.navigate(Routes.tabSample(it)) },
+                            onOpenFile = { nav.navigate(Routes.tabFile(it)) },
+                            onOpenImporter = { nav.navigate(Routes.IMPORT) })
+                    }
+                    composable(Routes.tabSample("{file}")) { entry ->
+                        val f = entry.arguments?.getString("file") ?: ""
+                        TabPlayerScreen(container, "sample:$f", onBack = { nav.popBackStack() },
+                            onOpenStudio = { nav.navigate(Routes.STUDIO) })
+                    }
+                    composable(Routes.tabSong("{id}")) { entry ->
+                        val id = entry.arguments?.getString("id") ?: ""
+                        TabPlayerScreen(container, "song:$id", onBack = { nav.popBackStack() },
+                            onOpenStudio = { nav.navigate(Routes.STUDIO) })
+                    }
+                    composable(Routes.tabFile("{file}")) { entry ->
+                        val f = entry.arguments?.getString("file") ?: ""
+                        TabPlayerScreen(container, "file:$f", onBack = { nav.popBackStack() },
+                            onOpenStudio = { nav.navigate(Routes.STUDIO) })
+                    }
+                    composable(Routes.IMPORT) {
+                        ImportScreen(container, onBack = { nav.popBackStack() },
+                            onOpenTabFile = { nav.navigate(Routes.tabFile(it)) })
+                    }
+                    composable(Routes.CHANGELOG) { ChangelogScreen(container, onBack = { nav.popBackStack() }) }
+                    composable(Routes.LICENSES) { LicensesScreen(onBack = { nav.popBackStack() }) }
+                    composable(Routes.followSong("{id}")) { entry ->
+                        val id = entry.arguments?.getString("id") ?: ""
+                        FollowAlongScreen(container, "song:$id", onBack = { nav.popBackStack() })
+                    }
+                    composable(Routes.followProg("{id}")) { entry ->
+                        val id = entry.arguments?.getString("id") ?: ""
+                        FollowAlongScreen(container, "prog:$id", onBack = { nav.popBackStack() })
+                    }
                     composable(Routes.STUDIO) { StudioScreen(container, onBack = { nav.popBackStack() }) }
                 }
+            }
+            pendingUpdate?.let { release ->
+                UpdateSheet(container, release, onDismiss = { container.pendingUpdate.value = null })
             }
             if (showPill) {
                 PillNav(tabs = tabs, current = currentRoute, onSelect = { route ->

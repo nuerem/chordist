@@ -3,7 +3,6 @@ name: Build FretFlow 3D APK
 on:
   push:
     branches: [main, master]
-    tags: ["v*"]
   pull_request:
     branches: [main, master]
   workflow_dispatch:
@@ -28,6 +27,9 @@ jobs:
 
       - name: Verify repository (zero emojis, assets, JSON, GLBs)
         run: python3 tools/verify_repo.py
+
+      - name: Verify v2.0 assets (images, datasets, licenses, packages)
+        run: python3 tools/verify_v2_assets.py
 
       - name: Set up JDK 17 (Temurin)
         uses: actions/setup-java@v4
@@ -77,6 +79,10 @@ jobs:
             find "$SDK_ROOT/cmdline-tools" -iname "*coroutines*" 2>/dev/null | head -20
             exit 1
           fi
+          # JUnit + Hamcrest for unit tests come from the Gradle distribution
+          # (Maven Central is unreachable in this environment).
+          find "$HOME/.gradle/wrapper" -name "junit-4*.jar" 2>/dev/null | head -1 | while read -r jar; do cp "$jar" app/libs/; echo "vendored $jar"; done
+          find "$HOME/.gradle/wrapper" -name "hamcrest-core-*.jar" 2>/dev/null | head -1 | while read -r jar; do cp "$jar" app/libs/; echo "vendored $jar"; done
           ls -lh app/libs
 
       - name: Run unit tests
@@ -117,22 +123,3 @@ jobs:
           if-no-files-found: error
           retention-days: 30
 
-  release:
-    name: Attach APK to GitHub Release
-    if: startsWith(github.ref, 'refs/tags/v')
-    needs: build
-    runs-on: ubuntu-latest
-    timeout-minutes: 20
-    steps:
-      - name: Download APK artifact
-        uses: actions/download-artifact@v4
-        with:
-          name: FretFlow3D-debug
-          path: dist
-
-      - name: Attach to release
-        uses: softprops/action-gh-release@v2
-        with:
-          files: dist/FretFlow3D-debug.apk
-          fail_on_unmatched_files: true
-          generate_release_notes: true

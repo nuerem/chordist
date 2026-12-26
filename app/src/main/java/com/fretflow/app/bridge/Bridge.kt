@@ -18,6 +18,11 @@ sealed interface WebEvent {
     data class StringPlucked(val stringIndex: Int, val fret: Int, val velocity: Float) : WebEvent
     data class CameraChanged(val camera: String) : WebEvent
     data class WebglUnavailable(val message: String) : WebEvent
+    // v2.0 right-hand rig + finger-order animator events (JS -> Kotlin)
+    data class RightHandString(val stringIndex: Int, val velocity: Float) : WebEvent
+    data class FingerPlaced(val stringIndex: Int, val finger: Int) : WebEvent
+    data object FingerOrderDone : WebEvent
+    data class FinishApplied(val finish: String) : WebEvent
 }
 
 /**
@@ -35,6 +40,10 @@ class FretFlowBridge(private val onEvent: (WebEvent) -> Unit) {
             "stringPlucked" -> onEvent(WebEvent.StringPlucked(obj.optInt("stringIndex"), obj.optInt("fret"), obj.optDouble("velocity", 1.0).toFloat()))
             "cameraChanged" -> onEvent(WebEvent.CameraChanged(obj.optString("camera", "player")))
             "webglUnavailable" -> onEvent(WebEvent.WebglUnavailable(obj.optString("message")))
+            "rightHandString" -> onEvent(WebEvent.RightHandString(obj.optInt("stringIndex"), obj.optDouble("velocity", 1.0).toFloat()))
+            "fingerPlaced" -> onEvent(WebEvent.FingerPlaced(obj.optInt("stringIndex"), obj.optInt("finger")))
+            "fingerOrderDone" -> onEvent(WebEvent.FingerOrderDone)
+            "finishApplied" -> onEvent(WebEvent.FinishApplied(obj.optString("finish", "sitka")))
         }
     }
 }
@@ -111,6 +120,36 @@ class Guitar3DBridge {
         dispatch(JSONObject().put("type", "pluck").put("stringIndex", stringIdx).put("velocity", velocity.toDouble()).toString())
     fun playTabStep(stringIdx: Int, fret: Int, velocity: Float = 0.95f) =
         dispatch(JSONObject().put("type", "tabStep").put("string", stringIdx + 1).put("fret", fret).put("velocity", velocity.toDouble()).toString())
+    // ---- v2.0 commands (handled by window.FretFlowV2 in v2bridge.js) ----
+    fun setFinish(finish: String) =
+        dispatch(JSONObject().put("type", "finish").put("finish", finish).toString())
+
+    fun rightHandGesture(gesture: String, velocity: Float = 1f, duration: Float = 0.34f) =
+        dispatch(JSONObject().apply {
+            put("type", "rightHand"); put("gesture", gesture)
+            put("velocity", velocity.toDouble()); put("duration", duration.toDouble())
+        }.toString())
+
+    fun setNextChord(frets: List<Int>, fingers: List<Int>, barreFret: Int = 0) =
+        dispatch(JSONObject().apply {
+            put("type", "nextChord")
+            put("frets", JSONArray(frets)); put("fingers", JSONArray(fingers))
+            put("barreFret", barreFret)
+        }.toString())
+
+    fun clearNextChord() =
+        dispatch(JSONObject().put("type", "clearNext").toString())
+
+    fun animateFingerOrder(frets: List<Int>, fingers: List<Int>, barreFret: Int = 0, speedScale: Float = 1f) =
+        dispatch(JSONObject().apply {
+            put("type", "animateOrder")
+            put("frets", JSONArray(frets)); put("fingers", JSONArray(fingers))
+            put("barreFret", barreFret); put("speedScale", speedScale.toDouble())
+        }.toString())
+
+    fun cancelFingerOrder() =
+        dispatch(JSONObject().put("type", "cancelOrder").toString())
+
     fun setAutoStrum(enabled: Boolean, bpm: Int, directionDown: Boolean = true, speedRatio: Float = 1f, subdivision: Int = 1) =
         dispatch(JSONObject().apply {
             put("type", "autoStrum"); put("enabled", enabled); put("bpm", bpm)

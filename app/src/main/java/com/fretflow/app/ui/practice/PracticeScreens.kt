@@ -141,7 +141,12 @@ private fun HubTile(title: String, sub: String, icon: Int, tint: Color, modifier
 }
 
 @Composable
-fun ProgressionPlayerScreen(container: AppContainer, progressionId: String, onBack: () -> Unit) {
+fun ProgressionPlayerScreen(
+    container: AppContainer,
+    progressionId: String,
+    onBack: () -> Unit,
+    onFollowAlong3D: ((String) -> Unit)? = null,
+) {
     var progression by remember { mutableStateOf<Progression?>(null) }
     var chords by remember { mutableStateOf<Map<String, com.fretflow.app.domain.model.Chord>>(emptyMap()) }
     var patterns by remember { mutableStateOf<List<StrumPattern>>(emptyList()) }
@@ -272,7 +277,7 @@ fun ProgressionPlayerScreen(container: AppContainer, progressionId: String, onBa
             Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
                 ChipLabel("Tempo ramp +5/4 bars", ramp) { ramp = !ramp }
                 ChipLabel("Count-in $countIn", countIn > 0) { countIn = if (countIn == 0) 4 else 0 }
-                listOf(0.25f, 0.5f, 0.75f, 1f).forEach { v -> ChipLabel("${v}x", speedRatio == v) { speedRatio = v } }
+                listOf(0.2f, 0.35f, 0.5f, 0.75f, 1f, 1.25f).forEach { v -> ChipLabel("${v}x", speedRatio == v) { speedRatio = v } }
             }
             LazyRow(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
                 items(patterns) { pat -> ChipLabel(pat.name.take(18), selectedPatternId == pat.id) { selectedPatternId = pat.id } }
@@ -302,6 +307,13 @@ fun ProgressionPlayerScreen(container: AppContainer, progressionId: String, onBa
                         }
                     }.padding(horizontal = 16.dp), contentAlignment = Alignment.Center) {
                     Text("Strum chord", fontWeight = FontWeight.Bold, fontSize = 13.sp)
+                }
+            }
+            if (onFollowAlong3D != null) {
+                Box(Modifier.fillMaxWidth().height(48.dp).clip(RoundedCornerShape(14.dp)).background(StudioColors.Sapphire)
+                    .clickable { onFollowAlong3D(progressionId) }
+                    .padding(horizontal = 16.dp), contentAlignment = Alignment.Center) {
+                    Text("Follow along in 3D (freeze + ghost preview)", color = Color.White, fontWeight = FontWeight.Bold, fontSize = 13.sp)
                 }
             }
             Text("Session ${elapsed / 60}:${(elapsed % 60).toString().padStart(2, '0')} - best BPMs save per progression on Home history.",

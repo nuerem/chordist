@@ -1,0 +1,57 @@
+[
+ {
+  "version": "2.0.0",
+  "date": "2026-12-26",
+  "codename": "Follow-Along Studio",
+  "groups": {
+   "New Features": [
+    "Step-by-Step Follow-Along playback with 0.20x ultra-slow speeds, freeze-on-change and look-ahead ghost previews",
+    "Articulated 3D right hand with pick, down/up/mute/arpeggio/palm-mute gestures and velocity trails",
+    "Beginner Songs Library: 22 structured tutorials from Chasing Cars to Greensleeves",
+    "5-step Skill Assessment onboarding with a personalised 4-week roadmap on Home",
+    "TikTok / video share importer: offline chord-and-beat analysis, manual timestamp tagging, and optional Gemini breakdown with your own key",
+    "Interactive tab engine (alphaTab + VexFlow bundled offline) with 3D fretboard sync",
+    "Mega chord database: 1,500+ voicings across five tunings from the open chords-db",
+    "GitHub Releases auto-updater with in-app downloads, checksum verification and What's New history",
+    "Five selectable guitar finishes and ten metallic achievement badges"
+   ],
+   "Improvements": [
+    "Hero studio-rendered app icon across every launcher density",
+    "Expanded slow-motion range down to 0.20x with pitch-preserved scheduling",
+    "Mic Wait-For-Me mode that holds playback until your strum matches",
+    "Open-source licenses screen with full attribution"
+   ],
+   "Bug Fixes": [
+    "YIN tuner median smoothing now rejects octave jumps on the low E string",
+    "Barre marker rendering at frets above 12 in large diagrams",
+    "Loop Trainer count-in no longer drifts when tempo ramp is enabled"
+   ],
+   "Assets": [
+    "47 new generated images: onboarding art, song covers, technique guides, finishes, badges",
+    "15 playable alphaTex practice and song exercises",
+    "Bundled changelog fallback for fully offline What's New"
+   ]
+  }
+ },
+ {
+  "version": "1.0.1",
+  "date": "2026-12-26",
+  "codename": "First Fret",
+  "groups": {
+   "New Features": [
+    "Photoreal 3D dreadnought studio with articulated left hand",
+    "145 chords, 46 scales, 20 lessons, YIN chromatic tuner",
+    "Loop Trainer, metronome, one-minute changes drill and TAB editor"
+   ],
+   "Improvements": [
+    "Offline-first: zero accounts, zero ads, everything in one APK"
+   ],
+   "Bug Fixes": [
+    "Initial release hardening from closed beta feedback"
+   ],
+   "Assets": [
+    "Procedural PBR woods, GLB guitar and hand rig, Karplus-Strong samples"
+   ]
+  }
+ }
+]

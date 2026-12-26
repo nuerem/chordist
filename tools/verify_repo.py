@@ -26,6 +26,8 @@ EMOJI_RE = re.compile(
 TEXT_EXTS = {".kt", ".kts", ".xml", ".js", ".html", ".css", ".json", ".yml",
              ".yaml", ".py", ".md", ".toml", ".properties", ".pro"}
 
+VENDOR_MARKERS = ("/vendor/", "\\vendor\\")
+
 def scan_emojis():
     count = 0
     for dirpath, dirs, files in os.walk(ROOT):
@@ -36,6 +38,12 @@ def scan_emojis():
             if os.path.splitext(name)[1] not in TEXT_EXTS:
                 continue
             path = os.path.join(dirpath, name)
+            # Vendored third-party bundles (three.js, alphaTab, VexFlow) are
+            # upstream code; SMuFL music glyphs inside them are notation
+            # data, not authored emoji. Their licenses ship alongside.
+            norm = "/" + path.replace(os.path.sep, "/")
+            if any(m in norm for m in VENDOR_MARKERS):
+                continue
             try:
                 text = open(path, encoding="utf-8").read()
             except (UnicodeDecodeError, OSError):

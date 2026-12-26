@@ -44,7 +44,9 @@ export function installBridge(handlers) {
       case 'pluck': handlers.pluckString(msg.stringIndex, msg.velocity); break;
       case 'tabStep': handlers.playTabStep(msg); break;
       case 'autoStrum': handlers.setAutoStrum(msg); break;
-      default: break;
+      default:
+        if (window.FretFlowV2) window.FretFlowV2.handle(msg);
+        break;
     }
   };
   emit('ready', { version: 1 });

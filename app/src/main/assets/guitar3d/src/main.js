@@ -10,6 +10,7 @@ import { FretMarkers } from './fretMarkers.js';
 import { StrumRibbon } from './strumRibbon.js';
 import { CameraRig } from './cameraRig.js';
 import { installBridge, emit } from './bridge.js';
+import { initV2 } from './v2bridge.js';
 
 const $ = (id) => document.getElementById(id);
 const OPEN_AUDIO = [
@@ -63,6 +64,7 @@ async function boot() {
 
   const ribbon = new StrumRibbon();
   guitarGroup.add(ribbon.group);
+  const v2 = initV2({ mats, hand, guitarGroup, emit });
 
   const rig = new CameraRig(camera, canvas);
   rig.goTo('player', true);
@@ -289,6 +291,7 @@ async function boot() {
     markers.update(t);
     ribbon.update(dt);
     rig.update(dt);
+    v2.update(dt, t);
     renderer.render(scene, camera);
   }
   loop();

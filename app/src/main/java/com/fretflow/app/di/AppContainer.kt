@@ -15,6 +15,19 @@ import com.fretflow.app.data.repository.LessonRepository
 import com.fretflow.app.data.repository.PracticeRepository
 import com.fretflow.app.data.repository.ScaleRepository
 import com.fretflow.app.data.repository.SongRepository
+import com.fretflow.app.data.prefs.V2PrefsStore
+import com.fretflow.app.data.repository.BeginnerSongRepository
+import com.fretflow.app.data.repository.ChangelogRepository
+import com.fretflow.app.data.repository.MegaChordRepository
+import com.fretflow.app.data.repository.OnboardingRepository
+import com.fretflow.app.data.repository.TabSampleRepository
+import com.fretflow.app.BuildConfig
+import com.fretflow.app.updater.AppRelease
+import com.fretflow.app.updater.GitHubUpdateManager
+import com.fretflow.app.updater.UpdateCheck
+import com.fretflow.app.updater.UpdateStore
+import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.launch
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.SupervisorJob
 
@@ -36,6 +49,47 @@ class AppContainer(context: Context) {
     val lessonRepo = LessonRepository(jsonLoader)
     val songRepo = SongRepository(jsonLoader, database)
     val practiceRepo = PracticeRepository(database)
+
+    // v2.0: songs library, mega chords, tab samples, onboarding, updater.
+    val beginnerSongRepo = BeginnerSongRepository(jsonLoader)
+    val changelogRepo = ChangelogRepository(jsonLoader)
+    val onboardingRepo = OnboardingRepository(jsonLoader)
+    val megaChordRepo = MegaChordRepository(jsonLoader)
+    val tabSampleRepo = TabSampleRepository(appContext)
+    val v2Prefs = V2PrefsStore(appContext)
+    val updateStore = UpdateStore(appContext)
+    val updateManager = GitHubUpdateManager()
+
+    /** v2.0: update sheet target + share-intent navigation signal. */
+    val pendingUpdate = MutableStateFlow<AppRelease?>(null)
+    val importSignal = MutableStateFlow(0)
+
+    fun checkForUpdatesNow(manual: Boolean = false) {
+        scope.launch {
+            val prefs = updateStore.snapshot()
+            val skipped = prefs.skippedVersion.ifBlank { null }
+            when (val r = updateManager.checkForUpdate(BuildConfig.VERSION_NAME, skipped)) {
+                is UpdateCheck.Available -> pendingUpdate.value = r.release
+                is UpdateCheck.Failed -> if (manual) {
+                    android.widget.Toast.makeText(appContext, r.message, android.widget.Toast.LENGTH_LONG).show()
+                }
+                UpdateCheck.UpToDate -> if (manual) {
+                    android.widget.Toast.makeText(
+                        appContext,
+                        "FretFlow 3D v${BuildConfig.VERSION_NAME} is up to date.",
+                        android.widget.Toast.LENGTH_SHORT,
+                    ).show()
+                }
+            }
+            updateStore.markChecked()
+        }
+    }
+
+    fun maybeSilentUpdateCheck() {
+        scope.launch {
+            if (updateStore.isCheckDue(updateStore.snapshot())) checkForUpdatesNow()
+        }
+    }
 
     val guitarAudio = GuitarAudioEngine(appContext, scope)
     val bridge3d = Guitar3DBridge()

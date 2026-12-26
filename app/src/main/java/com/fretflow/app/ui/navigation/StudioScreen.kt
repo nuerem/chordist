@@ -47,6 +47,7 @@ import com.fretflow.app.domain.model.CameraView
 import com.fretflow.app.domain.model.Chord
 import com.fretflow.app.domain.model.HandStyle
 import com.fretflow.app.domain.model.HighlightMode
+import kotlinx.coroutines.launch
 
 /**
  * Immersive fullscreen 3D trainer: the Three.js studio with native controls
@@ -66,6 +67,8 @@ fun StudioScreen(container: AppContainer, onBack: () -> Unit) {
     var exposure by remember { mutableStateOf(1.12f) }
     var speed by remember { mutableStateOf(1.0f) }
     var status by remember { mutableStateOf("Loading studio...") }
+    val v2prefs by container.v2Prefs.prefs.collectAsState(initial = com.fretflow.app.data.prefs.V2Prefs())
+    var finish by remember { mutableStateOf("sitka") }
 
     LaunchedEffect(Unit) {
         chords = container.chordRepo.all()
@@ -87,6 +90,13 @@ fun StudioScreen(container: AppContainer, onBack: () -> Unit) {
                     val fret = c?.voicings?.getOrNull(voicingIndex)?.frets?.getOrElse(ev.stringIndex) { 0 } ?: 0
                     if (fret >= 0) container.guitarAudio.playString(ev.stringIndex, fret, 0.95f)
                 }
+                is WebEvent.RightHandString -> {
+                    val c = selectedChord
+                    val fret = c?.voicings?.getOrNull(voicingIndex)?.frets?.getOrElse(ev.stringIndex) { 0 } ?: 0
+                    container.guitarAudio.playString(ev.stringIndex, if (fret < 0) 0 else fret, ev.velocity.coerceIn(0.2f, 1.2f))
+                }
+                is WebEvent.FingerPlaced -> container.haptics.tick()
+                is WebEvent.FinishApplied -> status = "Finish: ${com.fretflow.app.data.prefs.GuitarFinishes.label(ev.finish)}"
                 is WebEvent.WebglUnavailable -> status = "3D unavailable on this device - audio still works."
                 else -> Unit
             }
@@ -110,6 +120,10 @@ fun StudioScreen(container: AppContainer, onBack: () -> Unit) {
     LaunchedEffect(mirror) { container.bridge3d.setMirror(mirror) }
     LaunchedEffect(exposure) { container.bridge3d.setExposure(exposure) }
     LaunchedEffect(settings.fretFocusLighting) { container.bridge3d.setFretFocus(settings.fretFocusLighting) }
+    LaunchedEffect(v2prefs.guitarFinish) {
+        finish = v2prefs.guitarFinish
+        container.bridge3d.setFinish(finish)
+    }
 
     Column(Modifier.fillMaxSize().background(StudioColors.Canvas)) {
         Row(
@@ -144,7 +158,7 @@ fun StudioScreen(container: AppContainer, onBack: () -> Unit) {
                 }
             }
             Row(horizontalArrangement = Arrangement.spacedBy(6.dp), verticalAlignment = Alignment.CenterVertically) {
-                listOf(0.25f to "0.25x", 0.5f to "0.5x", 0.75f to "0.75x", 1.0f to "1.0x").forEach { (v, label) ->
+                listOf(0.20f to "0.20x", 0.35f to "0.35x", 0.5f to "0.5x", 0.75f to "0.75x", 1.0f to "1.0x", 1.25f to "1.25x").forEach { (v, label) ->
                     ChipLabel(label, speed == v) { speed = v }
                 }
                 Spacer(Modifier.width(6.dp))
@@ -171,6 +185,25 @@ fun StudioScreen(container: AppContainer, onBack: () -> Unit) {
             }
             Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
                 HighlightMode.entries.forEach { h -> ChipLabel(h.label, highlight == h) { highlight = h } }
+            }
+            Row(horizontalArrangement = Arrangement.spacedBy(6.dp), verticalAlignment = Alignment.CenterVertically) {
+                Text("Right hand", fontSize = 12.sp, color = StudioColors.TextSecondary, modifier = Modifier.width(70.dp))
+                ChipLabel("Down", false) { container.bridge3d.rightHandGesture("down", 1f, 0.34f) }
+                ChipLabel("Up", false) { container.bridge3d.rightHandGesture("up", 0.85f, 0.34f) }
+                ChipLabel("Mute", false) { container.bridge3d.rightHandGesture("mute", 0.7f, 0.3f) }
+                ChipLabel("Arpeggio", false) { container.bridge3d.rightHandGesture("arpeggio", 0.95f, 0.9f) }
+                ChipLabel("Palm-mute", false) { container.bridge3d.rightHandGesture("palmMute", 0.8f, 0.4f) }
+            }
+            Row(horizontalArrangement = Arrangement.spacedBy(6.dp), verticalAlignment = Alignment.CenterVertically) {
+                Text("Finish", fontSize = 12.sp, color = StudioColors.TextSecondary, modifier = Modifier.width(70.dp))
+                com.fretflow.app.data.prefs.GuitarFinishes.ALL.forEach { (id, label) ->
+                    ChipLabel(label, finish == id) {
+                        finish = id
+                        container.bridge3d.setFinish(id)
+                        container.scope.launch { container.v2Prefs.setFinish(id) }
+                        container.haptics.tick()
+                    }
+                }
             }
             Row(verticalAlignment = Alignment.CenterVertically) {
                 Text("Exposure", fontSize = 12.sp, color = StudioColors.TextSecondary, modifier = Modifier.width(64.dp))

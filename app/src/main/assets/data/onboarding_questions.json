@@ -1,0 +1,182 @@
+{
+ "version": 1,
+ "steps": [
+  {
+   "id": "experience",
+   "title": "Where are you starting from?",
+   "subtitle": "No wrong answers - this picks your first lesson.",
+   "multiSelect": false,
+   "options": [
+    {
+     "id": "never",
+     "title": "Never Held a Guitar",
+     "subtitle": "Absolute beginner - start at Lesson 1",
+     "artwork": "onboard_skill_beginner.webp",
+     "skillLevel": "ABSOLUTE_BEGINNER",
+     "startLessonId": "l01-holding"
+    },
+    {
+     "id": "novice",
+     "title": "Know 2-4 Basic Chords",
+     "subtitle": "Em, Am and friends are starting to stick",
+     "artwork": "onboard_skill_novice.webp",
+     "skillLevel": "NOVICE",
+     "startLessonId": "l03-em-am"
+    },
+    {
+     "id": "intermediate",
+     "title": "Can Strum Full Songs",
+     "subtitle": "Early intermediate - barre chords are next",
+     "artwork": "onboard_skill_intermediate.webp",
+     "skillLevel": "EARLY_INTERMEDIATE",
+     "startLessonId": "l12-f-barre"
+    },
+    {
+     "id": "returning",
+     "title": "Comfortable & Coming Back",
+     "subtitle": "Tabs, speed and songs are the goal",
+     "artwork": "onboard_skill_intermediate.webp",
+     "skillLevel": "INTERMEDIATE",
+     "startLessonId": "l17-tab"
+    }
+   ]
+  },
+  {
+   "id": "guitarType",
+   "title": "What are you playing?",
+   "subtitle": "We tune the 3D body tone and finish to match.",
+   "multiSelect": false,
+   "options": [
+    {
+     "id": "steel",
+     "title": "Steel-String Acoustic",
+     "subtitle": "Bright dreadnought voice",
+     "artwork": "onboard_acoustic_guitar.webp",
+     "bodyTone": "DREADNOUGHT"
+    },
+    {
+     "id": "nylon",
+     "title": "Classical / Nylon",
+     "subtitle": "Warm, round and forgiving",
+     "artwork": "onboard_electric_classical.webp",
+     "bodyTone": "NYLON"
+    },
+    {
+     "id": "electric",
+     "title": "Electric or Undecided",
+     "subtitle": "Bright folk voicing as a neutral start",
+     "artwork": "onboard_welcome.webp",
+     "bodyTone": "FOLK"
+    }
+   ]
+  },
+  {
+   "id": "dominantHand",
+   "title": "Which hand frets?",
+   "subtitle": "Left-handed players fret with the right - we mirror the 3D view instantly.",
+   "multiSelect": false,
+   "options": [
+    {
+     "id": "right",
+     "title": "Right-Handed Guitarist",
+     "subtitle": "Left hand on the fretboard (standard)",
+     "leftHanded": false
+    },
+    {
+     "id": "left",
+     "title": "Left-Handed Guitarist",
+     "subtitle": "Mirror mode flips guitar, hand and camera",
+     "leftHanded": true
+    }
+   ]
+  },
+  {
+   "id": "dailyGoal",
+   "title": "Your daily practice goal",
+   "subtitle": "Small and daily beats heroic and never.",
+   "multiSelect": false,
+   "options": [
+    {
+     "id": "g5",
+     "title": "5 minutes",
+     "subtitle": "A song a day keeps the calluses",
+     "dailyGoalMinutes": 5
+    },
+    {
+     "id": "g10",
+     "title": "10 minutes",
+     "subtitle": "Steady starter rhythm",
+     "dailyGoalMinutes": 10
+    },
+    {
+     "id": "g20",
+     "title": "20 minutes",
+     "subtitle": "Real progress territory",
+     "dailyGoalMinutes": 20
+    },
+    {
+     "id": "g30",
+     "title": "30+ minutes",
+     "subtitle": "Roadmap will assume daily sessions",
+     "dailyGoalMinutes": 30
+    }
+   ]
+  },
+  {
+   "id": "focusGoals",
+   "title": "What do you want first?",
+   "subtitle": "Pick any - your 4-week roadmap follows these.",
+   "multiSelect": true,
+   "options": [
+    {
+     "id": "songs",
+     "title": "Learn First Songs",
+     "subtitle": "Chasing Cars and friends, end to end"
+    },
+    {
+     "id": "strumming",
+     "title": "Master Strumming",
+     "subtitle": "Island grooves and clean rhythm"
+    },
+    {
+     "id": "tabs",
+     "title": "Read Guitar Tabs",
+     "subtitle": "TAB notation fluency"
+    },
+    {
+     "id": "barre",
+     "title": "Barre Chords",
+     "subtitle": "The F-chord mountain, climbed"
+    },
+    {
+     "id": "fingerpicking",
+     "title": "Fingerpicking",
+     "subtitle": "P-I-M-A patterns and Travis thumb"
+    },
+    {
+     "id": "tiktok",
+     "title": "Import TikTok Tutorials",
+     "subtitle": "Turn shared videos into 3D lessons"
+    }
+   ]
+  }
+ ],
+ "scoring": {
+  "ABSOLUTE_BEGINNER": {
+   "firstSongId": "horse-with-no-name",
+   "dailyTargetMinutes": 10
+  },
+  "NOVICE": {
+   "firstSongId": "chasing-cars",
+   "dailyTargetMinutes": 15
+  },
+  "EARLY_INTERMEDIATE": {
+   "firstSongId": "stand-by-me",
+   "dailyTargetMinutes": 20
+  },
+  "INTERMEDIATE": {
+   "firstSongId": "knockin-heaven",
+   "dailyTargetMinutes": 25
+  }
+ }
+}

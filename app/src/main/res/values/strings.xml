@@ -1,6 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">FretFlow 3D</string>
+    <string name="share_import_label">Import to FretFlow</string>
+    <string name="open_tab_label">Open tab in FretFlow</string>
     <string name="tagline">Learn guitar in your hands, in 3D.</string>
     <string name="nav_home">Home</string>
     <string name="nav_learn">Learn</string>

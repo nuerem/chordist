@@ -1,0 +1,1932 @@
+[
+ {
+  "id": "chasing-cars",
+  "title": "Chasing Cars",
+  "styleNote": "Snow Patrol style - three-chord drone pop",
+  "difficulty": 1,
+  "targetBpm": 104,
+  "starterBpm": 45,
+  "capo": 0,
+  "strumPatternId": "down-quarters",
+  "coverAsset": "song_cover_chasing_horizon.webp",
+  "xp": 150,
+  "minutes": 18,
+  "progressionLoop": [
+   "Aadd9",
+   "Eadd9",
+   "Dadd9",
+   "F#m7"
+  ],
+  "sections": [
+   {
+    "name": "Intro drone",
+    "bars": [
+     {
+      "chord": "Aadd9",
+      "beats": 4
+     },
+     {
+      "chord": "Eadd9",
+      "beats": 4
+     },
+     {
+      "chord": "Dadd9",
+      "beats": 4
+     },
+     {
+      "chord": "F#m7",
+      "beats": 4
+     }
+    ]
+   },
+   {
+    "name": "Verse",
+    "bars": [
+     {
+      "chord": "Aadd9",
+      "beats": 4
+     },
+     {
+      "chord": "Eadd9",
+      "beats": 4
+     },
+     {
+      "chord": "Dadd9",
+      "beats": 4
+     },
+     {
+      "chord": "F#m7",
+      "beats": 4
+     }
+    ]
+   },
+   {
+    "name": "Chorus lift",
+    "bars": [
+     {
+      "chord": "Aadd9",
+      "beats": 4
+     },
+     {
+      "chord": "Eadd9",
+      "beats": 4
+     },
+     {
+      "chord": "Dadd9",
+      "beats": 4
+     },
+     {
+      "chord": "F#m7",
+      "beats": 4
+     }
+    ]
+   }
+  ],
+  "coaching": [
+   "The whole song is one loop - set it and forget it. Your left hand barely moves between Aadd9 and Eadd9.",
+   "Start at the 45 BPM starter mode with plain down-strums. Speed is the last ingredient, not the first.",
+   "Slide the ring and pinky together as one unit between shapes; index and middle stay planted."
+  ],
+  "transitions": [
+   {
+    "from": "Aadd9",
+    "to": "Eadd9",
+    "anchorFinger": 2,
+    "tip": "Fingers 2 and 3 slide one string down as a pair - the shape never breaks apart."
+   },
+   {
+    "from": "Dadd9",
+    "to": "F#m7",
+    "anchorFinger": 1,
+    "tip": "Keep the index glued to the B string while the other fingers reshape."
+   }
+  ],
+  "alphaTex": "\\title \"Chasing Cars - Practice Drone\"\n\\tempo 60\n.\n:4 (x.6 0.5 2.4 4.3 2.2 0.1) (0.6 2.5 4.4 1.3 0.2 0.1) (x.6 x.5 0.4 2.3 3.2 2.1) (2.6 x.5 2.4 2.3 2.2 0.1)\n:4 (x.6 0.5 2.4 4.3 2.2 0.1) (0.6 2.5 4.4 1.3 0.2 0.1) (x.6 x.5 0.4 2.3 3.2 2.1) (2.6 x.5 2.4 2.3 2.2 0.1)",
+  "tempoStages": [
+   {
+    "stage": 1,
+    "label": "Stage 1 - Ultra Slow",
+    "bpmFactor": 0.4
+   },
+   {
+    "stage": 2,
+    "label": "Stage 2 - Steady",
+    "bpmFactor": 0.65
+   },
+   {
+    "stage": 3,
+    "label": "Stage 3 - Full Tempo",
+    "bpmFactor": 1.0
+   }
+  ]
+ },
+ {
+  "id": "riptide",
+  "title": "Riptide",
+  "styleNote": "Vance Joy style - campfire loop",
+  "difficulty": 1,
+  "targetBpm": 102,
+  "starterBpm": 50,
+  "capo": 1,
+  "strumPatternId": "island",
+  "coverAsset": "song_cover_island_breeze.webp",
+  "xp": 130,
+  "minutes": 14,
+  "progressionLoop": [
+   "Am",
+   "G",
+   "C"
+  ],
+  "sections": [
+   {
+    "name": "Verse loop",
+    "bars": [
+     {
+      "chord": "Am",
+      "beats": 4
+     },
+     {
+      "chord": "G",
+      "beats": 4
+     },
+     {
+      "chord": "C",
+      "beats": 4
+     },
+     {
+      "chord": "G",
+      "beats": 4
+     }
+    ]
+   },
+   {
+    "name": "Chorus",
+    "bars": [
+     {
+      "chord": "Am",
+      "beats": 4
+     },
+     {
+      "chord": "G",
+      "beats": 4
+     },
+     {
+      "chord": "C",
+      "beats": 4
+     },
+     {
+      "chord": "G",
+      "beats": 4
+     }
+    ]
+   }
+  ],
+  "coaching": [
+   "Capo 1 keeps the beloved original key; capo-free practice in Am works everywhere.",
+   "Island Strum: Down, Down-Up, Up-Down-Up. Ghost the second Down with the palm edge.",
+   "Change chords on the silent Up - the strumming hand never stops to wait."
+  ],
+  "transitions": [
+   {
+    "from": "Am",
+    "to": "G",
+    "anchorFinger": 2,
+    "tip": "Middle finger walks from D string to low E as one motion with the ring finger."
+   }
+  ],
+  "alphaTex": "\\title \"Riptide - Loop Practice\"\n\\tempo 72\n.\n:8 (x.6 0.5 2.4 2.3 1.2 0.1) (3.6 2.5 0.4 0.3 0.2 3.1) (x.6 3.5 2.4 0.3 1.2 0.1)",
+  "tempoStages": [
+   {
+    "stage": 1,
+    "label": "Stage 1 - Ultra Slow",
+    "bpmFactor": 0.4
+   },
+   {
+    "stage": 2,
+    "label": "Stage 2 - Steady",
+    "bpmFactor": 0.65
+   },
+   {
+    "stage": 3,
+    "label": "Stage 3 - Full Tempo",
+    "bpmFactor": 1.0
+   }
+  ]
+ },
+ {
+  "id": "knockin-heaven",
+  "title": "Knockin' on Heaven's Door",
+  "styleNote": "Dylan style - the four-bar cycle",
+  "difficulty": 1,
+  "targetBpm": 97,
+  "starterBpm": 48,
+  "capo": 0,
+  "strumPatternId": "down-quarters",
+  "coverAsset": "song_cover_knocking_rain.webp",
+  "xp": 110,
+  "minutes": 12,
+  "progressionLoop": [
+   "G",
+   "D",
+   "Am",
+   "G",
+   "D",
+   "C"
+  ],
+  "sections": [
+   {
+    "name": "Verse",
+    "bars": [
+     {
+      "chord": "G",
+      "beats": 4
+     },
+     {
+      "chord": "D",
+      "beats": 4
+     },
+     {
+      "chord": "Am",
+      "beats": 4
+     },
+     {
+      "chord": "Am",
+      "beats": 4
+     }
+    ]
+   },
+   {
+    "name": "Chorus",
+    "bars": [
+     {
+      "chord": "G",
+      "beats": 4
+     },
+     {
+      "chord": "D",
+      "beats": 4
+     },
+     {
+      "chord": "C",
+      "beats": 4
+     },
+     {
+      "chord": "C",
+      "beats": 4
+     }
+    ]
+   }
+  ],
+  "coaching": [
+   "Two loops share 75% of their fingers. Learn G-D-Am first, then the C ending feels free.",
+   "Keep down-strums even and round; this song forgives plain strumming and rewards steady time."
+  ],
+  "transitions": [
+   {
+    "from": "G",
+    "to": "D",
+    "anchorFinger": 2,
+    "tip": "Middle finger stays on the G string side of the triangle the whole time."
+   }
+  ],
+  "alphaTex": "\\title \"Knockin Practice Loop\"\n\\tempo 68\n.\n:4 (3.6 2.5 0.4 0.3 0.2 3.1) (x.6 x.5 0.4 2.3 3.2 2.1) (x.6 0.5 2.4 2.3 1.2 0.1) (x.6 3.5 2.4 0.3 1.2 0.1)",
+  "tempoStages": [
+   {
+    "stage": 1,
+    "label": "Stage 1 - Ultra Slow",
+    "bpmFactor": 0.4
+   },
+   {
+    "stage": 2,
+    "label": "Stage 2 - Steady",
+    "bpmFactor": 0.65
+   },
+   {
+    "stage": 3,
+    "label": "Stage 3 - Full Tempo",
+    "bpmFactor": 1.0
+   }
+  ]
+ },
+ {
+  "id": "zombie",
+  "title": "Zombie",
+  "styleNote": "Cranberries style - slow-rock drive",
+  "difficulty": 2,
+  "targetBpm": 84,
+  "starterBpm": 42,
+  "capo": 0,
+  "strumPatternId": "folk-ballad",
+  "coverAsset": "song_cover_midnight_echo.webp",
+  "xp": 140,
+  "minutes": 16,
+  "progressionLoop": [
+   "Em",
+   "C",
+   "G",
+   "D"
+  ],
+  "sections": [
+   {
+    "name": "Verse",
+    "bars": [
+     {
+      "chord": "Em",
+      "beats": 4
+     },
+     {
+      "chord": "C",
+      "beats": 4
+     },
+     {
+      "chord": "G",
+      "beats": 4
+     },
+     {
+      "chord": "D",
+      "beats": 4
+     }
+    ]
+   },
+   {
+    "name": "Chorus",
+    "bars": [
+     {
+      "chord": "Em",
+      "beats": 4
+     },
+     {
+      "chord": "C",
+      "beats": 4
+     },
+     {
+      "chord": "G",
+      "beats": 4
+     },
+     {
+      "chord": "D",
+      "beats": 4
+     }
+    ]
+   }
+  ],
+  "coaching": [
+   "Verse palm-mute chucks make the chorus eruption feel earned. Ease off the mute at the chorus barline.",
+   "Em to C is the trickiest change here - ring finger travels from D string to A string alone."
+  ],
+  "transitions": [
+   {
+    "from": "Em",
+    "to": "C",
+    "anchorFinger": 2,
+    "tip": "Middle finger anchors on the D string; only the ring finger makes the trip."
+   }
+  ],
+  "alphaTex": "\\title \"Zombie - Slow Rock Practice\"\n\\tempo 60\n.\n:4 (0.6 2.5 2.4 0.3 0.2 0.1) (x.6 3.5 2.4 0.3 1.2 0.1) (3.6 2.5 0.4 0.3 0.2 3.1) (x.6 x.5 0.4 2.3 3.2 2.1)",
+  "tempoStages": [
+   {
+    "stage": 1,
+    "label": "Stage 1 - Ultra Slow",
+    "bpmFactor": 0.4
+   },
+   {
+    "stage": 2,
+    "label": "Stage 2 - Steady",
+    "bpmFactor": 0.65
+   },
+   {
+    "stage": 3,
+    "label": "Stage 3 - Full Tempo",
+    "bpmFactor": 1.0
+   }
+  ]
+ },
+ {
+  "id": "wonderwall",
+  "title": "Wonderwall",
+  "styleNote": "Oasis style - simplified open groove",
+  "difficulty": 2,
+  "targetBpm": 96,
+  "starterBpm": 48,
+  "capo": 2,
+  "strumPatternId": "eighth-drive",
+  "coverAsset": "song_cover_wonder_road.webp",
+  "xp": 150,
+  "minutes": 18,
+  "progressionLoop": [
+   "G",
+   "Em7",
+   "G",
+   "Em7",
+   "G",
+   "D",
+   "A7sus4"
+  ],
+  "sections": [
+   {
+    "name": "Verse groove",
+    "bars": [
+     {
+      "chord": "G",
+      "beats": 4
+     },
+     {
+      "chord": "Em7",
+      "beats": 4
+     },
+     {
+      "chord": "G",
+      "beats": 4
+     },
+     {
+      "chord": "Em7",
+      "beats": 4
+     }
+    ]
+   },
+   {
+    "name": "Pre-chorus lift",
+    "bars": [
+     {
+      "chord": "G",
+      "beats": 4
+     },
+     {
+      "chord": "D",
+      "beats": 4
+     },
+     {
+      "chord": "A7sus4",
+      "beats": 4
+     },
+     {
+      "chord": "A7sus4",
+      "beats": 4
+     }
+    ]
+   }
+  ],
+  "coaching": [
+   "Simplified open shapes keep fingers 2 and 3 planted for almost the whole song - that is the secret anchor technique.",
+   "Without a capo the shapes sit a tone higher; either way the groove is identical."
+  ],
+  "transitions": [
+   {
+    "from": "G",
+    "to": "Em7",
+    "anchorFinger": 3,
+    "tip": "Ring finger never leaves the low E string area - lift only fingers 1 and 2."
+   }
+  ],
+  "alphaTex": "\\title \"Wonderwall - Open Groove Practice\"\n\\tempo 72\n.\n:8 (3.6 2.5 0.4 0.3 0.2 3.1) (0.6 2.5 0.4 0.3 0.2 0.1) (3.6 2.5 0.4 0.3 0.2 3.1) (0.6 2.5 0.4 0.3 0.2 0.1)",
+  "tempoStages": [
+   {
+    "stage": 1,
+    "label": "Stage 1 - Ultra Slow",
+    "bpmFactor": 0.4
+   },
+   {
+    "stage": 2,
+    "label": "Stage 2 - Steady",
+    "bpmFactor": 0.65
+   },
+   {
+    "stage": 3,
+    "label": "Stage 3 - Full Tempo",
+    "bpmFactor": 1.0
+   }
+  ]
+ },
+ {
+  "id": "horse-with-no-name",
+  "title": "A Horse With No Name",
+  "styleNote": "America style - two-chord confidence builder",
+  "difficulty": 1,
+  "targetBpm": 88,
+  "starterBpm": 40,
+  "capo": 0,
+  "strumPatternId": "down-quarters",
+  "coverAsset": "song_cover_desert_horse.webp",
+  "xp": 120,
+  "minutes": 12,
+  "progressionLoop": [
+   "Em",
+   "Dadd9"
+  ],
+  "sections": [
+   {
+    "name": "Whole song loop",
+    "bars": [
+     {
+      "chord": "Em",
+      "beats": 4
+     },
+     {
+      "chord": "Dadd9",
+      "beats": 4
+     }
+    ]
+   }
+  ],
+  "coaching": [
+   "Two chords. That is the entire harmonic journey - your job is groove and confidence.",
+   "Dadd9 (x00232) is Dsus2 under another name; play it exactly like the lesson shape."
+  ],
+  "transitions": [
+   {
+    "from": "Em",
+    "to": "Dadd9",
+    "anchorFinger": 2,
+    "tip": "Middle finger stays on the A string fret 2 for both chords."
+   }
+  ],
+  "alphaTex": "\\title \"Horse With No Name - Two Chord Loop\"\n\\tempo 60\n.\n:4 (0.6 2.5 2.4 0.3 0.2 0.1) (x.6 0.5 2.4 4.3 2.2 0.1) (0.6 2.5 2.4 0.3 0.2 0.1) (x.6 0.5 2.4 4.3 2.2 0.1)",
+  "tempoStages": [
+   {
+    "stage": 1,
+    "label": "Stage 1 - Ultra Slow",
+    "bpmFactor": 0.4
+   },
+   {
+    "stage": 2,
+    "label": "Stage 2 - Steady",
+    "bpmFactor": 0.65
+   },
+   {
+    "stage": 3,
+    "label": "Stage 3 - Full Tempo",
+    "bpmFactor": 1.0
+   }
+  ]
+ },
+ {
+  "id": "stand-by-me",
+  "title": "Stand By Me",
+  "styleNote": "Ben E. King style - doo-wop bassline",
+  "difficulty": 1,
+  "targetBpm": 116,
+  "starterBpm": 58,
+  "capo": 0,
+  "strumPatternId": "eighth-drive",
+  "coverAsset": "song_cover_stand_tall.webp",
+  "xp": 120,
+  "minutes": 14,
+  "progressionLoop": [
+   "C",
+   "Am",
+   "F",
+   "Fmaj7",
+   "G"
+  ],
+  "sections": [
+   {
+    "name": "Full loop",
+    "bars": [
+     {
+      "chord": "C",
+      "beats": 4
+     },
+     {
+      "chord": "Am",
+      "beats": 4
+     },
+     {
+      "chord": "F",
+      "beats": 4
+     },
+     {
+      "chord": "G",
+      "beats": 4
+     }
+    ]
+   },
+   {
+    "name": "Turnaround",
+    "bars": [
+     {
+      "chord": "C",
+      "beats": 4
+     },
+     {
+      "chord": "Am",
+      "beats": 4
+     },
+     {
+      "chord": "F",
+      "beats": 4
+     },
+     {
+      "chord": "Fmaj7",
+      "beats": 4
+     },
+     {
+      "chord": "G",
+      "beats": 4
+     },
+     {
+      "chord": "G",
+      "beats": 4
+     }
+    ]
+   }
+  ],
+  "coaching": [
+   "The bassline walks root-5th under steady eighths. Pluck the low notes once per bar before strumming.",
+   "Fmaj7 (xx3210) replaces the F barre with three relaxed fingers - use it forever in this song."
+  ],
+  "transitions": [
+   {
+    "from": "Am",
+    "to": "Fmaj7",
+    "anchorFinger": 1,
+    "tip": "Index and middle keep their frets; only the ring finger rolls to the D string."
+   }
+  ],
+  "alphaTex": "\\title \"Stand By Me - Doo Wop Practice\"\n\\tempo 80\n.\n:8 (x.6 3.5 2.4 0.3 1.2 0.1) (x.6 0.5 2.4 2.3 1.2 0.1) (1.6 3.5 3.4 2.3 1.2 1.1) (3.6 2.5 0.4 0.3 0.2 1.1)",
+  "tempoStages": [
+   {
+    "stage": 1,
+    "label": "Stage 1 - Ultra Slow",
+    "bpmFactor": 0.4
+   },
+   {
+    "stage": 2,
+    "label": "Stage 2 - Steady",
+    "bpmFactor": 0.65
+   },
+   {
+    "stage": 3,
+    "label": "Stage 3 - Full Tempo",
+    "bpmFactor": 1.0
+   }
+  ]
+ },
+ {
+  "id": "let-it-be",
+  "title": "Let It Be",
+  "styleNote": "Beatles style - pop ballad walkthrough",
+  "difficulty": 2,
+  "targetBpm": 100,
+  "starterBpm": 52,
+  "capo": 0,
+  "strumPatternId": "folk-ballad",
+  "coverAsset": "song_cover_gentle_let.webp",
+  "xp": 140,
+  "minutes": 16,
+  "progressionLoop": [
+   "C",
+   "G",
+   "Am",
+   "F"
+  ],
+  "sections": [
+   {
+    "name": "Verse",
+    "bars": [
+     {
+      "chord": "C",
+      "beats": 4
+     },
+     {
+      "chord": "G",
+      "beats": 4
+     },
+     {
+      "chord": "Am",
+      "beats": 4
+     },
+     {
+      "chord": "F",
+      "beats": 4
+     }
+    ]
+   },
+   {
+    "name": "Refrain",
+    "bars": [
+     {
+      "chord": "C",
+      "beats": 4
+     },
+     {
+      "chord": "G",
+      "beats": 4
+     },
+     {
+      "chord": "Am",
+      "beats": 4
+     },
+     {
+      "chord": "F",
+      "beats": 4
+     }
+    ]
+   }
+  ],
+  "coaching": [
+   "Sing the bassline first: C G A F. Your fingers will know where to go before your eyes do.",
+   "F as barre or Fmaj7 both work; choose the grip that lets the melody notes ring at the top."
+  ],
+  "transitions": [
+   {
+    "from": "Am",
+    "to": "F",
+    "anchorFinger": 1,
+    "tip": "Index slides from B string fret 1 to a fret-1 barre anchor in one motion."
+   }
+  ],
+  "alphaTex": "\\title \"Let It Be - Ballad Practice\"\n\\tempo 72\n.\n:4 (x.6 3.5 2.4 0.3 1.2 0.1) (3.6 2.5 0.4 0.3 0.2 3.1) (x.6 0.5 2.4 2.3 1.2 0.1) (1.6 3.5 3.4 2.3 1.2 1.1)",
+  "tempoStages": [
+   {
+    "stage": 1,
+    "label": "Stage 1 - Ultra Slow",
+    "bpmFactor": 0.4
+   },
+   {
+    "stage": 2,
+    "label": "Stage 2 - Steady",
+    "bpmFactor": 0.65
+   },
+   {
+    "stage": 3,
+    "label": "Stage 3 - Full Tempo",
+    "bpmFactor": 1.0
+   }
+  ]
+ },
+ {
+  "id": "brown-eyed-girl",
+  "title": "Brown Eyed Girl",
+  "styleNote": "Van Morrison style - upbeat rhythm",
+  "difficulty": 2,
+  "targetBpm": 140,
+  "starterBpm": 70,
+  "capo": 0,
+  "strumPatternId": "train-8",
+  "coverAsset": "song_cover_campfire_folk.webp",
+  "xp": 130,
+  "minutes": 14,
+  "progressionLoop": [
+   "G",
+   "C",
+   "G",
+   "D"
+  ],
+  "sections": [
+   {
+    "name": "Verse bounce",
+    "bars": [
+     {
+      "chord": "G",
+      "beats": 4
+     },
+     {
+      "chord": "C",
+      "beats": 4
+     },
+     {
+      "chord": "G",
+      "beats": 4
+     },
+     {
+      "chord": "D",
+      "beats": 4
+     }
+    ]
+   },
+   {
+    "name": "Chorus",
+    "bars": [
+     {
+      "chord": "G",
+      "beats": 4
+     },
+     {
+      "chord": "C",
+      "beats": 4
+     },
+     {
+      "chord": "G",
+      "beats": 4
+     },
+     {
+      "chord": "D",
+      "beats": 4
+     }
+    ]
+   }
+  ],
+  "coaching": [
+   "Train-beat eighth notes at 70 BPM starter speed will feel frantic until the wrist loosens.",
+   "Pop the G string bass note ('sha la' accents) with the thumb between strums."
+  ],
+  "transitions": [
+   {
+    "from": "C",
+    "to": "G",
+    "anchorFinger": 2,
+    "tip": "Fingers 2 and 3 stay planted - the famous G-to-C shortcut in reverse."
+   }
+  ],
+  "alphaTex": "\\title \"Brown Eyed Girl - Rhythm Practice\"\n\\tempo 96\n.\n:8 (3.6 2.5 0.4 0.3 0.2 3.1) (x.6 3.5 2.4 0.3 1.2 0.1) (3.6 2.5 0.4 0.3 0.2 3.1) (x.6 x.5 0.4 2.3 3.2 2.1)",
+  "tempoStages": [
+   {
+    "stage": 1,
+    "label": "Stage 1 - Ultra Slow",
+    "bpmFactor": 0.4
+   },
+   {
+    "stage": 2,
+    "label": "Stage 2 - Steady",
+    "bpmFactor": 0.65
+   },
+   {
+    "stage": 3,
+    "label": "Stage 3 - Full Tempo",
+    "bpmFactor": 1.0
+   }
+  ]
+ },
+ {
+  "id": "wish-you-were-here",
+  "title": "Wish You Were Here",
+  "styleNote": "Pink Floyd style - open-string riff study",
+  "difficulty": 3,
+  "targetBpm": 96,
+  "starterBpm": 48,
+  "capo": 0,
+  "strumPatternId": "folk-ballad",
+  "coverAsset": "song_cover_midnight_echo.webp",
+  "xp": 160,
+  "minutes": 20,
+  "progressionLoop": [
+   "G",
+   "C",
+   "D",
+   "Am"
+  ],
+  "sections": [
+   {
+    "name": "Riff intro study",
+    "bars": [
+     {
+      "chord": "Em",
+      "beats": 4
+     },
+     {
+      "chord": "G",
+      "beats": 4
+     }
+    ]
+   },
+   {
+    "name": "Verse loop",
+    "bars": [
+     {
+      "chord": "G",
+      "beats": 4
+     },
+     {
+      "chord": "C",
+      "beats": 4
+     },
+     {
+      "chord": "D",
+      "beats": 4
+     },
+     {
+      "chord": "Am",
+      "beats": 4
+     }
+    ]
+   }
+  ],
+  "coaching": [
+   "The intro is three moving fingers over ringing open strings - learn it as a plucked exercise first.",
+   "Keep the pinky free in the riff; every note is finger 1, 2 or 3 over open G and B strings."
+  ],
+  "transitions": [
+   {
+    "from": "C",
+    "to": "D",
+    "anchorFinger": 2,
+    "tip": "Middle finger moves G string fret 2 to high E fret 2 - one hop, no hand travel."
+   }
+  ],
+  "alphaTex": "\\title \"Wish You Were Here - Riff Study\"\n\\tempo 72\n.\n:8 3.3 0.2 2.3 0.2 0.1 2.2 0.1 3.1 0.1 2.3 0.2 0.1 (x.6 3.5 2.4 0.3 1.2 0.1)",
+  "tempoStages": [
+   {
+    "stage": 1,
+    "label": "Stage 1 - Ultra Slow",
+    "bpmFactor": 0.4
+   },
+   {
+    "stage": 2,
+    "label": "Stage 2 - Steady",
+    "bpmFactor": 0.65
+   },
+   {
+    "stage": 3,
+    "label": "Stage 3 - Full Tempo",
+    "bpmFactor": 1.0
+   }
+  ]
+ },
+ {
+  "id": "house-of-rising-sun",
+  "title": "House of the Rising Sun",
+  "styleNote": "Traditional - 6/8 arpeggio ballad",
+  "difficulty": 2,
+  "targetBpm": 100,
+  "starterBpm": 50,
+  "capo": 0,
+  "strumPatternId": "arpeggio-8",
+  "coverAsset": "song_cover_knocking_rain.webp",
+  "xp": 150,
+  "minutes": 18,
+  "progressionLoop": [
+   "Am",
+   "C",
+   "D",
+   "F",
+   "Am",
+   "C",
+   "Dm",
+   "E7"
+  ],
+  "sections": [
+   {
+    "name": "Arpeggio cycle",
+    "bars": [
+     {
+      "chord": "Am",
+      "beats": 4
+     },
+     {
+      "chord": "C",
+      "beats": 4
+     },
+     {
+      "chord": "D",
+      "beats": 4
+     },
+     {
+      "chord": "F",
+      "beats": 4
+     },
+     {
+      "chord": "Am",
+      "beats": 4
+     },
+     {
+      "chord": "C",
+      "beats": 4
+     },
+     {
+      "chord": "Dm",
+      "beats": 4
+     },
+     {
+      "chord": "E7",
+      "beats": 4
+     }
+    ]
+   }
+  ],
+  "coaching": [
+   "Count 1-2-3, 4-5-6 even when the metronome says 4/4 - the feel is two triplets per bar.",
+   "Voice the bass note first each bar (thumb), then let the arpeggio roll upward."
+  ],
+  "transitions": [
+   {
+    "from": "Dm",
+    "to": "E7",
+    "anchorFinger": 2,
+    "tip": "Middle finger stays on the B string fret 2 across the whole study."
+   }
+  ],
+  "alphaTex": "\\title \"House of the Rising Sun - Arpeggio Study\"\n\\tempo 72\n.\n:8 0.5 0.4 1.1 2.2 1.1 0.1 x.5 3.4 0.3 2.2 1.1 0.1 x.5 0.4 2.3 3.2 2.1 0.1 1.6 3.5 3.4 2.3 1.1 1.1",
+  "tempoStages": [
+   {
+    "stage": 1,
+    "label": "Stage 1 - Ultra Slow",
+    "bpmFactor": 0.4
+   },
+   {
+    "stage": 2,
+    "label": "Stage 2 - Steady",
+    "bpmFactor": 0.65
+   },
+   {
+    "stage": 3,
+    "label": "Stage 3 - Full Tempo",
+    "bpmFactor": 1.0
+   }
+  ]
+ },
+ {
+  "id": "nothing-else-matters",
+  "title": "Nothing Else Matters",
+  "styleNote": "Metallica style - open-string intro study",
+  "difficulty": 3,
+  "targetBpm": 60,
+  "starterBpm": 32,
+  "capo": 0,
+  "strumPatternId": "arpeggio-8",
+  "coverAsset": "song_cover_blues_alley.webp",
+  "xp": 170,
+  "minutes": 22,
+  "progressionLoop": [
+   "Em",
+   "G",
+   "B7",
+   "Am",
+   "C",
+   "D"
+  ],
+  "sections": [
+   {
+    "name": "Intro fingerpick study",
+    "bars": [
+     {
+      "chord": "Em",
+      "beats": 4
+     },
+     {
+      "chord": "G",
+      "beats": 4
+     },
+     {
+      "chord": "B7",
+      "beats": 4
+     },
+     {
+      "chord": "Am",
+      "beats": 4
+     }
+    ]
+   },
+   {
+    "name": "Verse arpeggio",
+    "bars": [
+     {
+      "chord": "Em",
+      "beats": 4
+     },
+     {
+      "chord": "G",
+      "beats": 4
+     },
+     {
+      "chord": "B7",
+      "beats": 4
+     },
+     {
+      "chord": "Am",
+      "beats": 4
+     },
+     {
+      "chord": "C",
+      "beats": 4
+     },
+     {
+      "chord": "D",
+      "beats": 4
+     }
+    ]
+   }
+  ],
+  "coaching": [
+   "Beginner version: fingerpick the chord tones slowly. The melody lives on the top strings.",
+   "Muting the G string in the opening shape is part of the exercise - watch the 3D marker."
+  ],
+  "transitions": [
+   {
+    "from": "Em",
+    "to": "G",
+    "anchorFinger": 3,
+    "tip": "Ring finger pivots from D string to the low E string while middle stays home."
+   }
+  ],
+  "alphaTex": "\\title \"Nothing Else Matters - Intro Study (simplified)\"\n\\tempo 50\n.\n:8 0.6 0.4 0.3 0.2 3.2 0.3 2.4 0.3 0.2 3.1 0.1 0.2",
+  "tempoStages": [
+   {
+    "stage": 1,
+    "label": "Stage 1 - Ultra Slow",
+    "bpmFactor": 0.4
+   },
+   {
+    "stage": 2,
+    "label": "Stage 2 - Steady",
+    "bpmFactor": 0.65
+   },
+   {
+    "stage": 3,
+    "label": "Stage 3 - Full Tempo",
+    "bpmFactor": 1.0
+   }
+  ]
+ },
+ {
+  "id": "love-yourself",
+  "title": "Love Yourself",
+  "styleNote": "Justin Bieber style - simplified pop groove",
+  "difficulty": 2,
+  "targetBpm": 83,
+  "starterBpm": 42,
+  "capo": 0,
+  "strumPatternId": "island",
+  "coverAsset": "song_cover_acoustic_sunrise.webp",
+  "xp": 130,
+  "minutes": 14,
+  "progressionLoop": [
+   "Dm7",
+   "G",
+   "Em7",
+   "Am7"
+  ],
+  "sections": [
+   {
+    "name": "Pop loop",
+    "bars": [
+     {
+      "chord": "Dm7",
+      "beats": 4
+     },
+     {
+      "chord": "G",
+      "beats": 4
+     },
+     {
+      "chord": "Em7",
+      "beats": 4
+     },
+     {
+      "chord": "Am7",
+      "beats": 4
+     }
+    ]
+   }
+  ],
+  "coaching": [
+   "Two-finger m7 shapes make this loop nearly effortless - palm-mute the verses, open up at the chorus.",
+   "The groove is a muted island strum: soft verses, brighter choruses, same fingers."
+  ],
+  "transitions": [
+   {
+    "from": "Dm7",
+    "to": "G",
+    "anchorFinger": 1,
+    "tip": "Index finger on the B string fret 1 is home base for three of the four chords."
+   }
+  ],
+  "alphaTex": "\\title \"Love Yourself - Pop Loop Practice\"\n\\tempo 66\n.\n:8 (x.6 x.5 0.4 2.3 3.2 1.1) (3.6 2.5 0.4 0.3 0.2 3.1) (0.6 2.5 0.4 0.3 0.2 0.1) (x.6 0.5 2.4 0.3 1.2 0.1)",
+  "tempoStages": [
+   {
+    "stage": 1,
+    "label": "Stage 1 - Ultra Slow",
+    "bpmFactor": 0.4
+   },
+   {
+    "stage": 2,
+    "label": "Stage 2 - Steady",
+    "bpmFactor": 0.65
+   },
+   {
+    "stage": 3,
+    "label": "Stage 3 - Full Tempo",
+    "bpmFactor": 1.0
+   }
+  ]
+ },
+ {
+  "id": "hallelujah",
+  "title": "Hallelujah",
+  "styleNote": "Leonard Cohen style - gentle 6/8 picking",
+  "difficulty": 2,
+  "targetBpm": 56,
+  "starterBpm": 32,
+  "capo": 0,
+  "strumPatternId": "arpeggio-8",
+  "coverAsset": "song_cover_autumn_arpeggio.webp",
+  "xp": 150,
+  "minutes": 18,
+  "progressionLoop": [
+   "C",
+   "Am",
+   "F",
+   "G"
+  ],
+  "sections": [
+   {
+    "name": "Picking cycle",
+    "bars": [
+     {
+      "chord": "C",
+      "beats": 4
+     },
+     {
+      "chord": "Am",
+      "beats": 4
+     },
+     {
+      "chord": "F",
+      "beats": 4
+     },
+     {
+      "chord": "G",
+      "beats": 4
+     }
+    ]
+   },
+   {
+    "name": "Refrain lift",
+    "bars": [
+     {
+      "chord": "F",
+      "beats": 4
+     },
+     {
+      "chord": "G",
+      "beats": 4
+     },
+     {
+      "chord": "C",
+      "beats": 4
+     },
+     {
+      "chord": "Am",
+      "beats": 4
+     }
+    ]
+   }
+  ],
+  "coaching": [
+   "Six-eight means six plucks per bar: bass, then five trebles. Count in two beats of three.",
+   "Let each chord ring a full bar before moving - rushing is the only real mistake here."
+  ],
+  "transitions": [
+   {
+    "from": "Am",
+    "to": "F",
+    "anchorFinger": 3,
+    "tip": "Ring finger carries from the G string fret 2 down to the D string fret 3 anchor."
+   }
+  ],
+  "alphaTex": "\\title \"Hallelujah - Gentle Picking Study\"\n\\tempo 48\n.\n:8 x.5 3.4 0.3 1.1 0.1 1.1 0.5 0.4 2.3 1.1 0.1 0.2 1.6 3.5 2.4 1.1 0.1 1.1",
+  "tempoStages": [
+   {
+    "stage": 1,
+    "label": "Stage 1 - Ultra Slow",
+    "bpmFactor": 0.4
+   },
+   {
+    "stage": 2,
+    "label": "Stage 2 - Steady",
+    "bpmFactor": 0.65
+   },
+   {
+    "stage": 3,
+    "label": "Stage 3 - Full Tempo",
+    "bpmFactor": 1.0
+   }
+  ]
+ },
+ {
+  "id": "perfect",
+  "title": "Perfect",
+  "styleNote": "Ed Sheeran style - romantic waltz",
+  "difficulty": 2,
+  "targetBpm": 102,
+  "starterBpm": 52,
+  "capo": 0,
+  "strumPatternId": "folk-ballad",
+  "coverAsset": "song_cover_gentle_let.webp",
+  "xp": 140,
+  "minutes": 16,
+  "progressionLoop": [
+   "G",
+   "Em",
+   "C",
+   "D"
+  ],
+  "sections": [
+   {
+    "name": "Waltz cycle (3 beats)",
+    "bars": [
+     {
+      "chord": "G",
+      "beats": 4
+     },
+     {
+      "chord": "Em",
+      "beats": 4
+     },
+     {
+      "chord": "C",
+      "beats": 4
+     },
+     {
+      "chord": "D",
+      "beats": 4
+     }
+    ]
+   }
+  ],
+  "coaching": [
+   "This is a 3/4 waltz: ONE-two-three, ONE-two-three. Set the Loop Trainer beats to 3.",
+   "Drop strums 2 and 3 softer than beat 1 - the downbeat is the heartbeat."
+  ],
+  "transitions": [
+   {
+    "from": "Em",
+    "to": "C",
+    "anchorFinger": 2,
+    "tip": "Middle finger stays on D string fret 2; index is the only traveller."
+   }
+  ],
+  "alphaTex": "\\title \"Perfect - Waltz Practice\"\n\\tempo 72\n.\n:4 (3.6 2.5 0.4 0.3 0.2 3.1) (0.6 2.5 2.4 0.3 0.2 0.1) (x.6 3.5 2.4 0.3 1.2 0.1) (x.6 x.5 0.4 2.3 3.2 2.1)",
+  "tempoStages": [
+   {
+    "stage": 1,
+    "label": "Stage 1 - Ultra Slow",
+    "bpmFactor": 0.4
+   },
+   {
+    "stage": 2,
+    "label": "Stage 2 - Steady",
+    "bpmFactor": 0.65
+   },
+   {
+    "stage": 3,
+    "label": "Stage 3 - Full Tempo",
+    "bpmFactor": 1.0
+   }
+  ]
+ },
+ {
+  "id": "count-on-me",
+  "title": "Count On Me",
+  "styleNote": "Bruno Mars style - campfire ukulele-guitar classic",
+  "difficulty": 1,
+  "targetBpm": 98,
+  "starterBpm": 50,
+  "capo": 0,
+  "strumPatternId": "island",
+  "coverAsset": "song_cover_campfire_folk.webp",
+  "xp": 120,
+  "minutes": 14,
+  "progressionLoop": [
+   "C",
+   "Em",
+   "Am",
+   "G",
+   "F"
+  ],
+  "sections": [
+   {
+    "name": "Campfire loop",
+    "bars": [
+     {
+      "chord": "C",
+      "beats": 4
+     },
+     {
+      "chord": "Em",
+      "beats": 4
+     },
+     {
+      "chord": "Am",
+      "beats": 4
+     },
+     {
+      "chord": "G",
+      "beats": 4
+     }
+    ]
+   },
+   {
+    "name": "Bridge tag",
+    "bars": [
+     {
+      "chord": "F",
+      "beats": 4
+     },
+     {
+      "chord": "G",
+      "beats": 4
+     },
+     {
+      "chord": "C",
+      "beats": 4
+     },
+     {
+      "chord": "C",
+      "beats": 4
+     }
+    ]
+   }
+  ],
+  "coaching": [
+   "Five open chords, one island strum. This is the song you teach a friend in ten minutes.",
+   "Em to Am is a two-finger shuffle: lift, slide down one string, land."
+  ],
+  "transitions": [
+   {
+    "from": "Em",
+    "to": "Am",
+    "anchorFinger": 2,
+    "tip": "Middle finger stays at fret 2, moving D string to D string in the Am grip."
+   }
+  ],
+  "alphaTex": "\\title \"Count On Me - Campfire Practice\"\n\\tempo 72\n.\n:8 (x.6 3.5 2.4 0.3 1.2 0.1) (0.6 2.5 2.4 0.3 0.2 0.1) (x.6 0.5 2.4 2.3 1.2 0.1) (3.6 2.5 0.4 0.3 0.2 3.1)",
+  "tempoStages": [
+   {
+    "stage": 1,
+    "label": "Stage 1 - Ultra Slow",
+    "bpmFactor": 0.4
+   },
+   {
+    "stage": 2,
+    "label": "Stage 2 - Steady",
+    "bpmFactor": 0.65
+   },
+   {
+    "stage": 3,
+    "label": "Stage 3 - Full Tempo",
+    "bpmFactor": 1.0
+   }
+  ]
+ },
+ {
+  "id": "im-yours",
+  "title": "I'm Yours",
+  "styleNote": "Jason Mraz style - breezy off-beat pop",
+  "difficulty": 2,
+  "targetBpm": 105,
+  "starterBpm": 54,
+  "capo": 0,
+  "strumPatternId": "reggae-skank",
+  "coverAsset": "song_cover_island_breeze.webp",
+  "xp": 130,
+  "minutes": 15,
+  "progressionLoop": [
+   "G",
+   "D",
+   "Em",
+   "C"
+  ],
+  "sections": [
+   {
+    "name": "Breezy loop",
+    "bars": [
+     {
+      "chord": "G",
+      "beats": 4
+     },
+     {
+      "chord": "D",
+      "beats": 4
+     },
+     {
+      "chord": "Em",
+      "beats": 4
+     },
+     {
+      "chord": "C",
+      "beats": 4
+     }
+    ]
+   }
+  ],
+  "coaching": [
+   "Reggae skank strums land on the off-beats - the 'and' between thumb-muted chunks.",
+   "Keep the wrist loose and let the pick brush; forcing volume kills the bounce."
+  ],
+  "transitions": [
+   {
+    "from": "Em",
+    "to": "C",
+    "anchorFinger": 2,
+    "tip": "Middle finger anchors the D string; ring finger alone makes the trip."
+   }
+  ],
+  "alphaTex": "\\title \"I'm Yours - Offbeat Practice\"\n\\tempo 76\n.\n:8 (3.6 2.5 0.4 0.3 0.2 3.1) (x.6 x.5 0.4 2.3 3.2 2.1) (0.6 2.5 2.4 0.3 0.2 0.1) (x.6 3.5 2.4 0.3 1.2 0.1)",
+  "tempoStages": [
+   {
+    "stage": 1,
+    "label": "Stage 1 - Ultra Slow",
+    "bpmFactor": 0.4
+   },
+   {
+    "stage": 2,
+    "label": "Stage 2 - Steady",
+    "bpmFactor": 0.65
+   },
+   {
+    "stage": 3,
+    "label": "Stage 3 - Full Tempo",
+    "bpmFactor": 1.0
+   }
+  ]
+ },
+ {
+  "id": "hey-there-delilah",
+  "title": "Hey There Delilah",
+  "styleNote": "Plain White T's style - alternating bass",
+  "difficulty": 2,
+  "targetBpm": 100,
+  "starterBpm": 50,
+  "capo": 0,
+  "strumPatternId": "arpeggio-8",
+  "coverAsset": "song_cover_chasing_horizon.webp",
+  "xp": 140,
+  "minutes": 16,
+  "progressionLoop": [
+   "G",
+   "Em",
+   "C",
+   "D"
+  ],
+  "sections": [
+   {
+    "name": "Alternating bass loop",
+    "bars": [
+     {
+      "chord": "G",
+      "beats": 4
+     },
+     {
+      "chord": "Em",
+      "beats": 4
+     },
+     {
+      "chord": "C",
+      "beats": 4
+     },
+     {
+      "chord": "D",
+      "beats": 4
+     }
+    ]
+   }
+  ],
+  "coaching": [
+   "Thumb alternates root and fifth: low notes boom on 1 and 3, fingers sparkle between.",
+   "This is Travis picking's gentler cousin - keep the thumb pendulum perfectly even."
+  ],
+  "transitions": [
+   {
+    "from": "G",
+    "to": "Em",
+    "anchorFinger": 3,
+    "tip": "Ring finger drops from the low E string to the D string while middle stays."
+   }
+  ],
+  "alphaTex": "\\title \"Hey There Delilah - Alternating Bass Study\"\n\\tempo 72\n.\n:8 3.6 0.3 2.5 2.2 3.1 2.2 0.6 2.4 2.5 2.2 0.1 1.1",
+  "tempoStages": [
+   {
+    "stage": 1,
+    "label": "Stage 1 - Ultra Slow",
+    "bpmFactor": 0.4
+   },
+   {
+    "stage": 2,
+    "label": "Stage 2 - Steady",
+    "bpmFactor": 0.65
+   },
+   {
+    "stage": 3,
+    "label": "Stage 3 - Full Tempo",
+    "bpmFactor": 1.0
+   }
+  ]
+ },
+ {
+  "id": "hotel-california",
+  "title": "Hotel California",
+  "styleNote": "Eagles style - simplified acoustic cycle",
+  "difficulty": 3,
+  "targetBpm": 75,
+  "starterBpm": 38,
+  "capo": 0,
+  "strumPatternId": "arpeggio-8",
+  "coverAsset": "song_cover_desert_horse.webp",
+  "xp": 170,
+  "minutes": 22,
+  "progressionLoop": [
+   "Am",
+   "E7",
+   "G",
+   "D",
+   "F",
+   "C",
+   "Dm",
+   "E7"
+  ],
+  "sections": [
+   {
+    "name": "Simplified cycle",
+    "bars": [
+     {
+      "chord": "Am",
+      "beats": 4
+     },
+     {
+      "chord": "E7",
+      "beats": 4
+     },
+     {
+      "chord": "G",
+      "beats": 4
+     },
+     {
+      "chord": "D",
+      "beats": 4
+     },
+     {
+      "chord": "F",
+      "beats": 4
+     },
+     {
+      "chord": "C",
+      "beats": 4
+     },
+     {
+      "chord": "Dm",
+      "beats": 4
+     },
+     {
+      "chord": "E7",
+      "beats": 4
+     }
+    ]
+   }
+  ],
+  "coaching": [
+   "Eight chords, descending bassline A-G-F-E-D-C-B-A - the progression walks downhill by itself.",
+   "Arpeggiate at starter tempo; the full strum comes only after the downhill bass is automatic."
+  ],
+  "transitions": [
+   {
+    "from": "Am",
+    "to": "E7",
+    "anchorFinger": 2,
+    "tip": "Middle finger is the shared anchor between Am and E7 on the D string."
+   }
+  ],
+  "alphaTex": "\\title \"Hotel California - Simplified Cycle Study\"\n\\tempo 56\n.\n:8 0.5 0.4 2.3 1.1 0.1 0.2 0.6 0.4 0.3 0.2 1.1 0.1 3.6 0.4 0.3 0.2 3.1 0.2",
+  "tempoStages": [
+   {
+    "stage": 1,
+    "label": "Stage 1 - Ultra Slow",
+    "bpmFactor": 0.4
+   },
+   {
+    "stage": 2,
+    "label": "Stage 2 - Steady",
+    "bpmFactor": 0.65
+   },
+   {
+    "stage": 3,
+    "label": "Stage 3 - Full Tempo",
+    "bpmFactor": 1.0
+   }
+  ]
+ },
+ {
+  "id": "spanish-study",
+  "title": "Classical Romance / Spanish Study",
+  "styleNote": "Public-domain style classical study",
+  "difficulty": 3,
+  "targetBpm": 80,
+  "starterBpm": 40,
+  "capo": 0,
+  "strumPatternId": "flamenco",
+  "coverAsset": "song_cover_campfire_folk.webp",
+  "xp": 160,
+  "minutes": 20,
+  "progressionLoop": [
+   "Am",
+   "E7",
+   "Am",
+   "Dm",
+   "Am",
+   "E7",
+   "Am"
+  ],
+  "sections": [
+   {
+    "name": "Romance study",
+    "bars": [
+     {
+      "chord": "Am",
+      "beats": 4
+     },
+     {
+      "chord": "E7",
+      "beats": 4
+     },
+     {
+      "chord": "Am",
+      "beats": 4
+     },
+     {
+      "chord": "Dm",
+      "beats": 4
+     },
+     {
+      "chord": "Am",
+      "beats": 4
+     },
+     {
+      "chord": "E7",
+      "beats": 4
+     },
+     {
+      "chord": "Am",
+      "beats": 4
+     }
+    ]
+   }
+  ],
+  "coaching": [
+   "A traditional-style public-domain study in the Romance tradition: melody on top, rolling bass below.",
+   "Practice the melody alone on the B and high E strings first, then add the thumb bass."
+  ],
+  "transitions": [
+   {
+    "from": "Am",
+    "to": "E7",
+    "anchorFinger": 2,
+    "tip": "Middle finger stays at fret 2 on the D string through every change."
+   }
+  ],
+  "alphaTex": "\\title \"Spanish Study - Romance Pattern (traditional)\"\n\\tempo 60\n.\n:8 0.6 0.3 1.1 0.1 1.1 2.2 0.5 1.1 0.1 1.1 0.1 2.2 0.5 3.2 0.1",
+  "tempoStages": [
+   {
+    "stage": 1,
+    "label": "Stage 1 - Ultra Slow",
+    "bpmFactor": 0.4
+   },
+   {
+    "stage": 2,
+    "label": "Stage 2 - Steady",
+    "bpmFactor": 0.65
+   },
+   {
+    "stage": 3,
+    "label": "Stage 3 - Full Tempo",
+    "bpmFactor": 1.0
+   }
+  ]
+ },
+ {
+  "id": "scarborough-fair",
+  "title": "Scarborough Fair",
+  "styleNote": "Public-domain Dorian fingerstyle",
+  "difficulty": 2,
+  "targetBpm": 72,
+  "starterBpm": 36,
+  "capo": 0,
+  "strumPatternId": "arpeggio-8",
+  "coverAsset": "song_cover_autumn_arpeggio.webp",
+  "xp": 150,
+  "minutes": 18,
+  "progressionLoop": [
+   "Dm",
+   "Dm",
+   "C",
+   "Dm"
+  ],
+  "sections": [
+   {
+    "name": "Dorian melody cycle",
+    "bars": [
+     {
+      "chord": "Dm",
+      "beats": 4
+     },
+     {
+      "chord": "Dm",
+      "beats": 4
+     },
+     {
+      "chord": "C",
+      "beats": 4
+     },
+     {
+      "chord": "Dm",
+      "beats": 4
+     }
+    ]
+   }
+  ],
+  "coaching": [
+   "The traditional Dorian tune - the raised 6th (B natural over Dm) is its whole magic.",
+   "Sing the melody before you play it; the fingers follow the singing voice."
+  ],
+  "transitions": [
+   {
+    "from": "Dm",
+    "to": "C",
+    "anchorFinger": 1,
+    "tip": "Index finger on the B string fret 1 stays planted through the whole cycle."
+   }
+  ],
+  "alphaTex": "\\title \"Scarborough Fair (traditional) - Dorian Study\"\n\\tempo 54\n.\n:8 2.3 0.2 1.1 0.1 2.2 3.1 0.1 3.2 2.2 0.1",
+  "tempoStages": [
+   {
+    "stage": 1,
+    "label": "Stage 1 - Ultra Slow",
+    "bpmFactor": 0.4
+   },
+   {
+    "stage": 2,
+    "label": "Stage 2 - Steady",
+    "bpmFactor": 0.65
+   },
+   {
+    "stage": 3,
+    "label": "Stage 3 - Full Tempo",
+    "bpmFactor": 1.0
+   }
+  ]
+ },
+ {
+  "id": "greensleeves",
+  "title": "Greensleeves",
+  "styleNote": "Public-domain 3/4 fingerstyle study",
+  "difficulty": 2,
+  "targetBpm": 66,
+  "starterBpm": 34,
+  "capo": 0,
+  "strumPatternId": "arpeggio-8",
+  "coverAsset": "song_cover_gentle_let.webp",
+  "xp": 150,
+  "minutes": 18,
+  "progressionLoop": [
+   "Am",
+   "E7",
+   "Am",
+   "E7"
+  ],
+  "sections": [
+   {
+    "name": "3/4 melody study",
+    "bars": [
+     {
+      "chord": "Am",
+      "beats": 4
+     },
+     {
+      "chord": "E7",
+      "beats": 4
+     },
+     {
+      "chord": "Am",
+      "beats": 4
+     },
+     {
+      "chord": "E7",
+      "beats": 4
+     },
+     {
+      "chord": "Am",
+      "beats": 4
+     }
+    ]
+   }
+  ],
+  "coaching": [
+   "Three-four time: count ONE-two-three and let the melody breathe on the downbeat.",
+   "Learn the famous melody phrase by phrase on the top strings, then add bass notes."
+  ],
+  "transitions": [
+   {
+    "from": "Am",
+    "to": "E7",
+    "anchorFinger": 2,
+    "tip": "Middle finger anchors fret 2 on the D string for the entire study."
+   }
+  ],
+  "alphaTex": "\\title \"Greensleeves (traditional) - 3/4 Study\"\n\\tempo 50\n.\n:8 0.3 0.2 0.1 2.1 1.1 0.1 2.4 0.3 0.2 1.1 0.1 1.1",
+  "tempoStages": [
+   {
+    "stage": 1,
+    "label": "Stage 1 - Ultra Slow",
+    "bpmFactor": 0.4
+   },
+   {
+    "stage": 2,
+    "label": "Stage 2 - Steady",
+    "bpmFactor": 0.65
+   },
+   {
+    "stage": 3,
+    "label": "Stage 3 - Full Tempo",
+    "bpmFactor": 1.0
+   }
+  ]
+ }
+]
