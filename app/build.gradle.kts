@@ -109,11 +109,11 @@ dependencies {
     implementation(libs.androidx.room.ktx)
     ksp(libs.androidx.room.compiler)
     implementation(libs.androidx.datastore.preferences)
-    // Coroutines CORE is vendored from the Android SDK in CI (see workflow),
-    // but coroutines-ANDROID must ship too: it provides the MainDispatcherFactory
-    // service that Dispatchers.Main resolves through. Excluding it caused an
-    // instant NoClassDefFoundError (HandlerDispatcherKt) at first composition.
-    implementation(libs.kotlinx.coroutines.android)
+    // Coroutines CORE is vendored from the Android SDK in CI (see workflow).
+    // coroutines-android cannot be resolved through this repo's mirrors, so
+    // Dispatchers.Main is provided by our own MainDispatcherFactory service
+    // (core/util/MainDispatcher.kt + META-INF/services registration). Without
+    // it the app dies at first composition with NoClassDefFoundError.
     implementation(fileTree("libs") { include("*.jar"); exclude("junit*.jar"); exclude("hamcrest*.jar") })
     debugImplementation(libs.androidx.compose.ui.tooling)
     // Instrumented launch smoke test (emulator): Compose UI test on the real activity.
