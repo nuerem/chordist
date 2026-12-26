@@ -782,7 +782,6 @@ def make_vector_icons():
                '<vector xmlns:android="http://schemas.android.com/apk/res/android"\n'
                '    android:width="24dp" android:height="24dp"\n'
                '    android:viewportWidth="24" android:viewportHeight="24"\n'
-               '    android:tint="?attr/colorControlNormal">\n'
                f'    <path android:pathData="{path}" android:strokeWidth="1.8"\n'
                '        android:strokeColor="#FFFFFFFF" android:fillColor="#00000000"\n'
                '        android:strokeLineCap="round" android:strokeLineJoin="round"/>\n'
